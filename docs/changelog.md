@@ -21,7 +21,7 @@ The format follows [Keep a Changelog](https://keepachangelog.com/). Versions are
 ## [1.27] – 2026-05-17
 
 ### Changed
-- **Site-wide sweep: shastra titles deroled from italics.** Following the rule established in 3.15.7 ([1.26](#126--2026-05-17)), all italicized references to Hindu shastra titles (Vachanamrut, Shikshapatri, Swamini Vato, Bhagavad Gita, Mahabharat, Ramayan, Shrimad Bhagvat, Upanishads) are now set roman in:
+- **Site-wide sweep: shastra titles deroled from italics.** Following the rule established in 3.15.7 ([1.26](#126-2026-05-17)), all italicized references to Hindu shastra titles (Vachanamrut, Shikshapatri, Swamini Vato, Bhagavad Gita, Mahabharat, Ramayan, Shrimad Bhagvat, Upanishads) are now set roman in:
   - **3.6 Italics** — "Show me" worked example, Decision Summary table (new row added for shastra titles), §3.6.2 Punctuation Adjacent example. Added an admonition under [3.6.1.4](editorial/italics.md#3614-titles-short-stories-poems-art) pointing to 3.15.7 for the rule.
   - **3.8 Numbers** — "Show me" worked example.
   - **3.14 Apostrophes** — "Show me" worked example.
@@ -153,7 +153,7 @@ The format follows [Keep a Changelog](https://keepachangelog.com/). Versions are
 
 ### Changed
 - **Site-wide quote sweep.** Double-quoted highlights converted to single quotes per the new 3.9.1 rule (single curly = primary mark for highlighting; double curly = speech only). Affected files: `epub/alt-text.md` (table examples + UI labels), `editorial/italics.md` (Decision Summary table), `editorial/tone-and-voice.md` (example sentences), `editorial/capitalization.md` (counter-examples), `editorial/punctuation.md` (vitamin-C example sentences), `tithis/index.md` (CMS quotations), `discussions/shastras.md` ('Shri' heading), `discussions/base-style-manual.md` ('Adopt a Base' heading + interpretation), `workflows/file-naming.md` (bad filename examples), and the changelog itself (where section names were quoted as text).
-- **Speech examples kept double** in [3.8.1.3 Quoted Speech](editorial/quotation-marks.md#3813-quoted-speech-double-quotes) per the new rule. MkDocs admonition titles (`!!! tip "..."`) also unchanged – that's MkDocs syntax, not content quotation.
+- **Speech examples kept double** in [3.8.1.3 Quoted Speech](editorial/quotation-marks.md#3913-quoted-speech-double-quotes) per the new rule. MkDocs admonition titles (`!!! tip "..."`) also unchanged – that's MkDocs syntax, not content quotation.
 - **BrE spelling sweep.** Two AmE spellings updated to BrE forms:
   - `dialog` → `dialogue` (4 occurrences in `scripts/jsx-reference.md`).
   - `catalog-style` → `catalogue-style` (`editorial/punctuation.md`).
@@ -233,9 +233,9 @@ Edit access is restricted to the maintainer, so visible "edit" affordances were 
 
 ### Removed
 - **Resolved discussion topics removed from the discussions pages.** Each topic below has been settled and is now documented in the relevant editorial section; keeping a parallel 'Resolved' entry under [10.x](discussions/index.md) was duplicative.
-  - **10.3.1** – *Supreme* / *Sarvopari* and the resolved tip removed (rule lives at [3.3.2.10](editorial/capitalization.md#33210-the-definite-article-with-unique-theological-designations) and [3.4.1.1](editorial/doctrinal-titles.md#3411-rule-1-proper-nouns-and-formal-doctrinal-titles-capitalize-everything)).
-  - **10.3.6** – *Sant* / *Satpurush* (full section) removed (rule lives at [3.4.1.1](editorial/doctrinal-titles.md#3411-rule-1-proper-nouns-and-formal-doctrinal-titles-capitalize-everything) and [3.4.1.2](editorial/doctrinal-titles.md#3412-rule-2-generic-descriptions-of-qualities-or-states-all-lowercase)).
-  - **10.6.11** – Italicizing mixed phrases (full section) removed (rule lives at [3.5.1.5](editorial/italics.md#3515-multiword-sanskrit-and-indic-phrases-italicize-the-whole-phrase)).
+  - **10.3.1** – *Supreme* / *Sarvopari* and the resolved tip removed (rule lives at [3.3.2.10](editorial/capitalization.md#33210-the-definite-article-with-unique-theological-designations) and [3.4.1.1](editorial/doctrinal-titles.md#3511-rule-1-proper-nouns-and-formal-doctrinal-titles-capitalize-everything)).
+  - **10.3.6** – *Sant* / *Satpurush* (full section) removed (rule lives at [3.4.1.1](editorial/doctrinal-titles.md#3511-rule-1-proper-nouns-and-formal-doctrinal-titles-capitalize-everything) and [3.4.1.2](editorial/doctrinal-titles.md#3512-rule-2-generic-descriptions-of-qualities-or-states-all-lowercase)).
+  - **10.6.11** – Italicizing mixed phrases (full section) removed (rule lives at [3.5.1.5](editorial/italics.md#3615-multiword-sanskrit-and-indic-phrases-italicize-the-whole-phrase)).
   - **10.6.13** – Capitalization / italicization of tithis (full section) removed (rule lives at [Tithis Part 4](tithis/index.md)).
 
 ### Changed
@@ -271,7 +271,7 @@ Edit access is restricted to the maintainer, so visible "edit" affordances were 
 ## [1.12] – 2026-05-07
 
 ### Added
-- **[3.9.10 Commas with *such as* and *like*](editorial/punctuation.md#3910-commas-with-such-as-and-like)** – new section with four subsections covering the restrictive/nonrestrictive comma rule (*Citrus fruits, such as oranges, are high in vitamin C* vs *Trees such as oaks and elms don't grow at this altitude*); the *such as* (inclusion) vs *like* (comparison) distinction; the no-colon-after-*such as* rule; and a guideline that 1–3 examples is the comfortable range, longer lists should become vertical lists.
+- **[3.9.10 Commas with *such as* and *like*](editorial/punctuation.md#3106-commas-with-such-as-and-like)** – new section with four subsections covering the restrictive/nonrestrictive comma rule (*Citrus fruits, such as oranges, are high in vitamin C* vs *Trees such as oaks and elms don't grow at this altitude*); the *such as* (inclusion) vs *like* (comparison) distinction; the no-colon-after-*such as* rule; and a guideline that 1–3 examples is the comfortable range, longer lists should become vertical lists.
 
 ### Changed
 - **3.9.9.6** enriched with degree-abbreviation forms – no-periods style (*BA*, *BSc*, *MA*, *MSc*, *PhD*, *MBA*, *MD*, *EdD*) cross-referencing the existing rule in 3.9.7.1, and a SAP BrE-default note (*MSc* not *MS*; *MA* not *M.A.*; *PhD* fine in either variety).
@@ -282,9 +282,9 @@ Edit access is restricted to the maintainer, so visible "edit" affordances were 
 ## [1.11] – 2026-05-07
 
 ### Added
-- **[3.9.9 Apostrophes](editorial/punctuation.md#399-apostrophes)** – new section with seven subsections covering possessives of singular nouns (Chicago/Oxford rule: *'s* even on names ending in *s* – *Dickens's*, *Hopkins's*); plurals (apostrophe-only on *s*-ending plurals; *'s* on plurals not ending in *s* like *children's*); plural-form names and uninflected nouns (*the United States'*, *politics'*); plurals of single letters (*p's and q's*) vs multi-letter abbreviations; possessive vs attributive in names (*Mother's Day* vs *Veterans Day*); apostrophes in degrees (*bachelor's degree* but *Bachelor of Arts*) and omitted-year forms (*the '60s*, *the class of '75*); and what an apostrophe doesn't do (no *apple's for sale*).
-- **[3.9.7.7 Commas with *i.e.*, *e.g.*, and *etc.*](editorial/punctuation.md#3977-commas-with-ie-eg-and-etc)** – new subsection: comma before and after *i.e.* / *e.g.* (Oxford-aligned, retained for formal and devotional clarity); *etc.* takes a comma before it after a list of 3+ items, comma after it only when the sentence continues; never *and etc.*
-- **[3.5.2 exception](editorial/italics.md#352-punctuation-adjacent-to-italicized-phrases)** – punctuation that is part of an italicized title (e.g. *Who's Afraid of Virginia Woolf?*, *Help!*) should be italicized along with the title. Default rule (punctuation in surrounding-text font) is unchanged.
+- **[3.9.9 Apostrophes](editorial/apostrophes.md)** – new section with seven subsections covering possessives of singular nouns (Chicago/Oxford rule: *'s* even on names ending in *s* – *Dickens's*, *Hopkins's*); plurals (apostrophe-only on *s*-ending plurals; *'s* on plurals not ending in *s* like *children's*); plural-form names and uninflected nouns (*the United States'*, *politics'*); plurals of single letters (*p's and q's*) vs multi-letter abbreviations; possessive vs attributive in names (*Mother's Day* vs *Veterans Day*); apostrophes in degrees (*bachelor's degree* but *Bachelor of Arts*) and omitted-year forms (*the '60s*, *the class of '75*); and what an apostrophe doesn't do (no *apple's for sale*).
+- **[3.9.7.7 Commas with *i.e.*, *e.g.*, and *etc.*](editorial/abbreviations.md#3127-commas-with-ie-eg-and-etc)** – new subsection: comma before and after *i.e.* / *e.g.* (Oxford-aligned, retained for formal and devotional clarity); *etc.* takes a comma before it after a list of 3+ items, comma after it only when the sentence continues; never *and etc.*
+- **[3.5.2 exception](editorial/italics.md#362-punctuation-adjacent-to-italicized-phrases)** – punctuation that is part of an italicized title (e.g. *Who's Afraid of Virginia Woolf?*, *Help!*) should be italicized along with the title. Default rule (punctuation in surrounding-text font) is unchanged.
 
 ### Changed
 - 3.9.9 Open Questions renumbered to 3.9.10 to make room for 'Apostrophes'.
@@ -295,8 +295,8 @@ Edit access is restricted to the maintainer, so visible "edit" affordances were 
 ## [1.10] – 2026-05-07
 
 ### Added
-- **[3.9.8 Vertical Lists](editorial/punctuation.md#398-vertical-lists)** – new section covering bullets vs numbers vs letters, parallel construction, and three punctuation/capitalization styles (continuation lists with lowercase + commas + final period; full-sentence lists with caps + periods + no *and*/*or*; standalone catalog-style lists with caps + no end punctuation, the SAP default). Plus the colon-vs-no-punctuation rule for introducing a list.
-- **[3.3.3 Title Case in Detail](editorial/capitalization.md#333-title-case-in-detail)** – new section covering what to capitalize and lowercase in titles; hyphenated words in titles (*High-Quality Web Services*, *Anti-inflammatory Dieting*); the first word after a colon; prepositions in phrasal verbs (*Back Up*, *Turn Down*); open compounds; and the sentence-case vs title-case distinction.
+- **[3.9.8 Vertical Lists](editorial/lists.md)** – new section covering bullets vs numbers vs letters, parallel construction, and three punctuation/capitalization styles (continuation lists with lowercase + commas + final period; full-sentence lists with caps + periods + no *and*/*or*; standalone catalog-style lists with caps + no end punctuation, the SAP default). Plus the colon-vs-no-punctuation rule for introducing a list.
+- **[3.3.3 Title Case in Detail](editorial/title-case.md)** – new section covering what to capitalize and lowercase in titles; hyphenated words in titles (*High-Quality Web Services*, *Anti-inflammatory Dieting*); the first word after a colon; prepositions in phrasal verbs (*Back Up*, *Turn Down*); open compounds; and the sentence-case vs title-case distinction.
 - **3.3.2.13 Terms of Address** – direct address (*Sergeant*, *Your Honor*) and family relationships (*Father*, *Mom*) capitalized when standing in for a name; lowercase when preceded by an article or possessive.
 - **3.3.2.14 Ages and Time Periods** – capitalize established names (*the Bronze Age*, *the Renaissance*, *the Vedic Period*); lowercase descriptive periods (*ancient Greece*, *the colonial period*).
 - **3.3.2.15 Adjectives before Capitalized Nouns** – general English rule that descriptive adjectives are not capitalized just because the noun is (*the big Apple*, *the tall Eiffel Tower*); the exception for adjectives that are part of an established proper noun, formal title, or epithet.
@@ -312,8 +312,8 @@ Edit access is restricted to the maintainer, so visible "edit" affordances were 
 ## [1.9] – 2026-05-07
 
 ### Added
-- **[3.7.5 Compound Modifiers and Unit Spacing](editorial/numbers.md#375-compound-modifiers-and-unit-spacing)** – seven new subsections covering hyphenation of written-out compound numerals (*twenty-nine*), hyphenation in compound adjectives (*two-car family*, *five-kilometre trek*, *18th-century novel*), no-hyphen rule before symbols and metric units (*30% increase*, *5 km trail*, *100 °C thermometer*), singular form in compound modifiers (*10-foot tree*, not *10-feet*), no-hyphen rule with possessive nouns (*one week's pay*), space between number and unit (*5 km*, *32 °C*) with the plane-angle exception (*30° 22′ 8″*), and the rule for when the written-out number is itself a compound (*250 ml flask* over *two hundred and fifty millilitre flask*).
-- **[3.9.7 Abbreviations and Acronyms](editorial/punctuation.md#397-abbreviations-and-acronyms)** – significantly expanded with six subsections: truncations vs contractions (period rule), acronyms vs initialisms, capitalization by length (≤5 letters all-caps; ≥6 initial-cap), articles before acronyms (*the BBC*, no article for *NATO*), first-mention spell-out convention, and plurals (*MEPs* not *MEP's*; *1920s*, *747s*).
+- **[3.7.5 Compound Modifiers and Unit Spacing](editorial/numbers.md#385-compound-modifiers-and-unit-spacing)** – seven new subsections covering hyphenation of written-out compound numerals (*twenty-nine*), hyphenation in compound adjectives (*two-car family*, *five-kilometre trek*, *18th-century novel*), no-hyphen rule before symbols and metric units (*30% increase*, *5 km trail*, *100 °C thermometer*), singular form in compound modifiers (*10-foot tree*, not *10-feet*), no-hyphen rule with possessive nouns (*one week's pay*), space between number and unit (*5 km*, *32 °C*) with the plane-angle exception (*30° 22′ 8″*), and the rule for when the written-out number is itself a compound (*250 ml flask* over *two hundred and fifty millilitre flask*).
+- **[3.9.7 Abbreviations and Acronyms](editorial/abbreviations.md)** – significantly expanded with six subsections: truncations vs contractions (period rule), acronyms vs initialisms, capitalization by length (≤5 letters all-caps; ≥6 initial-cap), articles before acronyms (*the BBC*, no article for *NATO*), first-mention spell-out convention, and plurals (*MEPs* not *MEP's*; *1920s*, *747s*).
 
 ### Notes
 - Personal name initials follow the BrE convention: *TS Eliot*, *RK Narayan* – no spaces, no periods. The older *T. S. Eliot* form is acceptable.

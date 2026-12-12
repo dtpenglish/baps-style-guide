@@ -69,12 +69,19 @@ h1 {
 }
 
 #print-site-cover-page .cover-inner {
-  min-height: 257mm; /* A4 minus top/bottom padding (~20mm each) */
+  /* The cover must fit on page 1, which has zero margins (see
+     '@page :first' above), so 297mm is available. If the cover is
+     taller than that, Chromium pushes it to page 2 -- leaving page 1
+     blank -- and spills the copyright line onto page 3. The content
+     is centred vertically inside this box; keep the box under 297mm
+     and the content (margins included) under the box height. */
+  min-height: 285mm;
   display: flex;
   flex-direction: column;
   align-items: center;
+  justify-content: center;
   text-align: center;
-  padding: 40mm 20mm;
+  padding: 10mm 20mm;
   box-sizing: border-box;
 }
 
@@ -84,16 +91,21 @@ h1 {
 }
 
 #print-site-cover-page .cover-rule-top {
-  margin-bottom: 24mm;
+  margin-bottom: 20mm;
 }
 
 #print-site-cover-page .cover-rule-bottom {
   border-top-width: 0.4pt;
   width: 40%;
-  margin: 24mm 0 14mm 0;
+  margin: 20mm 0 12mm 0;
 }
 
+/* The cover title is an H1 inside .md-typeset, so it would inherit
+   the chapter rule 'page-break-before: always' and be pushed to
+   page 2, leaving page 1 blank. Cancel the break here. */
 #print-site-cover-page .cover-title {
+  page-break-before: auto;
+  break-before: auto;
   font-size: 42pt;
   font-weight: 700;
   line-height: 1.1;
@@ -118,7 +130,7 @@ h1 {
 }
 
 #print-site-cover-page .cover-version-block {
-  margin: 28mm 0 0 0;
+  margin: 22mm 0 0 0;
   padding: 6mm 14mm;
   border: 0.4pt solid #888;
   display: inline-block;
@@ -154,7 +166,7 @@ h1 {
 #print-site-cover-page .cover-copyright {
   font-size: 8.5pt;
   color: #888;
-  margin: 22mm 0 0 0;
+  margin: 16mm 0 0 0;
   line-height: 1.4;
   max-width: 120mm;
 }
