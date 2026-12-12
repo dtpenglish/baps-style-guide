@@ -24,6 +24,28 @@ Every page and heading carries a stable reference number:
 1. The `PARTS` list at the top of the script.
 2. The `nav:` block in `mkdocs.yml`.
 
+## Site structure
+
+| Part | Content | Pages |
+|---|---|---|
+| – | Home, Quick Find (A–Z topic index) | unnumbered |
+| 1 | Concepts | single page |
+| 2 | Translation | 2.1–2.2 |
+| 3 | Editorial | 3.1–3.15 |
+| 4 | Tithis | single page |
+| 5 | Diacritics | 5.1–5.4 |
+| 6 | InDesign | 6.1–6.5 |
+| 7 | EPUB | 7.1–7.3 |
+| 8 | Scripts | 8.1–8.2 |
+| 9 | Workflows | 9.1–9.3 |
+| 10 | Discussions | 10.1–10.7 |
+| 11 | Common Editorial Pitfalls | single page |
+| – | Downloads, Feedback, Changelog | unnumbered utility pages |
+
+**Utility pages carry no Part number** – neither the page title nor its headings. Don't number them.
+
+**When adding or renaming a rule,** also update [docs/quick-find.md](docs/quick-find.md) and add an entry to [docs/changelog.md](docs/changelog.md). The changelog records substantial changes only – routine typo and formatting edits stay in the Git history.
+
 ## Style rules already locked in
 
 These are settled – don't re-debate:
@@ -44,6 +66,11 @@ These are settled – don't re-debate:
 - **Numbers:** Spell out **1–10** in narrative prose (*one*, *two*, … *ten*); use numerals from **11** onwards. Always numerals for measurements, ages, dates, percentages, currency, times, and statistics. Departure from CMS (which spells out 1–100). Rule lives at **3.8**.
 - **Apostrophes / possessives:** Possessive of singular noun ending in *s* or sibilant takes **'s** (Chicago / Oxford): *Dickens's*, *Hopkins's*, *Bess's*. Plural ending in *s* takes apostrophe only: *the boys' books*. Plural-form names and uninflected nouns also apostrophe-only: *the United States'*, *politics'*. Single letters plural use apostrophe (*p's and q's*); multi-letter abbreviations don't (*CDs*, *MEPs*, *1920s*). Rule lives at **3.14**.
 - **Latin abbreviations *i.e.* / *e.g.* / *etc.*:** Comma before *i.e.* / *e.g.*; **no comma after** (BrE convention; Oxford / Hart's). *etc.*: comma before if list of 3+, comma after only if sentence continues; never *and etc.* Rule lives at **3.12.7**.
+- **Citations:** Chicago Manual of Style, Notes–Bibliography system. Rule lives at **3.15**. Publisher city is *Ahmedabad* (not *Amdavad*).
+- **Hindu shastra citations – two departures from CMS** (**3.15.7**):
+  - Shastra titles are **roman, capitalized, not italic**: Vachanamrut, Shikshapatri, Swamini Vato, Bhagavad Gita, Mahabharat, Ramayan, Shrimad Bhagvat, Upanishads. Applied site-wide. Italics survive only where the title is discussed as a word (spelling comparisons in **5.3** and **10.6**).
+  - **No punctuation between title and reference:** Vachanamrut Gadhada I 1; Bhagavad Gita 2.47.
+- **Pitfalls (Part 11):** A pattern qualifies only if it has been fixed in three or more manuscripts, is not already covered by mainstream guides, is team-agreed, and is citable. See **11.1**.
 
 ## Glossary
 
@@ -71,12 +98,29 @@ When the user makes changes via GitHub pencil:
 
 - `docs/` – all content (Markdown). Sub-folders mirror Part structure (`editorial/`, `diacritics/`, `tithis/`, `discussions/`, etc.).
 - `mkdocs.yml` – site config and nav. Note: when editing this file in `mkdocs serve`, the server only auto-rebuilds if started with `--watch mkdocs.yml`.
+- `docs/downloads/files/` – files served from the Downloads page, including the generated `baps-style-guide.pdf`.
+- `docs/assets/` – `stylesheets/extra.css` and `javascripts/extra.js` (scroll arrows on the header tab bar).
+- `includes/abbreviations.md` – hover-tooltip definitions, auto-appended to every page.
+- `resources/` – PDF build inputs: `print.css` (print stylesheet) and `cover.html.j2` (cover page).
+- `build-pdf.py`, `Build-PDF.bat` – PDF build script and its one-click Windows wrapper.
+- `requirements.txt` – Python dependencies for the site and the PDF build.
 - `overrides/` – reserved for future Material theme overrides.
 - `.github/workflows/deploy.yml` – auto-deploys `main` to GitHub Pages.
+
+## PDF edition
+
+The Downloads page serves a single-file PDF of the whole guide. It is generated, never edited by hand.
+
+- **Build:** double-click `Build-PDF.bat`, or run `python build-pdf.py`. The script runs `mkdocs build`, injects `resources/print.css` into the consolidated `/print_page/` (from `mkdocs-print-site-plugin`), prints it to PDF with Playwright / Chromium, and copies the result to `docs/downloads/files/baps-style-guide.pdf`.
+- **Publish:** commit and push the regenerated PDF. It does not rebuild on deploy – the live download only changes when a new PDF is committed.
+- **Cover page:** the version and date are hard-coded in `resources/cover.html.j2`. Update them to match the latest changelog entry before rebuilding.
+- **`Build-PDF.bat` stops any running `mkdocs serve`** (both write to `site/`) and any PDF viewer holding the old file open.
+- **First-time setup:** `pip install -r requirements.txt`, then `python -m playwright install chromium`.
 
 ## Tools to know
 
 - **mkdocs-material 9.7+** with `pymdownx.emoji` enabled (renders `:material-…:` and `:octicons-…:` icons in the home-page card grid).
+- **mkdocs-print-site-plugin** and **Playwright** – used only for the PDF edition (see above).
 - **GitHub Actions** auto-deploys every push to `main`.
 - **Claude Code** (this CLI and the VS Code extension) – both auto-load this file.
 

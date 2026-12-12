@@ -5,6 +5,19 @@ The format follows [Keep a Changelog](https://keepachangelog.com/). Versions are
 
 ---
 
+## [1.28] – 2026-05-26
+
+### Added
+- **Style Guide PDF** ([Downloads](downloads/index.md#style-guide-pdf)). A single-file PDF of the entire guide for desktop and offline reference – cover page, table of contents, every page in nav order, running chapter titles, and page numbers. Download from the Downloads page.
+- **One-click PDF build for the maintainer.** Double-clicking `Build-PDF.bat` at the project root rebuilds the PDF and copies it to `docs/downloads/files/baps-style-guide.pdf`; committing and pushing then updates the live download. The PDF is generated, never edited by hand.
+- **Scroll arrows on the header tab bar.** Left and right arrows appear over the top tab bar whenever the tabs overflow the window, so every tab can be reached with the mouse.
+
+### Changed
+- **Downloads is now an unnumbered utility page**, like Feedback and Changelog. The page and its sections no longer carry the leftover '11' prefix, which belongs to Part 11 Common Editorial Pitfalls.
+- **3.15 Citations: publisher city is 'Ahmedabad', not 'Amdavad'.** Six footnote and bibliography examples updated (*Ahmedabad: Swaminarayan Aksharpith*). The Vachanamrut section abbreviation *Amd.* in [3.15.7.3](editorial/citations.md#3157-hindu-shastra-citations) is unchanged.
+
+---
+
 ## [1.27] – 2026-05-17
 
 ### Changed
