@@ -5,7 +5,11 @@ Workflow:
 1. Run `mkdocs build` so mkdocs-print-site-plugin produces the
    consolidated page at site/print_page/index.html.
 2. Inject our print stylesheet into that page.
-3. Launch Chromium via Playwright and print the page to PDF.
+3. Launch Chromium via Playwright, build the Contents page, and
+   print the page to PDF. The PDF is rendered twice: the first pass
+   finds the page each chapter starts on, the second pass prints
+   those page numbers in the Contents.
+4. Copy the PDF to docs/downloads/files/ for the Downloads page.
 
 Output: site/pdf/baps-style-guide.pdf
 
@@ -20,6 +24,7 @@ Run from the project root:
 from __future__ import annotations
 
 import asyncio
+import re
 import shutil
 import subprocess
 import sys
@@ -66,6 +71,100 @@ def inject_print_css() -> None:
         PRINT_PAGE.write_text(html, encoding="utf-8")
 
 
+# Builds the Contents list inside #print-page-toc from the chapter
+# headings (H1) of the print page. mkdocs-print-site-plugin's own
+# generate_toc() copies Material's right-hand sidebar, which does not
+# exist when the theme feature 'toc.integrate' is on, so it leaves the
+# Contents page empty. An H1 with no id is a Part divider ("Editorial");
+# an H1 with an id is a chapter. A chapter outside any Part group
+# (Home, Tithis, Changelog ...) is marked 'pdf-toc-top' so the
+# stylesheet can set it apart from the group above it. Returns the
+# chapter titles in order.
+BUILD_TOC_JS = """
+() => {
+  const nav = document.querySelector('#print-page-toc nav');
+  if (!nav) return [];
+  nav.querySelectorAll('ul').forEach(u => u.remove());
+  const list = document.createElement('ul');
+  list.className = 'pdf-toc';
+  const titles = [];
+  const heads = document.querySelectorAll('#print-site-page section.print-page h1');
+  for (const h of heads) {
+    if (h.closest('#print-page-toc')) continue;
+    const copy = h.cloneNode(true);
+    copy.querySelectorAll('.headerlink').forEach(e => e.remove());
+    const title = copy.textContent.replace(/\\s+/g, ' ').trim();
+    if (!title) continue;
+    const li = document.createElement('li');
+    if (!h.id) {
+      li.className = 'pdf-toc-part';
+      li.textContent = title;
+    } else {
+      const n = titles.length;
+      const mark = document.createElement('a');
+      mark.id = 'pdf-toc-' + n;
+      h.prepend(mark);
+      const grouped = (h.closest('section.print-page').getAttribute('heading-number') || '').includes('.');
+      li.className = grouped ? 'pdf-toc-chapter' : 'pdf-toc-chapter pdf-toc-top';
+      const a = document.createElement('a');
+      a.href = '#pdf-toc-' + n;
+      for (const [cls, text] of [['pdf-toc-text', title], ['pdf-toc-dots', ''], ['pdf-toc-page', '']]) {
+        const s = document.createElement('span');
+        s.className = cls;
+        s.textContent = text;
+        a.appendChild(s);
+      }
+      li.appendChild(a);
+      titles.push(title);
+    }
+    list.appendChild(li);
+  }
+  nav.appendChild(list);
+  return titles;
+}
+"""
+
+SET_TOC_PAGES_JS = """
+(pages) => {
+  document.querySelectorAll('#print-page-toc .pdf-toc-page').forEach((s, i) => {
+    s.textContent = pages[i] == null ? '' : String(pages[i]);
+  });
+}
+"""
+
+
+def _squash(text: str) -> str:
+    """Letters and digits only, lower-cased -- PDF text extraction
+    adds and drops spaces, so compare without them."""
+    return re.sub(r"[^0-9a-z]", "", text.lower())
+
+
+def find_chapter_pages(pdf_path: Path, titles: list[str]) -> list[int | None]:
+    """Return the 1-based page each chapter starts on. Every chapter
+    heading begins a new page, so its title is the first text on that
+    page; pages are searched in order. Page 1 is the cover, which
+    opens with the guide's own title, so the search starts at page 2."""
+    from pypdf import PdfReader
+
+    texts = [_squash(p.extract_text() or "") for p in PdfReader(str(pdf_path)).pages]
+    pages: list[int | None] = []
+    start = 1
+    for title in titles:
+        key = _squash(title)
+        found = None
+        for i in range(start, len(texts)):
+            if key and key in texts[i][: len(key) + 4]:
+                found = i
+                break
+        if found is None:
+            print(f"  [warn] Contents: no page found for '{title}'")
+            pages.append(None)
+        else:
+            pages.append(found + 1)
+            start = found + 1
+    return pages
+
+
 async def render_pdf() -> None:
     print(f"[3/3] Rendering PDF -> {OUTPUT.relative_to(ROOT)} ...")
     OUTPUT.parent.mkdir(parents=True, exist_ok=True)
@@ -83,7 +182,7 @@ async def render_pdf() -> None:
         # Wait an extra moment for any client-side rendering (Mermaid).
         await page.wait_for_timeout(2_500)
         await page.emulate_media(media="print")
-        await page.pdf(
+        pdf_options = dict(
             path=str(OUTPUT),
             format="A4",
             margin={
@@ -96,6 +195,14 @@ async def render_pdf() -> None:
             display_header_footer=False,
             prefer_css_page_size=True,
         )
+        # Pass 1: Contents without page numbers, to learn where each
+        # chapter lands. Pass 2: the same document with the numbers
+        # filled in (they sit on existing lines, so nothing reflows).
+        titles = await page.evaluate(BUILD_TOC_JS)
+        await page.pdf(**pdf_options)
+        pages = find_chapter_pages(OUTPUT, titles)
+        await page.evaluate(SET_TOC_PAGES_JS, pages)
+        await page.pdf(**pdf_options)
         await browser.close()
 
     size_mb = OUTPUT.stat().st_size / 1024 / 1024

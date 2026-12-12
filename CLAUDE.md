@@ -40,9 +40,11 @@ Every page and heading carries a stable reference number:
 | 9 | Workflows | 9.1–9.3 |
 | 10 | Discussions | 10.1–10.7 |
 | 11 | Common Editorial Pitfalls | single page |
-| – | Downloads, Feedback, Changelog | unnumbered utility pages |
+| – | Downloads | unnumbered utility page |
+| 12 | Feedback | single page |
+| – | Changelog | unnumbered utility page |
 
-**Utility pages carry no Part number** – neither the page title nor its headings. Don't number them.
+**Downloads and Changelog carry no Part number** – neither the page title nor its headings. Don't number them.
 
 **When adding or renaming a rule,** also update [docs/quick-find.md](docs/quick-find.md) and add an entry to [docs/changelog.md](docs/changelog.md). The changelog records substantial changes only – routine typo and formatting edits stay in the Git history.
 
@@ -111,8 +113,10 @@ When the user makes changes via GitHub pencil:
 
 The Downloads page serves a single-file PDF of the whole guide. It is generated, never edited by hand.
 
-- **Build:** double-click `Build-PDF.bat`, or run `python build-pdf.py`. The script runs `mkdocs build`, injects `resources/print.css` into the consolidated `/print_page/` (from `mkdocs-print-site-plugin`), prints it to PDF with Playwright / Chromium, and copies the result to `docs/downloads/files/baps-style-guide.pdf`.
+- **Build:** double-click `Build-PDF.bat`, or run `python build-pdf.py`. The script runs `mkdocs build`, injects `resources/print.css` into the consolidated `/print_page/` (from `mkdocs-print-site-plugin`), builds the Contents page, prints it to PDF with Playwright / Chromium, and copies the result to `docs/downloads/files/baps-style-guide.pdf`.
 - **Publish:** commit and push the regenerated PDF. It does not rebuild on deploy – the live download only changes when a new PDF is committed.
+- **Contents page:** built by `build-pdf.py` from the chapter headings, not by the plugin (the plugin's own contents script fails when the theme feature `toc.integrate` is on). The PDF is rendered twice – the first pass finds each chapter's page with `pypdf`, the second prints the numbers.
+- **Page numbers and cover layout:** set in `resources/print.css`. The cover must stay under one page (297mm) or it is pushed to page 2 behind a blank page.
 - **Cover page:** the version and date are hard-coded in `resources/cover.html.j2`. Update them to match the latest changelog entry before rebuilding.
 - **`Build-PDF.bat` stops any running `mkdocs serve`** (both write to `site/`) and any PDF viewer holding the old file open.
 - **First-time setup:** `pip install -r requirements.txt`, then `python -m playwright install chromium`.
@@ -120,7 +124,7 @@ The Downloads page serves a single-file PDF of the whole guide. It is generated,
 ## Tools to know
 
 - **mkdocs-material 9.7+** with `pymdownx.emoji` enabled (renders `:material-…:` and `:octicons-…:` icons in the home-page card grid).
-- **mkdocs-print-site-plugin** and **Playwright** – used only for the PDF edition (see above).
+- **mkdocs-print-site-plugin**, **Playwright**, and **pypdf** – used only for the PDF edition (see above).
 - **GitHub Actions** auto-deploys every push to `main`.
 - **Claude Code** (this CLI and the VS Code extension) – both auto-load this file.
 

@@ -8,7 +8,7 @@ The format follows [Keep a Changelog](https://keepachangelog.com/). Versions are
 ## [1.28] – 2026-05-26
 
 ### Added
-- **Style Guide PDF** ([Downloads](downloads/index.md#style-guide-pdf)). A single-file PDF of the entire guide for desktop and offline reference – cover page, table of contents, every page in nav order, running chapter titles, and page numbers. Download from the Downloads page.
+- **Style Guide PDF** ([Downloads](downloads/index.md#style-guide-pdf)). A single-file PDF of the entire guide for desktop and offline reference – cover page, a Contents page listing every chapter with its page number, every page in nav order, and page numbers. Download from the Downloads page.
 - **One-click PDF build for the maintainer.** Double-clicking `Build-PDF.bat` at the project root rebuilds the PDF and copies it to `docs/downloads/files/baps-style-guide.pdf`; committing and pushing then updates the live download. The PDF is generated, never edited by hand.
 - **Scroll arrows on the header tab bar.** Left and right arrows appear over the top tab bar whenever the tabs overflow the window, so every tab can be reached with the mouse.
 

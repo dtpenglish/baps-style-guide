@@ -10,6 +10,8 @@ mike>=2.0.0
 # - mkdocs-print-site-plugin generates a consolidated /print_page/
 #   containing every page in nav order.
 # - Playwright drives headless Chromium to print that page to PDF.
+# - pypdf reads the first-pass PDF to find each chapter's page number
+#   for the Contents page.
 # First-time setup on a fresh machine:
 #   pip install -r requirements.txt
 #   python -m playwright install chromium
@@ -17,3 +19,4 @@ mike>=2.0.0
 #   python build-pdf.py
 mkdocs-print-site-plugin>=2.8
 playwright>=1.40.0
+pypdf>=4.0

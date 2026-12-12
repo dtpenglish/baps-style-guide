@@ -40,6 +40,13 @@
     color: #333;
     padding-top: 4mm;
   }
+
+  /* mkdocs-print-site-plugin's own stylesheet prints 'Page N' at the
+     bottom right. The centred folio above is the only page number
+     we want. */
+  @bottom-right {
+    content: none;
+  }
 }
 
 /* Cover and the page right after it have no running chrome */
@@ -83,6 +90,14 @@ h1 {
   text-align: center;
   padding: 10mm 20mm;
   box-sizing: border-box;
+}
+
+/* Body paragraphs are justified ('.md-typeset p'); that rule would
+   otherwise left-align the cover's multi-line paragraphs. */
+#print-site-cover-page p {
+  text-align: center;
+  hyphens: none;
+  -webkit-hyphens: none;
 }
 
 #print-site-cover-page .cover-rule {
@@ -464,30 +479,67 @@ body,
   margin: 1.2em 0;
 }
 
-/* TOC injected by mkdocs-print-site-plugin */
+/* Contents page. The plugin supplies the wrapper and the 'Contents'
+   heading; build-pdf.py fills in the list (ul.pdf-toc) and the page
+   numbers. */
 #print-page-toc {
   page-break-before: always;
   page-break-after: always;
 }
 
-#print-page-toc h2 {
+.md-typeset #print-page-toc .print-page-toc-title {
   font-size: 22pt;
   text-align: center;
-  margin: 6mm 0 12mm 0;
+  margin: 6mm 0 10mm 0;
 }
 
-#print-page-toc ul {
+.md-typeset #print-page-toc ul.pdf-toc {
   list-style: none;
-  padding-left: 0;
+  margin: 0;
+  padding: 0;
 }
 
-#print-page-toc li {
-  margin: 0.3em 0;
+.md-typeset #print-page-toc ul.pdf-toc li {
+  margin: 0;
+  padding: 0;
+  font-size: 10.5pt;
+  line-height: 1.5;
 }
 
-#print-page-toc a {
+/* Part label ("Editorial") above its chapters */
+.md-typeset #print-page-toc ul.pdf-toc li.pdf-toc-part {
+  margin-top: 3.5mm;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  page-break-after: avoid;
+  break-after: avoid-page;
+}
+
+/* A stand-alone page (Tithis, Pitfalls, Changelog ...) that follows
+   a Part's chapters gets the same gap as a Part label, so it does not
+   read as a member of that Part. */
+.md-typeset #print-page-toc ul.pdf-toc li.pdf-toc-chapter:not(.pdf-toc-top) + li.pdf-toc-top {
+  margin-top: 3.5mm;
+}
+
+/* Chapter line: title, dotted leader, page number */
+#print-page-toc li.pdf-toc-chapter a {
+  display: flex;
+  align-items: baseline;
   text-decoration: none;
   color: #1a1a1a;
+}
+
+#print-page-toc .pdf-toc-dots {
+  flex: 1 1 auto;
+  margin: 0 2mm;
+  border-bottom: 0.6pt dotted #888;
+}
+
+#print-page-toc .pdf-toc-page {
+  min-width: 7mm;
+  text-align: right;
+  font-variant-numeric: tabular-nums;
 }
 
 /* ===============================================================
