@@ -1,7 +1,7 @@
-# 12 Feedback
+# Feedback
 This guide is yours. If you spot a typo, find a rule unclear, disagree with a convention, or want to suggest something new – please tell us.
 
-## 12.1 Send Feedback
+## Send Feedback
 The fastest way is to email the maintainer:
 
 [:material-email-outline: Email the maintainer](mailto:dtp.english@in.baps.org?subject=BAPS%20Style%20Guide%20Feedback&body=Page%3A%20%0A%0AFeedback%3A%0A){ .md-button .md-button--primary }
@@ -14,7 +14,7 @@ When emailing, please include:
 
 The mailto link above pre-fills the subject and a structured body for you.
 
-## 12.2 What Happens Next
+## What Happens Next
 The maintainer reviews feedback and either:
 
 - Applies it directly (typos, clear improvements).
@@ -23,12 +23,12 @@ The maintainer reviews feedback and either:
 
 For routine fixes, expect same-day turnaround. Substantive conventions changes take longer to settle.
 
-## 12.3 What Makes Good Feedback
+## What Makes Good Feedback
 - **One clear point per email.** One typo, or one rule, per message – easier to track and resolve.
 - **A real example.** Where did this come up – a publication, a translation, a recurring question?
 - **Note the language.** Conventions that apply only to English should say so. Rules for transliteration should specify the source language (Gujarati, Sanskrit, Hindi).
 - **Search first.** Use the search bar (top right, or press <kbd>/</kbd>) before sending – your point may already be addressed somewhere on the site.
 
-## 12.4 About the Team
+## About the Team
 !!! note "About the team"
     Most of our authors and editors don't have formal writing or publishing training – we learn on the job, drawing on the SAP glossary, this guide, and one another. The guide is meant to **support** that learning, not to gatekeep. If a rule is unclear, your feedback helps fix it for everyone.

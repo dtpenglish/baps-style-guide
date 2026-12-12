@@ -5,6 +5,20 @@ The format follows [Keep a Changelog](https://keepachangelog.com/). Versions are
 
 ---
 
+## [1.29] – 2026-12-12
+
+### Changed
+- **Feedback is now an unnumbered utility page**, like Downloads and Changelog. The page title and its four sections no longer carry the '12' prefix. Numbered Parts now run 1–11.
+- **Style Guide PDF rebuilt** ([Downloads](downloads/index.md#style-guide-pdf)):
+    - The Contents page now lists every chapter with its page number, grouped by Part. It was previously empty.
+    - The cover is on page 1; the blank page before it is gone, and the cover text is centred.
+    - Each page carries one page number, centred at the foot.
+
+### Fixed
+- **Changelog links.** Thirteen links in older entries pointed at section numbers that have since been renumbered or moved to their own chapters. They now lead to the current sections; the link labels keep the numbers that were current when each entry was written.
+
+---
+
 ## [1.28] – 2026-05-26
 
 ### Added

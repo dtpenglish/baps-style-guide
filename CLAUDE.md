@@ -40,11 +40,9 @@ Every page and heading carries a stable reference number:
 | 9 | Workflows | 9.1–9.3 |
 | 10 | Discussions | 10.1–10.7 |
 | 11 | Common Editorial Pitfalls | single page |
-| – | Downloads | unnumbered utility page |
-| 12 | Feedback | single page |
-| – | Changelog | unnumbered utility page |
+| – | Downloads, Feedback, Changelog | unnumbered utility pages |
 
-**Downloads and Changelog carry no Part number** – neither the page title nor its headings. Don't number them.
+**Utility pages carry no Part number** – neither the page title nor its headings. Don't number them.
 
 **When adding or renaming a rule,** also update [docs/quick-find.md](docs/quick-find.md) and add an entry to [docs/changelog.md](docs/changelog.md). The changelog records substantial changes only – routine typo and formatting edits stay in the Git history.
 
