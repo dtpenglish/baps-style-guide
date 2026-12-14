@@ -173,7 +173,7 @@ If the verse is unfamiliar to the readership, italicize the first appearance of 
 This table answers ‘italicize this term?’ – not ‘how do I form its plural?’. Pluralization (Gujarati plural vs *-s* on the italic word vs OED form) is a separate decision; see [Plurals §3.7](plurals.md). For individual words, see the [3.6.6 Indic Word List](#366-indic-word-list).
 
 ## 3.6.6 Indic Word List
-The list gives the treatment of common Indic words in English prose: whether the word is in the OED, roman or italic, the plural, and a note. **In the OED** reads *Yes* (an anglicized word, spelled as the OED spells it), *No*, *Variant* (the OED has another spelling), or *To check* (not yet checked against the OED). For any word not listed, check [5.6 Indic Loanwords in the OED](../diacritics/indic-loanwords.md), then apply the OED test at [3.6.1.1](#3611-indic-words-and-phrases-not-anglicized) and [3.6.1.3](#3613-anglicized-terms-not-italicized). For spellings, definitions, and diacritic forms, see the [5.4 Glossary Reference](../diacritics/glossary-reference.md) and [5.5 Spelling Variants](../diacritics/spelling-variants.md).
+The list gives the treatment of common Indic words in English prose: whether the word is in the OED, roman or italic, the plural, and a note. **In the OED** reads *Yes* (an anglicized word, spelled as the OED spells it), *No*, or *Variant* (the OED has another spelling). For any word not listed, check [5.6 Indic Loanwords in the OED](../diacritics/indic-loanwords.md), then apply the OED test at [3.6.1.1](#3611-indic-words-and-phrases-not-anglicized) and [3.6.1.3](#3613-anglicized-terms-not-italicized). For spellings, definitions, and diacritic forms, see the [5.4 Glossary Reference](../diacritics/glossary-reference.md) and [5.5 Spelling Variants](../diacritics/spelling-variants.md).
 
 - **Finding a word:** use the site search box, or your browser's find (Ctrl+F) on this page. Each word has its own row.
 - **To be decided** means the treatment is not yet settled. Until it is, follow the book's style sheet and keep one form throughout the publication.
@@ -206,13 +206,13 @@ The list gives the treatment of common Indic words in English prose: whether the
 | rotlo | No | Italic | *rotla* or *rotlos* | Gujarati plural or English *-s*, never both: see [3.7](plurals.md). |
 | sadhu | Yes | Roman | sadhus | Generic sense: roman, lowercase. Capitalized for the Satpurush: see [3.5 Rule 3](doctrinal-titles.md#3513-rule-3-adjective-reverential-noun-for-the-satpurush-capitalize-both-roman). |
 | samadhi | Yes | To be decided | – | Italic in some current texts. |
-| satpurush | To check | Italic | – | Generic sense. *The Satpurush*: capitalized, roman – see [3.5](doctrinal-titles.md). |
+| satpurush | No | Italic | – | Generic sense. *The Satpurush*: capitalized, roman – see [3.5](doctrinal-titles.md). |
 | satsang | Yes | Italic | – | Generic sense. *Satsang* (the BAPS tradition): capitalized, roman – see [3.3.2.11](capitalization.md#33211-satsang-as-a-doctrinal-term). |
 | seva | Yes | To be decided | – | Italic in some current texts. |
 | shastra | Yes | Roman | shastras | Shastra titles: see [3.15.7](citations.md#3157-hindu-shastra-citations). |
-| sud | To check | Italic | – | Lowercase, always: see [4 Tithis](../tithis/index.md). |
+| sud | No | Italic | – | Lowercase, always: see [4 Tithis](../tithis/index.md). |
 | swami | Yes | Italic | *swamis* | Generic sense. For a specific person: capitalized, roman – see [3.5.1.5](doctrinal-titles.md#3515-swami-as-a-substitute-for-a-specific-name). |
-| vad | To check | Italic | – | Lowercase, always: see [4 Tithis](../tithis/index.md). |
+| vad | No | Italic | – | Lowercase, always: see [4 Tithis](../tithis/index.md). |
 | yoga | Yes | Roman | – | Named schools are capitalized: see [3.3](capitalization.md). |
 
 ## 3.6.7 See Also

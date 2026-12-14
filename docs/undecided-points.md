@@ -1,6 +1,6 @@
 # Undecided Points
 
-Every point the guide has not yet settled, on one page – 41 in all. Each row links to the place where the question is set out, with the options and any proposal. Nothing is decided here.
+Every point the guide has not yet settled, on one page – 40 in all. Each row links to the place where the question is set out, with the options and any proposal. Nothing is decided here.
 
 - **Decision needed** – the question is open; no wording has been put forward yet, or several options are on the table.
 - **Proposal awaiting review** – wording has been proposed and needs approval. It is not house style until it is approved.
@@ -56,7 +56,6 @@ Until a point is decided, follow the book's editor and the book's style sheet ([
 | Point | The question | Where | Status |
 |---|---|---|---|
 | Roman or italic – seven words | *atma*, *bhakti*, *darshan*, *maya*, *moksha*, *samadhi*, *seva* are marked *To be decided*. | [3.6.6](editorial/italics.md#366-indic-word-list) | Decision needed |
-| In the OED? – three words | *satpurush*, *sud*, *vad* are marked *To check* in the OED column. | [3.6.6](editorial/italics.md#366-indic-word-list) | Decision needed |
 | Plurals of Indic words | Preferred singular and plural for each listed word, especially native plurals used as singulars (*sant*). | [10.5.1](discussions/indic-words.md#1051-plurals) | Decision needed |
 | Currency | *Rupees*, *rupees*, or ₹; historical denominations (*ral*, *dokdo*). | [10.5.2](discussions/indic-words.md#1052-currency) | Decision needed |
 
