@@ -37,6 +37,16 @@ Some Gujarati words have the same form in the singular and the plural – *dandv
 - He offered five *dandvats*.
 - The devotees performed seven *pradakshinas*.
 
+### 3.7.1.4 Words Ending in -s, -sh, -ch, -x, or -z
+An Indic word ending in *-s*, *-sh*, *-ch*, *-x*, or *-z* takes ***-es*** in the plural, as English words do (*bushes*, *churches*). The ending follows the format of the word: italic word, italic *-es*.
+
+- ✅ *desh* → *deshes*
+- ✅ *dosh* → *doshes*
+- ✅ *kalash* → *kalashes*
+- ❌ *deshs*, *doshs*, *kalashs*
+
+This also applies to doctrinal designations: *Satpurushes*. Whether such a plural is capitalized is open at [10.3.4](../discussions/gurus-and-honorifics.md#1034-the-brahmaswarup-gurus).
+
 ??? example "Show me – plural decisions in a paragraph"
 
     > The cart sold *rotla* by the dozen and chapatis by the kilo. One *rotlo* costs five rupees; a pack of ten chapatis costs forty. The vendor, a Kathiyavadi from Junagadh, also kept a small box of *prasad* for the pandits – sweets received from that morning's *arti*. Several gurus had passed through earlier; one of them had blessed the day's *rotla*.
@@ -55,6 +65,7 @@ Some Gujarati words have the same form in the singular and the plural – *dandv
 | pandit | Yes | pandits |
 | *rotlo* | No | *rotla* (Gujarati plural) or *rotlos* – never *rotlas* |
 | *dandvat* | No | *dandvats* |
+| *kalash* | No | *kalashes* – never *kalashs* |
 | *Kathiyavadi* | No | *Kathiyavadis* |
 
 ## 3.7.3 See Also

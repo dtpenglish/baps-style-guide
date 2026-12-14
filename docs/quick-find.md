@@ -261,6 +261,7 @@ For full-text search, press <kbd>/</kbd> or use the search bar (top right).
 - **Plural designations (*Gunatit Gurus*, open question)** → [10.3.4](discussions/gurus-and-honorifics.md#1034-the-brahmaswarup-gurus)
 - **Plurals – abbreviations** → [3.12.6](editorial/abbreviations.md#3126-plurals-of-abbreviations)
 - **Plurals – Indic words** → [3.7](editorial/plurals.md)
+- **Plurals – words ending in -sh, -ch, -s (*deshes*, *kalashes*)** → [3.7.1.4](editorial/plurals.md#3714-words-ending-in-s-sh-ch-x-or-z)
 - **Plurals – single letters (*p's and q's*)** → [3.14.4](editorial/apostrophes.md#3144-plurals-of-abbreviations-and-single-letters)
 - **Possessives** → [3.14](editorial/apostrophes.md)
 - **Predicative adjectives (Rule 2)** → [3.5.1.2](editorial/doctrinal-titles.md#3512-rule-2-generic-descriptions-of-qualities-or-states-all-lowercase)

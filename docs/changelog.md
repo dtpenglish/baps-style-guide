@@ -7,6 +7,9 @@ The format follows [Keep a Changelog](https://keepachangelog.com/). Versions are
 
 ## [1.31] – 2026-12-14
 
+### Added
+- **Plurals of words ending in -s, -sh, -ch, -x, or -z** ([3.7.1.4](editorial/plurals.md#3714-words-ending-in-s-sh-ch-x-or-z)). They take *-es*: *deshes*, *doshes*, *kalashes* – not *deshs*. Doctrinal designations follow the same rule (*Satpurushes*); their capitalization stays open at 10.3.4.
+
 ### Changed
 - **5.6 Indic Loanwords in the OED updated** ([5.6](diacritics/indic-loanwords.md)). The list is now built from the confirmed loanwords list (v1.1): 781 words, each checked on the OED for an Indic source language. 286 words are added, among them *acharya*, *advaita*, *bhakta*, *Diwali*, *kirtan*, *samsara*, and *shastra*. 189 words that are not on the confirmed list are taken out, including words the OED derives from Persian, Arabic, or other languages (*bazaar*, *monsoon*, *saffron*) and words not confirmed in the OED. *Brahma* (the deity of creation) is now listed; its SAP column points to the macron exception at [5.2.3](diacritics/sap-policy.md#523-the-one-exception-in-prose).
 - **3.6.6 Indic Word List: *satpurush*, *sud*, and *vad* are not in the OED** ([3.6.6](editorial/italics.md#366-indic-word-list)). Their 'In the OED' column, marked *To check*, now reads *No*; none is on the confirmed loanwords list. Their treatment is unchanged: italic, and *sud* and *vad* lowercase always. The point is removed from [Undecided Points](undecided-points.md).
