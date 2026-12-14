@@ -1,6 +1,6 @@
 ﻿# 9.2 File Versioning Rules
 
-*Last reviewed by the SAP DTP team: 2026-05-13.*
+*Last reviewed by the SAP DTP team: 2026-12-13.*
 
 !!! danger "Non-negotiable"
     Every file output – script, Word document, Excel file, PDF, or any other deliverable – must carry an incremented version number in **both** the filename and an internal version string. **Never overwrite a previous version.** Each new file is the next version.
@@ -12,6 +12,7 @@ When you produce a new revision of any file:
 2. Update any internal version string inside the file to match.
 3. Save as a new file. Do not overwrite the previous version.
 4. The previous version stays where it is.
+5. **Compare the new file with the previous version.** After any round of changes, and after any hand edit, check what has changed and account for every difference you did not intend. An unexplained difference is an error until shown otherwise.
 
 ## 9.2.2 Versioning Scheme
 | Change type | Version bump |
@@ -53,7 +54,7 @@ We have lost real work – and worse, lost the ability to *prove* what changed w
 Beyond rollback, versioning gives us:
 
 - **Audit:** a clear trail of what changed, when, and by whom.
-- **Diffing:** the ability to compare two versions to understand a change.
+- **Diffing:** the ability to compare two versions to understand a change – which is why the comparison is a required step ([9.2.1](#921-the-rule), step 5).
 - **Collaboration:** colleagues can refer to "the v4.38 behaviour" unambiguously.
 - **Confidence:** you can experiment knowing the previous version is intact.
 
@@ -65,5 +66,5 @@ This rule should be applied to every file output **without being asked**. If you
 
 For Claude-assisted work, the rule is encoded in the team's working memory: every Claude session producing a file output is expected to apply versioning without being prompted.
 
-## 9.2.8 Related
-- [File Naming](file-naming.md) – broader filename conventions
+## 9.2.8 See Also
+- [9.3 File Naming](file-naming.md) – the wider filename conventions.

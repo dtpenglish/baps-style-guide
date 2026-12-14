@@ -32,3 +32,8 @@ The dot-separated naming sorts cleanly in the Paragraph Styles panel and groups 
 - Style mapping for EPUB export (which paragraph styles map to which HTML tags)
 
 Contributions welcome – see [Feedback](../feedback.md) to suggest naming changes before they're applied.
+
+## 6.2.4 See Also
+- [6.3 Character Styles](character-styles.md) – inline styles inside a paragraph.
+- [6.4 Object Styles](object-styles.md) – frames, images, and captions.
+- [7.1 EPUB Accessibility](../epub/index.md) – why style structure matters for EPUB export.

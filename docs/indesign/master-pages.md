@@ -13,3 +13,7 @@
 - Special master pages (chapter openers, full-bleed images, etc.)
 
 Add screenshots and example settings as the page is fleshed out.
+
+## 6.5.2 See Also
+- [6.2 Paragraph Styles](paragraph-styles.md) – the styles used in running heads and folios.
+- [9.4.2 Prepress Checklist](../workflows/checklists.md#942-prepress-checklist) – checking running heads and page numbers before press.

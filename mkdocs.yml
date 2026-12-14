@@ -8,7 +8,7 @@
 site_name: BAPS SAP Style Guide
 site_description: >-
   Editorial, design, and production conventions for BAPS Swaminarayan Aksharpith (SAP),
-  the publishing house of BAPS Swaminarayan Sanstha — covering Sanskrit, Gujarati,
+  the publishing house of BAPS Swaminarayan Sanstha – covering Sanskrit, Gujarati,
   Hindi, and English materials.
 site_author: BAPS SAP Team
 site_url: https://dtpenglish.github.io/baps-style-guide/
@@ -25,6 +25,7 @@ edit_uri: edit/main/docs/
 # ---------------------------------------------------------------
 theme:
   name: material
+  custom_dir: overrides          # main.html: passes version and sync data to the header badge
   language: en
   features:
     - navigation.tabs
@@ -98,7 +99,7 @@ plugins:
   #   python build-pdf.py
   - print-site:
       add_to_navigation: false
-      print_page_title: "BAPS SAP Style Guide — Print Edition"
+      print_page_title: "BAPS SAP Style Guide – Print Edition"
       add_print_site_banner: false
       enumerate_headings: false
       enumerate_figures: false
@@ -108,6 +109,8 @@ plugins:
       toc_depth: 2
       add_cover_page: true
       cover_page_template: "resources/cover.html.j2"
+      exclude:
+        - access.md   # the Site Access page works only on the website
 
 # ---------------------------------------------------------------
 # Markdown extensions
@@ -150,6 +153,7 @@ markdown_extensions:
       smart_ellipses: false
   - pymdownx.tasklist:
       custom_checkbox: true
+      clickable_checkbox: true     # readers can tick the 9.4 checklists on screen
   # Standard
   - tables
   - footnotes
@@ -166,12 +170,15 @@ markdown_extensions:
 # Navigation — top-level structure
 # ---------------------------------------------------------------
 nav:
+  # Tabs group the numbered Parts by area. Parts stay in numeric order
+  # (the PDF follows this order), and Part numbers are unchanged.
   - Home: index.md
-  - Quick Find: quick-find.md
-  - Concepts: concepts/index.md
-  - Translation:
-      - "2.1 Translation & Transliteration": translation/index.md
-      - "2.2 Translation Rules": translation/translation-rules.md
+  - Concepts & Translation:
+      - Concepts: concepts/index.md
+      - Translation:
+          - "2.1 Translation & Transliteration": translation/index.md
+          - "2.2 Translation Rules": translation/translation-rules.md
+          - "2.3 Preferred Renderings": translation/renderings.md
   - Editorial:
       - "3.1 Editorial": editorial/index.md
       - "3.2 Tone & Voice": editorial/tone-and-voice.md
@@ -188,56 +195,103 @@ nav:
       - "3.13 Vertical Lists": editorial/lists.md
       - "3.14 Apostrophes & Possessives": editorial/apostrophes.md
       - "3.15 Citations & References": editorial/citations.md
-  - Tithis: tithis/index.md
-  - Diacritics:
-      - "5.1 Diacritics & Transliteration": diacritics/index.md
-      - "5.2 SAP Diacritics Policy": diacritics/sap-policy.md
-      - "5.3 Macron-Only Convention": diacritics/macron-convention.md
-      - "5.4 Glossary Reference": diacritics/glossary-reference.md
-  - InDesign:
-      - "6.1 InDesign": indesign/index.md
-      - "6.2 Paragraph Styles": indesign/paragraph-styles.md
-      - "6.3 Character Styles": indesign/character-styles.md
-      - "6.4 Object Styles": indesign/object-styles.md
-      - "6.5 Master Pages": indesign/master-pages.md
-  - EPUB:
-      - "7.1 EPUB Accessibility": epub/index.md
-      - "7.2 Alt Text Guidelines": epub/alt-text.md
-      - "7.3 Reading Order": epub/reading-order.md
-  - Scripts:
-      - "8.1 Scripts & Tools": scripts/index.md
-      - "8.2 JSX Scripts Reference": scripts/jsx-reference.md
-  - Workflows:
-      - "9.1 Workflows": workflows/index.md
-      - "9.2 File Versioning Rules": workflows/versioning.md
-      - "9.3 File Naming": workflows/file-naming.md
-  - Discussions:
-      - "10.1 Open Discussions": discussions/index.md
-      - "10.2 Sanstha & Mandirs": discussions/sanstha-and-mandirs.md
-      - "10.3 Gurus & Honorifics": discussions/gurus-and-honorifics.md
-      - "10.4 Shastras": discussions/shastras.md
-      - "10.5 Indic Words": discussions/indic-words.md
-      - "10.6 Transliteration": discussions/transliteration.md
-      - "10.7 Base Style Manual": discussions/base-style-manual.md
-  - Pitfalls: pitfalls/index.md
-  - Downloads: downloads/index.md
-  - Feedback: feedback.md
-  - Changelog: changelog.md
+      - "3.16 Departures from CMS": editorial/departures-from-cms.md
+      - "3.17 Grammar & Usage": editorial/grammar-usage.md
+      - "3.18 Spelling": editorial/spelling.md
+      - "3.19 American-Ruled Books": editorial/american-english.md
+  - Tithis & Diacritics:
+      - Tithis: tithis/index.md
+      - Diacritics:
+          - "5.1 Diacritics & Transliteration": diacritics/index.md
+          - "5.2 SAP Diacritics Policy": diacritics/sap-policy.md
+          - "5.3 Macron-Only Convention": diacritics/macron-convention.md
+          - "5.4 Glossary Reference": diacritics/glossary-reference.md
+          - "5.5 Spelling Variants": diacritics/spelling-variants.md
+          - "5.6 Indic Loanwords in the OED": diacritics/indic-loanwords.md
+  - Production:
+      - InDesign:
+          - "6.1 InDesign": indesign/index.md
+          - "6.2 Paragraph Styles": indesign/paragraph-styles.md
+          - "6.3 Character Styles": indesign/character-styles.md
+          - "6.4 Object Styles": indesign/object-styles.md
+          - "6.5 Master Pages": indesign/master-pages.md
+      - EPUB:
+          - "7.1 EPUB Accessibility": epub/index.md
+          - "7.2 Alt Text Guidelines": epub/alt-text.md
+          - "7.3 Reading Order": epub/reading-order.md
+      - Scripts:
+          - "8.1 Scripts & Tools": scripts/index.md
+          - "8.2 JSX Scripts Reference": scripts/jsx-reference.md
+      - Workflows:
+          - "9.1 Workflows": workflows/index.md
+          - "9.2 File Versioning Rules": workflows/versioning.md
+          - "9.3 File Naming": workflows/file-naming.md
+          - "9.4 Editing & Prepress Checklists": workflows/checklists.md
+          - "9.5 Book Style Sheets": workflows/style-sheets.md
+  - Discussions & Pitfalls:
+      - Discussions:
+          - "10.1 Open Discussions": discussions/index.md
+          - "10.2 Sanstha & Mandirs": discussions/sanstha-and-mandirs.md
+          - "10.3 Gurus & Honorifics": discussions/gurus-and-honorifics.md
+          - "10.4 Shastras": discussions/shastras.md
+          - "10.5 Indic Words": discussions/indic-words.md
+          - "10.6 Transliteration": discussions/transliteration.md
+          - "10.7 Base Style Manual": discussions/base-style-manual.md
+          - "10.8 Glossary Conventions": discussions/glossary-conventions.md
+      - Pitfalls: pitfalls/index.md
+  - Resources:
+      - Quick Find: quick-find.md
+      - Reference Lists: reference-lists.md
+      - Undecided Points: undecided-points.md
+      - Downloads: downloads/index.md
+      - Feedback: feedback.md
+      - Changelog: changelog.md
+      - Site Access: access.md
 
 # ---------------------------------------------------------------
 # Extra
 # ---------------------------------------------------------------
 extra:
   generator: false
+  # Address for the 'Suggest a change' links on every page and section
+  # (docs/assets/javascripts/page-feedback.js). Also used on the Feedback page.
+  feedback_email: dtp.english@in.baps.org
+
+  # Site access levels: Admin, Editor, User (docs/assets/javascripts/access.js,
+  # page docs/access.md). The Admin decides here what Editors and Users do NOT
+  # see; Admin always sees everything, and Home and Site Access are always
+  # shown. A visitor without a passcode is a User. The easiest way to change
+  # the two *_hidden lists: sign in as Admin on the Site Access page, tick
+  # the boxes in the full list of the guide, and paste the lines it gives.
+  # This only HIDES things in the browser – it is not security: every page,
+  # the PDF, and this repository stay publicly readable.
+  access:
+    # Page elements that can be hidden: a label and the CSS selectors.
+    elements:
+      edit:
+        label: Edit and view-source buttons, GitHub links
+        hide: ".md-content__button, .md-header__source, .md-nav__source, .md-social__link[href*='github.com']"
+      sync:
+        label: Version and sync badge in the header
+        hide: ".sg-status"
+      suggest:
+        label: "'Suggest a change' pencils and page box"
+        hide: ".sg-suggest, .sg-feedback"
+    # What each level does not see. Entries: a page ('changelog/'), every
+    # page under a folder ('indesign/*'), or an element name ('edit').
+    editor_hidden: []
+    user_hidden: ["indesign/*", "epub/*", "scripts/*", "workflows/*", "downloads/", "changelog/", "edit", "sync"]
+    # SHA-256 of 'sg-access:' + passcode. Make a new one on the Site Access
+    # page (Admin section) and paste it here.
+    passcodes:
+      admin: c4fc1c9558b07cdadc9688d9df00f53d830f8fb6a26925de44af7da458900fc7
+      editor: d1bffa1b792d0a19ac2de72540045d00ee1e9cf341dd6b7ed07437a45d76a1bc
   social:
     - icon: fontawesome/brands/github
       link: https://github.com/dtpenglish
-  version:
-    provider: mike
-    default: latest
 
 copyright: >
-  Copyright © BAPS Swaminarayan Sanstha — DTP Team.
+  Copyright © BAPS Swaminarayan Sanstha – DTP Team.
   Internal style guide for production use.
 
 # ---------------------------------------------------------------
@@ -249,3 +303,15 @@ extra_css:
 
 extra_javascript:
   - assets/javascripts/extra.js
+  - assets/javascripts/site-status.js   # version and sync badge in the header
+  - assets/javascripts/page-feedback.js # 'Suggest a change' links on pages and sections
+  - assets/javascripts/loanwords.js     # filter box on 5.6 Indic Loanwords
+  - assets/javascripts/access.js        # Admin / Editor / User levels (extra.access)
+
+# ---------------------------------------------------------------
+# Hooks — hooks/site_info.py reads the version from the latest
+# changelog entry and the Git state of the build, for the header
+# badge, the Home page, and the PDF cover.
+# ---------------------------------------------------------------
+hooks:
+  - hooks/site_info.py

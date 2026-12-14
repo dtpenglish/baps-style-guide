@@ -50,6 +50,6 @@ Before EPUB export:
 
 A few minutes of listening to the actual narration catches problems that visual scanning misses every time.
 
-## 7.3.7 Related
-- [Alt Text Guidelines](alt-text.md) – how to write the text screen readers will narrate for images
-- [Scripts & Tools](../scripts/index.md) – `ArticleBuilder.jsx` reference
+## 7.3.7 See Also
+- [7.2 Alt Text Guidelines](alt-text.md) – writing the text screen readers read out for images.
+- [8.2.1 ArticleBuilder.jsx](../scripts/jsx-reference.md#821-articlebuilderjsx) – the script that builds the Articles panel.

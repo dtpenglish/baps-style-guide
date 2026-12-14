@@ -570,3 +570,38 @@ p, li, blockquote {
   page-break-inside: avoid;
   break-inside: avoid;
 }
+
+/* ---------------------------------------------------------------
+   Home page in print: drop the buttons and the coloured hero;
+   chips print as a plain run of links.
+   --------------------------------------------------------------- */
+.sg-actions,
+.sg-status {
+  display: none !important;
+}
+.sg-hero {
+  background: none !important;
+  color: inherit !important;
+  padding: 0 !important;
+}
+/* Multi-column lists make Chromium shrink the whole PDF (body text
+   drops from 10pt to 7pt), so the Home lists print in one column. */
+.md-typeset .sg-chips ul,
+.md-typeset .sg-tasks ul,
+.md-typeset .sg-areas.grid.cards ul ul {
+  columns: auto !important;
+}
+
+/* 'Suggest a change' links are for the website only */
+.sg-suggest,
+.sg-feedback {
+  display: none !important;
+}
+
+/* 5.6 Indic Loanwords: the list is not printed in the Style Guide PDF
+   (it has its own PDF, sap-indic-loanwords.pdf, printed with
+   resources/loanwords-print.css). A note takes its place. */
+#sg-lw-filter,
+.md-typeset .sg-lw-table,
+.md-typeset .sg-lw-download { display: none !important; }
+.md-typeset .sg-lw-print-note { display: block !important; }

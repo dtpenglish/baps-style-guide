@@ -11,6 +11,6 @@ Production conventions for our InDesign work – paragraph styles, character sty
 - [Master Pages](master-pages.md) – header, footer, and page-number conventions
 
 ## 6.1.2 Environment
-- **InDesign** – the latest stable release (currently InDesign 2025; keep this page in step with whatever version the team has standardised on). Windows 11 host.
+- **InDesign** – the latest stable release (currently InDesign 2025; keep this page in step with whatever version the team has standardized on). Windows 11 host.
 - **Scripts panel** (Window → Utilities → Scripts) is the standard execution path for our JSX scripts.
 - Latest versions of all team scripts are on the [Downloads](../downloads/index.md) page; usage notes are in [Scripts & Tools](../scripts/index.md).

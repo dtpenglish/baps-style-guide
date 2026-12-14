@@ -1,13 +1,16 @@
 ﻿# 2.2 Translation Rules
 
-*Last reviewed by the SAP DTP team: 2026-05-13.*
+*Last reviewed by the SAP DTP team: 2026-12-13.*
 
 The rules below apply to all SAP English publications.
 
 ## 2.2.1 Core Principles
 - Translations should be in **clear, idiomatic English**. Instead of a word-for-word translation, try to match the tone and flow of the original text. Translate so that readers are not confused.
+- Watch for **Gujarati sentence patterns** carried into English – *all … not*, *by sitting on*, *…, thus …ing*, *do darshan*. See [11.3 Translation-from-Gujarati Patterns](../pitfalls/index.md#113-translation-from-gujarati-patterns).
+- Keep **technical terms** untranslated – for example *antahkaran*, *upasana*, *swadharma* – and gloss them on first mention. Translate ordinary words. For the preferred English of recurring terms, see [2.3 Preferred Renderings](renderings.md).
 - Use **English-language punctuation**.
 - Consult the [SAP Word List / glossary](../diacritics/glossary-reference.md) for preferences among common spellings. If a word is not in the list, transliterate it according to the conventions in this guide.
+- Fidelity in scripture translation – keeping the meaning, sequence, and emphasis of the source, and giving clarification in notes or the glossary – is under discussion: see [10.1.2.1 Fidelity in Scripture Translation](../discussions/index.md#10121-fidelity-in-scripture-translation).
 
 ## 2.2.2 When to Anglicize (use OED Spelling)
 - If a suitable **anglicized term exists** for a word, use it.
@@ -48,7 +51,19 @@ Non-English names of prominent political or cultural figures are spelled accordi
 - Mahatma Gandhi
 - Sachin Tendulkar
 
-## 2.2.6 Quick Decision Tree
+## 2.2.6 Gujarati-Based Spellings
+Use the established BAPS spellings, which follow Gujarati pronunciation. Do not convert them to Sanskrit forms.
+
+- ✅ Vachanamrut, Purushottam, Akshar, Ramayan
+- ❌ Vachanamrita, Purushottama, Akshara, Ramayana
+
+**Established exceptions** keep the Sanskrit-based form: Vedanta, Sampradaya, Gita, guna.
+
+**Exact Sanskrit quotations** keep their Sanskrit forms.
+
+For accepted spellings and their variants, see [5.5 Spelling Variants](../diacritics/spelling-variants.md).
+
+## 2.2.7 Quick Decision Tree
 ```
 Is the word in the OED?
 ├── Yes → Use the OED spelling. Roman, no italics, no diacritics.
@@ -60,7 +75,10 @@ Is the word in the OED?
     │            diacritics per project (see Diacritics).
 ```
 
-## 2.2.7 See Also
-- [Italics rules](../editorial/italics.md) – the formatting consequence of these decisions.
-- [Quotation marks for translations](../editorial/quotation-marks.md) – how to present a transliteration alongside its translation.
-- [Open discussions: Transliteration](../discussions/transliteration.md) – unresolved transliteration choices that the team is still discussing.
+## 2.2.8 See Also
+- [2.3 Preferred Renderings](renderings.md) – the preferred English for recurring Gujarati terms.
+- [3.6 Italics](../editorial/italics.md) – the formatting result of these decisions.
+- [3.9 Quotation Marks](../editorial/quotation-marks.md) – presenting a transliteration with its translation.
+- [5.4 Glossary Reference](../diacritics/glossary-reference.md) – the agreed spelling of each term.
+- [5.5 Spelling Variants](../diacritics/spelling-variants.md) – accepted spellings and their variants.
+- [10.6 Transliteration](../discussions/transliteration.md) – transliteration choices the team is still discussing.

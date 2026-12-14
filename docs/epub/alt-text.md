@@ -57,6 +57,6 @@ Before exporting an EPUB:
 2. Confirm decorative images are tagged as such (Object Export Options → Alt Text → Custom → leave blank, or select 'From Structure' with appropriate tagging).
 3. After EPUB export, run **DAISY Ace** for an accessibility report. Address any 'image without alternative text' warnings before delivery.
 
-## 7.2.8 Related
-- [Reading Order](reading-order.md) – how images fit into the document's narrative sequence
-- [Scripts & Tools](../scripts/index.md) – `AddAltText.jsx` reference
+## 7.2.8 See Also
+- [7.3 Reading Order](reading-order.md) – how images fit into the reading sequence.
+- [8.2.2 AddAltText.jsx](../scripts/jsx-reference.md#822-addalttextjsx) – the script that applies alt text.

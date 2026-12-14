@@ -38,5 +38,5 @@ Keep working files in their publication folder. Move reusable assets (scripts, s
 - Don't use 'final', 'FINAL', 'really-final', 'USE-THIS-ONE', or similar markers. Use the version number – that's what it's for.
 - Don't bury versioning inside the filename: `v1.2-glossary.xlsx` sorts unhelpfully. Put the version near the end: `glossary_v1.2.xlsx`.
 
-## 9.3.5 Related
-- [Versioning Rules](versioning.md) – the version-number rule itself
+## 9.3.5 See Also
+- [9.2 File Versioning Rules](versioning.md) – the version-number rule itself.

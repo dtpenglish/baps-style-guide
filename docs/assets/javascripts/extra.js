@@ -58,3 +58,40 @@
     init();
   }
 })();
+
+/* ---------------------------------------------------------------
+   Sidebar: the open page's entry shows its section list. Clicking
+   that entry again folds the list, so the chapter list is visible
+   without scrolling; another click unfolds it.
+   Companion stylesheet: extra.css.
+   --------------------------------------------------------------- */
+
+(function () {
+  function init() {
+    var toc = document.querySelector(".md-nav--primary .md-nav--secondary");
+    if (!toc) return;
+    var item = toc.parentElement;            // li.md-nav__item--active
+    var link = item.querySelector(":scope > a.md-nav__link");
+    if (!link || item.classList.contains("sg-toc-owner")) return;
+
+    item.classList.add("sg-toc-owner");
+    if (item.parentElement) item.parentElement.classList.add("sg-toc-parent");
+    link.setAttribute("aria-expanded", "true");
+    link.title = "Click to hide or show this page's sections";
+
+    link.addEventListener("click", function (e) {
+      // Ctrl/Cmd-click etc. still open the page normally.
+      if (e.ctrlKey || e.metaKey || e.shiftKey || e.button !== 0) return;
+      e.preventDefault();
+      var closed = item.classList.toggle("sg-toc-closed");
+      link.setAttribute("aria-expanded", closed ? "false" : "true");
+      link.scrollIntoView({ block: "nearest" });
+    });
+  }
+
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", init);
+  } else {
+    init();
+  }
+})();

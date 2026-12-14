@@ -5,7 +5,7 @@
 Open questions on naming, citing, and formatting our scriptural texts.
 
 !!! success "Several questions on this page have been resolved"
-    The italicization, citation format, and section-separator questions in 10.4.1 are now settled — see [3.15.7 Hindu Shastra Citations](../editorial/citations.md#3157-hindu-shastra-citations). The 'Shri' question at 10.4.2 remains open.
+    The italicization, citation format, and section-separator questions in 10.4.1 are now settled – see [3.15.7 Hindu Shastra Citations](../editorial/citations.md#3157-hindu-shastra-citations). The 'Shri' question at 10.4.2 remains open.
 
 ## 10.4.1 Title Forms
 
@@ -31,3 +31,7 @@ The same question applies to *Shriharililakalpataru* and similar compound titles
 
 ## 10.4.3 Have an Opinion?
 Propose a citation format via [Feedback](../feedback.md) – use a subject like *Shastras: …*.
+
+## 10.4.4 See Also
+- [3.15.7 Hindu Shastra Citations](../editorial/citations.md#3157-hindu-shastra-citations) – the agreed citation rules.
+- [3.16 Departures from CMS](../editorial/departures-from-cms.md) – roman shastra titles and unpunctuated references.

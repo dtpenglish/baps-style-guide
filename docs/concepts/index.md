@@ -13,7 +13,7 @@ For most language pairs (e.g. Gujarati–English), building a usable romanizatio
 Anglicization is the modifying of non-English words, names and phrases to make them easier to spell, pronounce or understand in English. It refers to the respelling of non-English words, often to a greater extent than in romanization. **Anglicized words are listed in English dictionaries.**
 
 !!! tip "Why this matters editorially"
-    If a word appears in the OED, it is anglicized: spell it as the OED spells it, do not italicize it, do not add diacritics. *Dharma*, *dal*, *puri* are anglicized – so they're set in roman, not italic. See the [Translation & Transliteration Guide](../translation/index.md).
+    If a word appears in the OED, it is anglicized: spell it as the OED spells it, do not italicize it, do not add diacritics. *Dharma*, *dal*, *puri* are anglicized – so they're set in roman, not italic. The Indian-origin words in the OED are listed at [5.6 Indic Loanwords in the OED](../diacritics/indic-loanwords.md). See the [Translation & Transliteration Guide](../translation/index.md).
 
 ## 1.3 Translation
 Translation is the process of converting the meanings of written or spoken words or text from the source language into the target language using the words and grammar of that target language. The focus lies totally on conveying the original meaning of the source language text so that it can be understood by those who use the target language.
@@ -41,7 +41,7 @@ Transliteration may be considered a subset of translation, since untranslatable 
 
 A typical SAP page may contain all four at once: a translated narrative (translation), with embedded *italicized non-English terms* (transliteration / romanization) and a few *dharma*, *guru*, *yoga* (anglicization).
 
-## 1.6 Where These Rules Apply
-- [Translation & Transliteration Guide](../translation/index.md) – the rules that flow from these concepts (when to translate, when to transliterate, when to use the OED spelling).
-- [Editorial – Italics](../editorial/italics.md) – the formatting consequence (italicize transliterations, leave anglicized words in roman).
-- [Diacritics & Transliteration](../diacritics/index.md) – how we render long vowels and unfamiliar consonants in transliteration.
+## 1.6 See Also
+- [2.1 Translation & Transliteration](../translation/index.md) – the rules that follow from these concepts: when to translate, when to transliterate, when to use the OED spelling.
+- [3.6 Italics](../editorial/italics.md) – the formatting result: transliterations in italic, anglicized words in roman.
+- [5.1 Diacritics & Transliteration](../diacritics/index.md) – how long vowels and unfamiliar consonants are written in transliteration.

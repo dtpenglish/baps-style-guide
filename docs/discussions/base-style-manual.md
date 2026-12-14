@@ -2,7 +2,10 @@
 
 *Last reviewed by the SAP DTP team: 2026-05-13.*
 
-Open question on whether to adopt a professionally published style manual as the base for SAP.
+!!! success "Resolved – 13 December 2026"
+    SAP has adopted the **Chicago Manual of Style, 18th edition, with British spelling** as its base manual. See [3.1.4 Base Style Manual](../editorial/index.md#314-base-style-manual); every point where SAP differs from CMS is listed in [3.16 Departures from CMS](../editorial/departures-from-cms.md). The discussion below is kept as the record.
+
+The question was whether to adopt a professionally published style manual as the base for SAP.
 
 > Should we adopt a professionally published style manual as our base? E.g., Chicago Manual of Style, Associated Press Manual, Oxford,…
 >
@@ -26,4 +29,8 @@ Adopting (for example) the *Chicago Manual of Style* would mean: 'If this guide 
 - **Scope of departures** – every departure adds maintenance cost. The fewer the better.
 
 ## 10.7.4 Have an Opinion?
-Send your view via [Feedback](../feedback.md) – use a subject like *Base manual: <CMOS / AP / Oxford / other>*.
+To propose a change to the base manual or one of its departures, use [Feedback](../feedback.md).
+
+## 10.7.5 See Also
+- [3.1.4 Base Style Manual](../editorial/index.md#314-base-style-manual) – the decision.
+- [3.16 Departures from CMS](../editorial/departures-from-cms.md) – every place SAP style differs from CMS.

@@ -2,9 +2,17 @@
 This guide is yours. If you spot a typo, find a rule unclear, disagree with a convention, or want to suggest something new – please tell us.
 
 ## Send Feedback
-The fastest way is to email the maintainer:
+The fastest way is from the page itself:
 
-[:material-email-outline: Email the maintainer](mailto:dtp.english@in.baps.org?subject=BAPS%20Style%20Guide%20Feedback&body=Page%3A%20%0A%0AFeedback%3A%0A){ .md-button .md-button--primary }
+- **For a section:** point at its heading and click the pencil (✎) beside it.
+- **For a whole page:** use **Suggest a change to this page** at the foot of the page.
+
+Either link opens Gmail in a new tab, with an email to the maintainer already filled in: the page, the section number, and a link.
+
+For anything else, email the maintainer directly:
+
+[:material-email-outline: Email the maintainer](https://mail.google.com/mail/?view=cm&fs=1&to=dtp.english@in.baps.org&su=BAPS%20Style%20Guide%20Feedback&body=Page%3A%20%0A%0AFeedback%3A%0A){ .md-button .md-button--primary target="_blank" rel="noopener" }
+[Use your email app](mailto:dtp.english@in.baps.org?subject=BAPS%20Style%20Guide%20Feedback&body=Page%3A%20%0A%0AFeedback%3A%0A){ .md-button }
 
 When emailing, please include:
 
@@ -12,7 +20,7 @@ When emailing, please include:
 - **Type of feedback** – typo / unclear rule / disagreement / new suggestion / question.
 - **Your suggestion** – what you'd like to see, or a short example.
 
-The mailto link above pre-fills the subject and a structured body for you.
+Both buttons pre-fill the subject and a structured body for you.
 
 ## What Happens Next
 The maintainer reviews feedback and either:

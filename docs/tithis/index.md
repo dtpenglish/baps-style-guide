@@ -1,6 +1,6 @@
 ﻿# 4 Tithis
 
-*Last reviewed by the SAP DTP team: 2026-05-13.*
+*Last reviewed by the SAP DTP team: 2026-12-13.*
 
 How to write the names of the days of the lunar fortnight in BAPS English publications.
 
@@ -50,6 +50,8 @@ Each example shows the rule applied in a different sentence shape:
 - The festival fell on Bhadarvo *vad* **Atham** – Janmashtami.
 - Between **Punam** and **Amas** lies the dark fortnight of *Shravan*.
 - The *patotsav* is held annually on Maha *sud* **Bij**.
+
+**Check converted dates.** A Gregorian equivalent given with a tithi, such as *(28 November 2023)* above, comes from a calendar source and is not changed without checking that source. There is no universal year subtraction: the gap between the V.S. year and the Gregorian year changes during the year, so a fixed figure gives the wrong year for part of it. For the full date format, see [3.8.6.3 Hindu-Calendar Dates](../editorial/numbers.md#3863-hindu-calendar-dates).
 
 ## 4.4 Why This Is the Rule
 Three Chicago Manual of Style (CMS) clauses converge on the same answer; Hart's Rules (the BrE counterpart) reaches it identically.
@@ -122,16 +124,40 @@ This treatment differs from the tithis themselves (which are roman, capitalized)
 The Sanskrit equivalents *shukla paksha* and *krishna paksha* follow the same form – italic, lowercase – when used in their generic sense.
 
 ### 4.6.3 Variant Spellings
-A handful of tithi names have variant English spellings in current circulation. The forms above are the SAP-preferred spellings:
+Tithi and month names, and the parts of a date line, have variant English spellings in current circulation. The forms in the tables on this page are the SAP-preferred spellings; use them in place of the variants below.
+
+**Tithis**
 
 | Preferred | Sometimes seen |
 |---|---|
 | Bij | Beej |
 | Choth | Chouth, Chauth |
+| Pancham | Panchmi |
 | Chhath | Chhat, Chath |
 | Atham | Aatham, Aatam |
+| Nom | Navmi |
+| Dasham | Dashmi |
 | Punam | Poonam |
 | Amas | Amaas, Amavas |
+
+**Months** (see [4.6.6](#466-the-12-gujarati-months))
+
+| Preferred | Sometimes seen |
+|---|---|
+| Kartak | Kartik |
+| Jeth | Jyeṣhṭha *(Jyeshtha is the Sanskrit form – see 4.6.6)* |
+| Bhadarvo | Bhadarva, Bhādarvā |
+
+**Other parts of the date line**
+
+| Preferred | Sometimes seen |
+|---|---|
+| *sud* | sudi, *shukla paksha* *(Sanskrit form)* |
+| *vad* | vadi, *krishna paksha* *(Sanskrit form)* |
+| Named tithi: Posh *vad* Teras | Numbered tithi: Posh vadi 13 |
+| V.S. 1876 | Samvat 1876 |
+
+Where a passage quotes a source text exactly, keep the source's spelling. Within a publication, a deliberate choice of Sanskrit forms ([4.6.4](#464-sanskrit-forms-in-english-text)) is not a variant.
 
 For unsettled variants, see the live discussion in [Open Discussions: Transliteration](../discussions/transliteration.md).
 
@@ -142,7 +168,7 @@ Sanskrit forms (*Pratipada*, *Dwitiya*, *Purnima*, etc.) follow the same rule �
 
 The Sanskrit form is appropriate where the source text uses it, or where the readership is more familiar with Sanskrit calendar terms. Within a single publication, **be consistent** – don't mix *Punam* and *Purnima* arbitrarily.
 
-### 4.6.5 When a Tithi Appears inside an Italicized Phrase
+### 4.6.5 When a Tithi Appears Inside an Italicized Phrase
 If an entire phrase is italicized (e.g. a Sanskrit or Gujarati line being quoted), the tithi name participates in that italicization and is set italic too – same as any other word would be:
 
 > The verse begins, *"māgha-māsi sitā-pakṣe pratipadī…"*
@@ -182,7 +208,8 @@ Used with a fortnight designator and a tithi to form a date:
 In compound names with a tithi, the month behaves as a proper-noun modifier and stays cap roman – e.g. *Magshar Punam* (the full moon of Magshar), *Vaishakh Punam*.
 
 ## 4.7 See Also
-- [Editorial – Capitalization](../editorial/capitalization.md) – the broader SAP capitalization rules.
-- [Editorial – Italics](../editorial/italics.md) – the rule from which tithis are an exception.
-- [Translation Rules](../translation/translation-rules.md) – when to anglicize, transliterate, or use the OED form.
-- [Open Discussions: Transliteration](../discussions/transliteration.md) – other unresolved transliteration choices.
+- [3.3 Capitalization](../editorial/capitalization.md) – the broader SAP capitalization rules.
+- [3.6 Italics](../editorial/italics.md) – the rule to which tithis are an exception.
+- [2.2 Translation Rules](../translation/translation-rules.md) – when to anglicize, transliterate, or use the OED form.
+- [10.6 Transliteration](../discussions/transliteration.md) – other open transliteration choices.
+- [3.8.6 Dates](../editorial/numbers.md#386-dates) – Gregorian dates, date ranges, and the Hindu-calendar date line.

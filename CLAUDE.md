@@ -26,23 +26,33 @@ Every page and heading carries a stable reference number:
 
 ## Site structure
 
-| Part | Content | Pages |
-|---|---|---|
-| – | Home, Quick Find (A–Z topic index) | unnumbered |
-| 1 | Concepts | single page |
-| 2 | Translation | 2.1–2.2 |
-| 3 | Editorial | 3.1–3.15 |
-| 4 | Tithis | single page |
-| 5 | Diacritics | 5.1–5.4 |
-| 6 | InDesign | 6.1–6.5 |
-| 7 | EPUB | 7.1–7.3 |
-| 8 | Scripts | 8.1–8.2 |
-| 9 | Workflows | 9.1–9.3 |
-| 10 | Discussions | 10.1–10.7 |
-| 11 | Common Editorial Pitfalls | single page |
-| – | Downloads, Feedback, Changelog | unnumbered utility pages |
+| Tab | Part | Content | Pages |
+|---|---|---|---|
+| Home | – | Home (hub page) | unnumbered |
+| Concepts & Translation | 1 | Concepts | single page |
+| | 2 | Translation | 2.1–2.3 |
+| Editorial | 3 | Editorial | 3.1–3.19 |
+| Tithis & Diacritics | 4 | Tithis | single page |
+| | 5 | Diacritics | 5.1–5.6 |
+| Production | 6 | InDesign | 6.1–6.5 |
+| | 7 | EPUB | 7.1–7.3 |
+| | 8 | Scripts | 8.1–8.2 |
+| | 9 | Workflows | 9.1–9.5 |
+| Discussions & Pitfalls | 10 | Discussions | 10.1–10.8 |
+| | 11 | Common Editorial Pitfalls | single page |
+| Resources | – | Quick Find, Reference Lists, Undecided Points, Downloads, Feedback, Changelog, Site Access | unnumbered utility pages |
+
+**Tabs group Parts by area; they are not numbered and don't affect Part numbers.** Parts stay in numeric order inside the `nav:` block, because the PDF follows nav order. A new Part goes into the tab for its area, or gets a new tab if none fits.
+
+**Home page** ([docs/index.md](docs/index.md)) lists every chapter in its area cards and the most-used rules as links. When adding, renaming, or removing a chapter, update the cards as well as `nav:`. The 'What's New' list and the version line fill themselves from the changelog through `<!-- SG:... -->` placeholders.
+
+**Chapter layout** – every chapter follows one order: title, review line, one-line scope; optional unnumbered *Quick Decision* chart; the rules, each with its examples (a collapsible *Show me* block where useful); a summary table if any; *Open Questions* (or *Have an Opinion?* in Part 10) if any; and a numbered **See Also** as the last section. See Also links give the section number and full title, then a spaced en dash and a short reason: `- [3.6 Italics](italics.md) – when to italicize.` Chapter-list pages (2.1, 5.1, 6.1, 7.1, 8.1, 9.1, 10.1) need no See Also.
 
 **Utility pages carry no Part number** – neither the page title nor its headings. Don't number them.
+
+**When an open question or proposal is added or decided,** add or remove its row in [docs/undecided-points.md](docs/undecided-points.md).
+
+**When adding a word list or look-up table,** add a line for it to [docs/reference-lists.md](docs/reference-lists.md).
 
 **When adding or renaming a rule,** also update [docs/quick-find.md](docs/quick-find.md) and add an entry to [docs/changelog.md](docs/changelog.md). The changelog records substantial changes only – routine typo and formatting edits stay in the Git history.
 
@@ -50,26 +60,27 @@ Every page and heading carries a stable reference number:
 
 These are settled – don't re-debate:
 
-- **Spellings:** Oxford **-ize** (capitalize, organize, italicize). Protected words keep -ise: *advise, exercise, comprise, devise, supervise, surprise*. *Analyse* keeps -se.
-- **Headings:** Title Case throughout – first/last words and major words capitalized; lowercase articles, coordinating conjunctions, prepositions, and *to*.
+- **Base manual:** *Chicago Manual of Style*, **18th edition**, with British spelling. Stated once, at **3.1.4** (the only place the edition is named). Every departure from CMS is listed at **3.16 Departures from CMS** – when a rule changes so that it departs from CMS (or stops departing), update 3.16 in the same edit. **10.7** is resolved.
+- **Spellings:** Oxford **-ize** (capitalize, organize, italicize). Protected words keep -ise: *advise, exercise, comprise, devise, supervise, surprise*. *Analyse* keeps -se. *Learnt* (verb) / *learned* (adjective). Official spellings in names, titles, and trademarks are kept. Rule lives at **3.18**. American-ruled books: **3.19**.
+- **Headings:** Title Case throughout – first/last words and major words capitalized; lowercase articles, coordinating conjunctions, prepositions of four letters or fewer, and *to*; **prepositions of five letters or more are capitalized** (*Before*, *Inside*, *Through*). Both parts of a hyphenated compound capitalized. Rule lives at **3.4**.
 - **Body language:** British English, but with Oxford -ize spellings (resolved choice).
 - **Tithis:** Roman, capitalized, no italics, no diacritics – *Padvo, Bij, Trij, …, Punam, Amas*. Rule lives at **4** (single-page Part). The previously open question is resolved.
-- **Sud / vad:** Italic, lowercase, **always**, including in dates: *Magshar sud Padvo*. See **4.4**.
-- **Doctrinal adjective + noun:** Four-rule system in **3.5 Doctrinal Titles & Reverential Capitalization**. Notable: *Brahmaswarup Sadhu* (Rule 3 – adjective and reverential noun both cap roman). The earlier italic-lc-adjective treatment of Rule 3 was reversed; under the current rule, adjective + reverential noun for the Satpurush is cap-cap roman across the board.
+- **Sud / vad:** Italic, lowercase, **always**, including in dates: *Magshar sud Padvo*. See **4.6.2**.
+- **Doctrinal adjective + noun:** Four-rule system in **3.5 Doctrinal Titles & Reverential Capitalization**. Notable: *Brahmaswarup Sadhu* (Rule 3 – adjective and reverential noun both cap roman). The earlier italic-lc-adjective treatment of Rule 3 was reversed; under the current rule, adjective + reverential noun for the Satpurush is cap-cap roman across the board. Rule 3 stays but is **under Editorial Team review** (**10.3.8**); *Ekantik Bhakta* and plural designations (*Gunatit Gurus*) are open (**10.3.9**, **10.3.4**).
 - **Diacritics – two scoped policies:**
-  - **5.2 SAP Diacritics Policy:** no diacritics in headings, body, or legends of general-reader publications. Diacritics permitted in transliterations of verses.
+  - **5.2 SAP Diacritics Policy:** no diacritics in headings, body, or legends of general-reader publications – one named exception: *Brahmā* (the deity of creation) keeps its macron in prose, to distinguish it from *Brahma* (Aksharbrahma) (**5.2.3**). Diacritics permitted in transliterations of verses.
   - **5.3 Macron-Only Convention:** in-house convention for the BAPS glossary and editorial reference work – long *a* marked with **ā**.
   - These coexist because their **scopes differ**. Don't try to reconcile into one rule without team input.
-- **Italics:** Indic terms not in the OED → italic lowercase. OED-anglicized terms (*dharma, dal, puri, guru*) → roman, no italic, no diacritics. Names and festivals → roman, capped, no italic.
-- **Capitalization:** Common nouns lowercase; festivals and named days capitalized; *Earth* (planet) cap, *earth* (soil) lc; preferred phrasing 'cycle of births and deaths'.
-- **Punctuation:** Oxford comma always; typographers' (curly) quotes – single ' ' as the primary mark for highlighting / glosses / mottoes / scare quotes, double " " reserved for direct speech; **spaced en dash for parenthetical breaks (em dash NOT used)**; unspaced en dash for ranges and complex compounds; one space after a period; no period in acronyms (*BAPS, CMS, EPUB*); periods in *V.S., e.g., i.e.*
-- **Numbers:** Spell out **1–10** in narrative prose (*one*, *two*, … *ten*); use numerals from **11** onwards. Always numerals for measurements, ages, dates, percentages, currency, times, and statistics. Departure from CMS (which spells out 1–100). Rule lives at **3.8**.
+- **Italics:** Indic terms not in the OED → italic lowercase. OED-anglicized terms (*dharma, dal, puri, guru*) → roman, no italic, no diacritics. Names and festivals → roman, capped, no italic. Word-by-word treatment is listed in the **3.6.6** word list. Plural: italic *s* on an italic word, or the Gujarati plural – never both (**3.7**).
+- **Capitalization:** Common nouns lowercase; festivals and named days capitalized; *Earth* (planet) cap, *earth* (soil) lc; preferred phrasing 'cycle of births and deaths'. Pronouns for God lowercase (**3.3.2.18**). Titles of office lowercase standing alone (*the prime minister*). Parts of a book capitalized (*Chapter 5*) – a departure from CMS. Prefer *mandir* to *temple*.
+- **Punctuation:** Oxford comma always; typographers' (curly) quotes – single ' ' as the primary mark for highlighting / glosses / mottoes / scare quotes, double " " reserved for direct speech; **spaced en dash preferred for parenthetical breaks; em dash permitted but not preferred – one style per book**; logical placement of punctuation at a closing quotation mark (**3.10.1.1**); unspaced en dash for ranges and complex compounds; one space after a period; no period in acronyms (*BAPS, CMS, EPUB*); periods in *V.S., e.g., i.e.*
+- **Numbers:** Spell out **1–10** in narrative prose (*one*, *two*, … *ten*); use numerals from **11** onwards. Always numerals for measurements, ages, dates, percentages, currency, times, and statistics. Departure from CMS (which spells out 1–100). Round numbers in speech go in words. A book may choose another threshold, or numerals, if it is consistent (recorded in its style sheet, **9.5**). Dates day month year, no ordinals or commas (**3.8.6**). International digit grouping preferred over lakh / crore. Rule lives at **3.8**.
 - **Apostrophes / possessives:** Possessive of singular noun ending in *s* or sibilant takes **'s** (Chicago / Oxford): *Dickens's*, *Hopkins's*, *Bess's*. Plural ending in *s* takes apostrophe only: *the boys' books*. Plural-form names and uninflected nouns also apostrophe-only: *the United States'*, *politics'*. Single letters plural use apostrophe (*p's and q's*); multi-letter abbreviations don't (*CDs*, *MEPs*, *1920s*). Rule lives at **3.14**.
 - **Latin abbreviations *i.e.* / *e.g.* / *etc.*:** Comma before *i.e.* / *e.g.*; **no comma after** (BrE convention; Oxford / Hart's). *etc.*: comma before if list of 3+, comma after only if sentence continues; never *and etc.* Rule lives at **3.12.7**.
-- **Citations:** Chicago Manual of Style, Notes–Bibliography system. Rule lives at **3.15**. Publisher city is *Ahmedabad* (not *Amdavad*).
+- **Citations:** Chicago Manual of Style, Notes–Bibliography system. Rule lives at **3.15**. Adapted to British English: single quotation marks for article and chapter titles, day-month-year dates, *edn*; the place of publication is omitted (CMS 18).
 - **Hindu shastra citations – two departures from CMS** (**3.15.7**):
   - Shastra titles are **roman, capitalized, not italic**: Vachanamrut, Shikshapatri, Swamini Vato, Bhagavad Gita, Mahabharat, Ramayan, Shrimad Bhagvat, Upanishads. Applied site-wide. Italics survive only where the title is discussed as a word (spelling comparisons in **5.3** and **10.6**).
-  - **No punctuation between title and reference:** Vachanamrut Gadhada I 1; Bhagavad Gita 2.47.
+  - **No punctuation between title and reference:** Vachanamrut Gadhada I 1; Bhagavad Gita 2.47. Paragraph level: Vachanamrut Gadhada I 54.3.
 - **Pitfalls (Part 11):** A pattern qualifies only if it has been fixed in three or more manuscripts, is not already covered by mainstream guides, is team-agreed, and is citable. See **11.1**.
 
 ## Glossary
@@ -104,7 +115,12 @@ When the user makes changes via GitHub pencil:
 - `resources/` – PDF build inputs: `print.css` (print stylesheet) and `cover.html.j2` (cover page).
 - `build-pdf.py`, `Build-PDF.bat` – PDF build script and its one-click Windows wrapper.
 - `requirements.txt` – Python dependencies for the site and the PDF build.
-- `overrides/` – reserved for future Material theme overrides.
+- `overrides/main.html` – theme override; passes the version and Git state to the header badge.
+- `hooks/site_info.py` – MkDocs hook run on every build: reads the version and date from the latest changelog entry and the Git state (commit, uncommitted files, unpushed commits). Feeds the header badge, the Home page placeholders, and the PDF cover.
+- `docs/assets/javascripts/page-feedback.js` – 'Suggest a change' links: a pencil beside each H2–H4 and a box at the foot of each page, opening a pre-filled Gmail compose window in a new tab (page, section, live-site link); the page box also has a mailto: fallback. The address is `extra.feedback_email` in `mkdocs.yml`. Hidden in the PDF.
+- `docs/assets/javascripts/site-status.js` – the version and sync badge in the header. It compares the build's commit with GitHub `main` through the GitHub API: green in sync, amber local changes not on GitHub (or a deploy in progress on the live site), red GitHub is newer – pull first.
+- `build-loanwords.py` – generates **5.6 Indic Loanwords in the OED** (`docs/diacritics/indic-loanwords.md`) from the DTP team's loanwords workbook (kept outside the repo): `python build-loanwords.py "path/to/Indic_Loanwords_Updated.xlsx"`. Only rows marked *Existing* are used; duplicates are merged; SAP's treatment comes from the 3.6.6 table. Never edit the generated page by hand – change the script or the workbook, and re-run it after editing 3.6.6. The filter box is `docs/assets/javascripts/loanwords.js`.
+- `docs/assets/javascripts/access.js` and `docs/access.md` – access levels: Admin, Editor, User. `extra.access` in `mkdocs.yml` holds the hideable page elements (CSS selectors), `editor_hidden` and `user_hidden` (pages by path, `folder/*` for a whole folder, or element names), and the passcode hashes. The Admin edits the two lists by ticking the full list of the guide (read from the nav) on the Site Access page and pasting its output. A visitor without a passcode is a User. It only hides features in the browser – not security; the site and repo stay public. Switched off for `file://` pages and the print page, so the PDFs stay complete; `access.md` is excluded from the PDF. A new chapter is visible to all until the Admin hides it, unless it sits in a folder already hidden with `folder/*`.
 - `.github/workflows/deploy.yml` – auto-deploys `main` to GitHub Pages.
 
 ## PDF edition
@@ -115,7 +131,9 @@ The Downloads page serves a single-file PDF of the whole guide. It is generated,
 - **Publish:** commit and push the regenerated PDF. It does not rebuild on deploy – the live download only changes when a new PDF is committed.
 - **Contents page:** built by `build-pdf.py` from the chapter headings, not by the plugin (the plugin's own contents script fails when the theme feature `toc.integrate` is on). The PDF is rendered twice – the first pass finds each chapter's page with `pypdf`, the second prints the numbers.
 - **Page numbers and cover layout:** set in `resources/print.css`. The cover must stay under one page (297mm) or it is pushed to page 2 behind a blank page.
-- **Cover page:** the version and date are hard-coded in `resources/cover.html.j2`. Update them to match the latest changelog entry before rebuilding.
+- **Version number:** the latest changelog heading (`## [1.30] – 2026-12-13`) is the single source. The header badge, the Home page, and the PDF cover all read it through `hooks/site_info.py`; nothing else needs editing. Keep that heading format.
+- **Checklists PDF:** the same build also prints **9.4 Editing & Prepress Checklists** on its own to `docs/downloads/files/sap-checklists.pdf`, using `resources/checklists-print.css`. Commit it with the main PDF.
+- **Loanwords PDF:** the 5.6 list is not printed in the main PDF (a note stands in its place, set in `resources/print.css`). The same build prints it on its own to `docs/downloads/files/sap-indic-loanwords.pdf`, using `resources/loanwords-print.css`. Commit it with the main PDF.
 - **`Build-PDF.bat` stops any running `mkdocs serve`** (both write to `site/`) and any PDF viewer holding the old file open.
 - **First-time setup:** `pip install -r requirements.txt`, then `python -m playwright install chromium`.
 
@@ -130,4 +148,4 @@ The Downloads page serves a single-file PDF of the whole guide. It is generated,
 
 1. Reference numbers: cite as **5.2** or **3.3.1** in conversation. The numbering is the contract.
 2. Style decisions: check the relevant Part on the live site. The site is the authoritative source.
-3. Open questions live under **Part 10 Discussions** – don't unilaterally decide them; record on the page and route via the Feedback channel ([docs/feedback.md](docs/feedback.md)).
+3. Open questions live under **Part 10 Discussions**; every undecided point in the guide is listed at [docs/undecided-points.md](docs/undecided-points.md) – don't unilaterally decide them; record on the page and route via the Feedback channel ([docs/feedback.md](docs/feedback.md)).

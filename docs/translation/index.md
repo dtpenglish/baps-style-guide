@@ -1,6 +1,6 @@
 ﻿# 2.1 Translation & Transliteration
 
-*Last reviewed by the SAP DTP team: 2026-05-13.*
+*Last reviewed by the SAP DTP team: 2026-12-13.*
 
 Rules for translating from Gujarati, Sanskrit, or Hindi into English – and for deciding what to translate, what to transliterate, and what to leave anglicized.
 
@@ -10,6 +10,7 @@ For the underlying definitions, see [Foundational Concepts](../concepts/index.md
 
 ## 2.1.1 Pages in This Section
 - [Translation Rules](translation-rules.md) – when to translate, when to transliterate, when to anglicize
+- [Preferred Renderings](renderings.md) – the preferred English for recurring Gujarati terms, and the distinctions to keep
 
 ## 2.1.2 At a Glance
 | Word type | Form | Italics? | Diacritics? |

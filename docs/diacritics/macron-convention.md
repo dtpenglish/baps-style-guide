@@ -80,3 +80,9 @@ Within an editorial / glossary-reference context (this site, the spreadsheet's e
 
 !!! tip "When in doubt, check the glossary"
     The [master glossary](glossary-reference.md) records the agreed spelling for ~1,500 BAPS terms. If a term you need isn't there, add it – that's how the glossary grows.
+
+## 5.3.9 See Also
+- [5.2 SAP Diacritics Policy](sap-policy.md) – where diacritics may and may not appear.
+- [5.4 Glossary Reference](glossary-reference.md) – the glossary column that applies this convention.
+- [3.6.4 Shlokas, Padas, and Other Quoted Verses](../editorial/italics.md#364-shlokas-padas-and-other-quoted-verses) – setting verse transliterations.
+- [10.6 Transliteration](../discussions/transliteration.md) – open transliteration choices.

@@ -10,6 +10,13 @@ Workflow:
    finds the page each chapter starts on, the second pass prints
    those page numbers in the Contents.
 4. Copy the PDF to docs/downloads/files/ for the Downloads page.
+5. Print the checklists page (9.4) on its own, with
+   resources/checklists-print.css, to
+   docs/downloads/files/sap-checklists.pdf.
+6. Print the loanwords list (5.6) on its own, with
+   resources/loanwords-print.css, to
+   docs/downloads/files/sap-indic-loanwords.pdf. (The Style Guide PDF
+   prints a note in place of the list.)
 
 Output: site/pdf/baps-style-guide.pdf
 
@@ -38,6 +45,14 @@ OUTPUT = SITE / "pdf" / "baps-style-guide.pdf"
 # Also publish the PDF to docs/downloads/files/ so it's picked up by
 # the next site build and served from the Downloads page.
 DOWNLOADS_COPY = ROOT / "docs" / "downloads" / "files" / "baps-style-guide.pdf"
+# The checklists page (9.4) is also printed on its own, for paper use.
+CHECKLISTS_PAGE = SITE / "workflows" / "checklists" / "index.html"
+CHECKLISTS_CSS = ROOT / "resources" / "checklists-print.css"
+CHECKLISTS_COPY = ROOT / "docs" / "downloads" / "files" / "sap-checklists.pdf"
+# The loanwords list (5.6) is printed on its own, not in the Style Guide PDF.
+LOANWORDS_PAGE = SITE / "diacritics" / "indic-loanwords" / "index.html"
+LOANWORDS_CSS = ROOT / "resources" / "loanwords-print.css"
+LOANWORDS_COPY = ROOT / "docs" / "downloads" / "files" / "sap-indic-loanwords.pdf"
 
 
 def build_site() -> None:
@@ -218,11 +233,43 @@ def publish_to_downloads() -> None:
     print(f"[OK] Copied to {DOWNLOADS_COPY.relative_to(ROOT)} for the site Downloads page.")
 
 
+async def render_single(source: Path, css: Path, out: Path, what: str) -> None:
+    """Print one page of the site to its own PDF, with its own stylesheet."""
+    if not source.exists():
+        print(f"[--] {what} page not found; skipping {out.name}.")
+        return
+    from playwright.async_api import async_playwright
+
+    async with async_playwright() as p:
+        browser = await p.chromium.launch()
+        page = await browser.new_page()
+        await page.goto(source.resolve().as_uri(), wait_until="networkidle", timeout=120_000)
+        await page.emulate_media(media="print")
+        await page.add_style_tag(content=css.read_text(encoding="utf-8"))
+        out.parent.mkdir(parents=True, exist_ok=True)
+        await page.pdf(path=str(out), format="A4",
+                       print_background=True, prefer_css_page_size=True)
+        await browser.close()
+    print(f"[OK] Wrote {out.relative_to(ROOT)} ({what.lower()} for printing).")
+
+
+async def render_checklists() -> None:
+    """Print the 9.4 checklists page to its own PDF for paper use."""
+    await render_single(CHECKLISTS_PAGE, CHECKLISTS_CSS, CHECKLISTS_COPY, "Checklists")
+
+
+async def render_loanwords() -> None:
+    """Print the 5.6 loanwords list to its own PDF."""
+    await render_single(LOANWORDS_PAGE, LOANWORDS_CSS, LOANWORDS_COPY, "Loanwords list")
+
+
 def main() -> None:
     build_site()
     inject_print_css()
     asyncio.run(render_pdf())
     publish_to_downloads()
+    asyncio.run(render_checklists())
+    asyncio.run(render_loanwords())
 
 
 if __name__ == "__main__":

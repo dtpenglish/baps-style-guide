@@ -5,6 +5,47 @@ The format follows [Keep a Changelog](https://keepachangelog.com/). Versions are
 
 ---
 
+## [1.30] – 2026-12-14
+
+### Changed
+- **Base style manual decided: CMS 18th edition with British spelling** ([3.1.4](editorial/index.md#314-base-style-manual)). Where the guide is silent, follow CMS; where it differs, the guide wins. The open question at [10.7](discussions/base-style-manual.md) is marked resolved, and the 3.15 reference to the 17th edition now points to 3.1.4, the one place the edition is named.
+- **3.1.2 Quick Reference: quotation marks.** The row now matches [3.10.1](editorial/punctuation.md#3101-quotation-marks): single quotes for terms, glosses, mottoes, and short-work titles; double for direct speech only. It previously gave double quotes as the primary mark.
+- **Header tabs regrouped by area.** The 16 tabs, one per Part and utility page, are now seven: Home, Concepts & Translation (Parts 1–2), Editorial (3), Tithis & Diacritics (4–5), Production (6–9), Discussions & Pitfalls (10–11), and Resources (Quick Find, Reference Lists, Undecided Points, Downloads, Feedback, Changelog, Site Access). Part and section numbers are unchanged, and the Parts keep their numeric order in the sidebar and the PDF.
+- **New Home page** ([Home](index.md)). A search button and links to Quick Find, the PDF, and Feedback; the most-used rules as one-click links; the 'I need to…' task list; a card for each area listing every chapter; and the three latest changelog entries, updated automatically.
+- **Audit decisions applied.** The decisions accepted in the style-guide source audit are now on the site. Rule changes:
+  - **Dashes ([3.10.2](editorial/punctuation.md#3102-dashes)):** the spaced en dash stays preferred; the em dash is now permitted but not preferred, one style per book.
+  - **Title case ([3.4](editorial/title-case.md)):** prepositions of five letters or more are now capitalized in headings and titles (*Before*, *Through*); both parts of a hyphenated compound are capitalized.
+  - **Numbers ([3.8.1](editorial/numbers.md#381-the-rule)):** one to ten stays the default; round numbers in speech go in words; a book may choose another threshold if it is consistent.
+  - **Citations ([3.15](editorial/citations.md)):** templates rewritten to CMS 18 with British conventions – single quotation marks, day-month-year dates, *edn* – and the place of publication is now omitted. Paragraph-level shastra references added (*Vachanamrut Gadhada I 54.3*).
+  - **Footnote numbers ([3.11](editorial/footnotes.md)):** after almost all punctuation; before a dash; mid-sentence only where end placement would be ambiguous.
+  - **Plurals ([3.7](editorial/plurals.md)):** an italic *s* may be added to an italic Indic word, or the Gujarati plural used – never both.
+  - **Ekantik dharma ([3.5.1.1](editorial/doctrinal-titles.md#3511-rule-1-proper-nouns-and-formal-doctrinal-titles-capitalize-everything), [3.6.1.5](editorial/italics.md#3615-multiword-sanskrit-and-indic-phrases)):** decided by context; the split form is allowed.
+  - **Diacritics ([5.2.3](diacritics/sap-policy.md#523-the-one-exception-in-prose)):** one exception in prose – *Brahmā*, the deity of creation.
+  - **Capitalization ([3.3](editorial/capitalization.md)):** titles of office, seasons and directions, parts of a book, titles in prose, and lowercase pronouns for God (3.3.2.18); *mandir* preferred to *temple*.
+  - **Punctuation ([3.10](editorial/punctuation.md)):** new sections on commas, semicolons, colons, hyphens, parentheses and square brackets, question and exclamation marks, ampersands and slashes; punctuation at a closing quotation mark follows British logical placement (3.10.1.1); new rules for introducing speech, speech over several paragraphs, and quoted thought.
+  - **3.2 Tone & Voice** is no longer a draft: editorial principles, clear sentences, contractions, transitions, claims and superlatives, passages to refer to the publisher, and publication profiles.
+  - **Dates ([3.8.6](editorial/numbers.md#386-dates)):** day month year, date ranges, Hindu-calendar dates, BCE / CE; Indian and metric units (3.8.7); lakh and crore (3.8.4.6).
+  - **Pitfalls ([11](pitfalls/index.md)):** new Indian-English entries and Gujarati-translation calques (11.2.18, 11.3.4–11.3.7, 11.4.3 *imbibe*); *offer bhakti*, *have darshan*, *practise satsang*.
+  - **Recorded for Editorial Team review, not rules:** an alternative to 3.5 Rule 3 (10.3.8), *Ekantik Bhakta* (10.3.9), plural designations (10.3.4), proposals on names and honorifics (10.2, 10.3), register and audience (3.2.9), and scripture-translation fidelity (10.1.2.1).
+- **5.1: one Quick Decision instead of two.** The decision table now sits under the flowchart at the top of the page, and 5.1.3 Open Question becomes 5.1.2.
+
+### Added
+- **New chapters and pages:** [2.3 Preferred Renderings](translation/renderings.md), [3.17 Grammar & Usage](editorial/grammar-usage.md), [3.18 Spelling](editorial/spelling.md), [3.19 American-Ruled Books](editorial/american-english.md), [5.5 Spelling Variants](diacritics/spelling-variants.md), [9.5 Book Style Sheets](workflows/style-sheets.md), and [10.8 Glossary Conventions](discussions/glossary-conventions.md). New word lists: Indic words, roman or italic ([3.6.6](editorial/italics.md#366-indic-word-list)); titles of office (3.3.2.9); British and American counterparts (3.19.3).
+- **9.4 Editing & Prepress Checklists** ([9.4](workflows/checklists.md)). Two tick-box checklists, each item linked to its rule: one for the edited manuscript (Indic terms, capitalization, punctuation, numbers, citations, consistency) and one for the laid-out pages (text clean-up, styles, late changes, EPUB, files). A printable version, [sap-checklists.pdf](downloads/files/sap-checklists.pdf), is on the Downloads page and is rebuilt with the Style Guide PDF.
+- **3.16 Departures from CMS** ([3.16](editorial/departures-from-cms.md)). Every point where SAP differs from CMS, side by side with the CMS form and a link to the full rule: spelling, the OED test for Indic words, quotation marks, dashes, ellipses, *i.e.* / *e.g.*, numbers, dates, times, contractions, initials, and shastra titles and references. A last table lists the BAPS-specific rules CMS does not cover.
+- **Version and sync badge in the header.** Every page shows the version (taken from the latest changelog entry) and whether the copy being read matches GitHub: green when it does, amber when local changes are not yet on GitHub or a new version is being published, and red when GitHub has newer changes that need to be pulled. Click the badge for details.
+- **'Suggest a change' on every page and section.** A pencil (✎) beside each section heading, and a link at the foot of each page, open Gmail in a new tab with an email to the maintainer already filled in: the page, the section number, and a link to it ([Feedback](feedback.md)).
+- **See Also at the end of every chapter.** Chapters that lacked one now have it (3.2, 3.13, 3.14, 5.3, 6.2, 6.5, and 10.2–10.7, which now point to the agreed rules), and the 'Related' sections in Parts 5, 7, 8, and 9 are renamed to match. Every link now gives the section number and full title. Two links in 3.8 that pointed to rules not on those pages were replaced.
+- **Undecided Points** ([Undecided Points](undecided-points.md)). One page under Resources listing every point the guide has not yet settled – doctrinal wording, names and honorifics, spelling and transliteration, Indic words, tone, and glossary conventions – each with its question, a link to where it is set out, and whether it is open or a proposal awaiting review.
+- **Reference Lists** ([Reference Lists](reference-lists.md)). One page under Resources that points to every word list and look-up table in the guide – Indic words, renderings, spelling variants, titles, shastras, tithis and months, spelling, units, and the departures from CMS. The lists stay in their chapters.
+- **5.6 Indic Loanwords in the OED** ([5.6](diacritics/indic-loanwords.md)). A new chapter listing nearly 700 words of Indian origin that are in the OED, with other spellings, meaning, source language, first use in English, script, IAST and IPA forms, and SAP's treatment from 3.6.6. A filter box finds a word by spelling, meaning, first letter, or source language, and a switch shows every word's script, IAST, and IPA forms at once. The list is not printed in the Style Guide PDF; it has its own PDF, [sap-indic-loanwords.pdf](downloads/files/sap-indic-loanwords.pdf), on the Downloads page.
+- **'In the OED' column in the 3.6.6 Indic Word List** ([3.6.6](editorial/italics.md#366-indic-word-list)): *Yes*, *No*, *Variant*, or *To check* for each word. *Sadhu*, *satsang*, *seva*, and *swami* are confirmed as OED words.
+- **Access levels: Admin, Editor, User** ([Site Access](access.md)). The Admin decides what Editors and Users see, ticking from the full list of tabs, Parts, and chapters and the page elements (edit and GitHub links, the version badge, the 'Suggest a change' links). At present Users do not see the Production Parts (6–9), the Downloads page and PDFs, the Changelog, the edit and GitHub links, or the version badge. Anyone without a passcode is a User. Levels only hide menus, links, and buttons; every page stays publicly readable.
+- **Fold the open chapter's section list.** In the sidebar, click the open chapter again to fold its list of sections and see the whole chapter list; click once more to unfold it. The chapter stays pinned at the top of the sidebar while its sections scroll.
+- **PDF cover version is automatic.** The cover now takes its version and date from the latest changelog entry, so it no longer needs editing by hand before a rebuild.
+
+---
+
 ## [1.29] – 2026-12-12
 
 ### Changed
@@ -249,7 +290,7 @@ Edit access is restricted to the maintainer, so visible "edit" affordances were 
 - **Resolved discussion topics removed from the discussions pages.** Each topic below has been settled and is now documented in the relevant editorial section; keeping a parallel 'Resolved' entry under [10.x](discussions/index.md) was duplicative.
   - **10.3.1** – *Supreme* / *Sarvopari* and the resolved tip removed (rule lives at [3.3.2.10](editorial/capitalization.md#33210-the-definite-article-with-unique-theological-designations) and [3.4.1.1](editorial/doctrinal-titles.md#3511-rule-1-proper-nouns-and-formal-doctrinal-titles-capitalize-everything)).
   - **10.3.6** – *Sant* / *Satpurush* (full section) removed (rule lives at [3.4.1.1](editorial/doctrinal-titles.md#3511-rule-1-proper-nouns-and-formal-doctrinal-titles-capitalize-everything) and [3.4.1.2](editorial/doctrinal-titles.md#3512-rule-2-generic-descriptions-of-qualities-or-states-all-lowercase)).
-  - **10.6.11** – Italicizing mixed phrases (full section) removed (rule lives at [3.5.1.5](editorial/italics.md#3615-multiword-sanskrit-and-indic-phrases-italicize-the-whole-phrase)).
+  - **10.6.11** – Italicizing mixed phrases (full section) removed (rule lives at [3.5.1.5](editorial/italics.md#3615-multiword-sanskrit-and-indic-phrases)).
   - **10.6.13** – Capitalization / italicization of tithis (full section) removed (rule lives at [Tithis Part 4](tithis/index.md)).
 
 ### Changed

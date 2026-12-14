@@ -1,6 +1,6 @@
 ﻿# 3.9 Quotation Marks
 
-*Last reviewed by the SAP DTP team: 2026-05-13.*
+*Last reviewed by the SAP DTP team: 2026-12-13.*
 
 How to present an Indic term alongside its English translation.
 
@@ -13,7 +13,9 @@ When the Indic term and the translation are juxtaposed using **commas, the word 
 - He immediately offered *dandvats* – prostrations.
 - A bowl of *mamra*, or puffed rice, topped with peanuts.
 
-### 3.9.1.2 Translation Clarified – Single Quotes around the Translation
+Square brackets have a separate use: a word or gloss that the writer or translator **inserts into a quotation** goes in square brackets, never parentheses – see [3.10.11 Parentheses and Square Brackets](punctuation.md#31011-parentheses-and-square-brackets).
+
+### 3.9.1.2 Translation Clarified – Single Quotes Around the Translation
 With phrases such as *which means*, *translated as*, or *literally*, the translation is highlighting the gloss – set it in **single quotes** and roman:
 
 > The Gujarati phrase is *Bhagwan bhaji leva*, meaning 'worship God'.
@@ -45,7 +47,10 @@ Explanations are presented **without** quotation marks:
 - *rotlo*, an unleavened bread made from a variety of grains…
 - An Indian drum called *dholak*…
 
-## 3.9.2 Punctuation inside Italicized Words
+!!! note "Glossary entry optional"
+    A term explained where it appears, in any of the cases above, need not also go in the glossary. A glossary entry remains an option where the book needs one. See [5.4 Glossary Reference](../diacritics/glossary-reference.md).
+
+## 3.9.2 Punctuation Inside Italicized Words
 > Do not italicize the punctuation marks in italicized words/phrases.
 
 Set the punctuation in roman, even when the word or phrase around it is italic.
@@ -68,6 +73,6 @@ When a common English word is used in a particular, technical, or ironic sense f
 Reserve this device for words where the reader genuinely needs to be put on notice that an unusual sense is intended. Don't use it as a hedge.
 
 ## 3.9.5 See Also
-- [Italics](italics.md) – when the Indic word itself is italicized; also italics for English emphasis.
-- [Translation rules](../translation/translation-rules.md) – when to translate, when to transliterate.
-- [Punctuation](punctuation.md) – single-vs-double rule, dashes, footnote superscript placement.
+- [3.10.1 Quotation Marks](punctuation.md#3101-quotation-marks) – single and double quotes, curly quotes, nesting; punctuation at a closing quotation mark; introducing speech.
+- [3.6 Italics](italics.md) – when the Indic word itself is italicized; italics for English emphasis.
+- [2.2 Translation Rules](../translation/translation-rules.md) – when to translate and when to transliterate.

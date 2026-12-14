@@ -1,0 +1,29 @@
+{#- Theme override: passes the build's version and Git state
+    (set by hooks/site_info.py) to assets/javascripts/site-status.js,
+    which draws the version and sync badge in the header, and the access
+    settings (extra.access) to assets/javascripts/access.js. -#}
+{% extends "base.html" %}
+
+{% block extrahead %}
+  {{ super() }}
+  {%- set si = config.extra.site_info or {} %}
+  <script>
+    window.SG_SITE_INFO = {
+      version: {{ si.version | tojson }},
+      date: {{ si.date | tojson }},
+      mode: {{ si.mode | tojson }},
+      sha: {{ si.sha | tojson }},
+      built: {{ si.built | tojson }},
+      repo: {{ si.repo | tojson }},
+      branch: {{ si.branch | tojson }},
+      uncommitted: {{ si.uncommitted | tojson }},
+      unpushed: {{ si.unpushed | tojson }},
+      changelog: {{ (base_url ~ "/changelog/") | tojson }},
+      feedbackEmail: {{ config.extra.feedback_email | tojson }},
+      feedbackPage: {{ (base_url ~ "/feedback/") | tojson }}
+    };
+    window.SG_ACCESS = {{ (config.extra.access or {}) | tojson }};
+    window.SG_ACCESS.root = {{ base_url | tojson }};
+    window.SG_ACCESS.repoUrl = {{ config.repo_url | tojson }};
+  </script>
+{% endblock %}
