@@ -76,6 +76,12 @@ WORD_LIST_ALIASES = {"atma": "atman"}
 
 ITALICS_URL = "../../editorial/italics/#366-indic-word-list"
 
+# SAP rules for listed words that are not in 3.6.6: headword -> (text, link).
+SAP_NOTES = {
+    "brahma": ("Roman, with macron: <em>Brahmā</em> (5.2.3)",
+               "../sap-policy/#523-the-one-exception-in-prose"),
+}
+
 
 def split_forms(text):
     """'Pandit/Pundit', 'Baboo / Babu', 'Am, Aum' -> list of forms."""
@@ -244,6 +250,10 @@ def add_treatments(entries, treatments):
                 e["sap"] = label
                 found.add(word)
                 break
+    for e in entries:
+        note = SAP_NOTES.get(norm(e["word"]))
+        if note and "sap" not in e:
+            e["sap"], e["sap_url"] = note
     return sorted(set(treatments) - found)
 
 
@@ -259,7 +269,7 @@ def row_html(e):
         word += (f'<details class="sg-lw-forms"><summary>Script, IAST, IPA</summary>{forms_html}</details>'
                  f'<span class="sg-lw-forms-print">{forms_html}</span>')
     sap = e.get("sap", "")
-    sap_html = f'<a href="{ITALICS_URL}">{sap}</a>' if sap else "–"
+    sap_html = f'<a href="{e.get("sap_url", ITALICS_URL)}">{sap}</a>' if sap else "–"
     letter = norm(e["word"])[:1].upper()
     return (
         f'<tr data-letter="{esc(letter)}" data-origin="{esc(e["origin"].lower())}"'
@@ -283,7 +293,7 @@ Words of Indian origin that are entries in the *Oxford English Dictionary* – {
 ## 5.6.1 How to Use This List
 
 - **A word in this list is anglicized.** Set it in roman, lowercase, with no diacritics, and spell it as the OED does – unless the **SAP** column says otherwise ([3.6.1.3](../editorial/italics.md#3613-anglicized-terms-not-italicized)). Proper names (deities, places, peoples, languages, texts) keep their capital.
-- **The SAP column** gives SAP's decision from the [3.6.6 Indic Word List](../editorial/italics.md#366-indic-word-list). Where it says *Italic*, SAP italicizes the word although it is in the OED. Where it says *To be decided*, follow the book's style sheet ([9.5](../workflows/style-sheets.md)) and keep one form throughout.
+- **The SAP column** gives SAP's decision from the [3.6.6 Indic Word List](../editorial/italics.md#366-indic-word-list), or the rule that applies to the word. *Brahma*, the deity of creation, keeps its macron in prose – *Brahmā* – to distinguish it from *Brahma* (Aksharbrahma) ([5.2.3](sap-policy.md#523-the-one-exception-in-prose)). Where it says *Italic*, SAP italicizes the word although it is in the OED. Where it says *To be decided*, follow the book's style sheet ([9.5](../workflows/style-sheets.md)) and keep one form throughout.
 - **A word not in this list** may still be in the OED: check it there. If it is not, treat it as an Indic word – italic, lowercase ([3.6.1.1](../editorial/italics.md#3611-indic-words-and-phrases-not-anglicized)).
 - **Other spellings** are given for recognition. Where several spellings are in use, SAP's choice is in [5.5 Spelling Variants](spelling-variants.md); otherwise use the OED's headword.
 - **Script, IAST, and IPA forms** are for reference only. SAP publications do not use diacritics in prose ([5.2](sap-policy.md)).
