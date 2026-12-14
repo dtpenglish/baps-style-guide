@@ -5,6 +5,11 @@ The format follows [Keep a Changelog](https://keepachangelog.com/). Versions are
 
 ---
 
+## [1.31] – 2026-12-14
+
+### Changed
+- **5.6 Indic Loanwords in the OED updated** ([5.6](diacritics/indic-loanwords.md)). The list is now built from the confirmed loanwords list (v1.1): 781 words, each checked on the OED for an Indic source language. 286 words are added, among them *acharya*, *advaita*, *bhakta*, *Diwali*, *kirtan*, *samsara*, and *shastra*. 189 words that are not on the confirmed list are taken out, including words the OED derives from Persian, Arabic, or other languages (*bazaar*, *monsoon*, *saffron*) and words not confirmed in the OED.
+
 ## [1.30] – 2026-12-14
 
 ### Changed

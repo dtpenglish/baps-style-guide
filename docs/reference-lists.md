@@ -6,7 +6,7 @@ Every word list and look-up table in the guide, gathered on one page. Each list 
 
 | List | What it gives |
 |---|---|
-| [5.6 Indic Loanwords in the OED](diacritics/indic-loanwords.md) | Nearly 700 words of Indian origin that are in the OED: other spellings, meaning, source language, first use in English, script, IAST and IPA forms, and SAP's treatment. Searchable and filterable. |
+| [5.6 Indic Loanwords in the OED](diacritics/indic-loanwords.md) | 781 words of Indian origin that are in the OED: other spellings, meaning, source language, first use in English, script, IAST and IPA forms, and SAP's treatment. Searchable and filterable. |
 | [3.6.6 Indic Word List](editorial/italics.md#366-indic-word-list) | SAP's decisions for common Indic words: whether each is in the OED, roman or italic, the plural, and a note. |
 | [3.6.1.3 Anglicized Terms – Not Italicized](editorial/italics.md#3613-anglicized-terms-not-italicized) | The OED test for any word not in the 3.6.6 list. |
 | [3.7.1.3 Words That Are Their Own Plural in Gujarati](editorial/plurals.md#3713-words-that-are-their-own-plural-in-gujarati) | Gujarati plural forms used in English. |

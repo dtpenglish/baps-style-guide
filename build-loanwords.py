@@ -2,16 +2,18 @@
 from the DTP team's loanwords workbook.
 
 Usage:
-    python build-loanwords.py "path/to/Indic_Loanwords_Updated.xlsx"
+    python build-loanwords.py "path/to/Indic_Loanwords_Confirmed_v1.1.xlsx"
 
-The workbook is only read, never changed. Its 'Master List' sheet has the
-columns Word, Alternative Spellings, Source Language, Original Script
-Spelling, IAST Transliteration, IPA Spelling, Meaning, First Recorded Use
-(English), Status.
+The workbook is only read, never changed. The script reads its 'Confirmed
+Loanwords' sheet, finding the columns by their headings: Word, Alternative
+Spellings, Source Language, Original Script Spelling, IAST Transliteration,
+IPA Spelling, Meaning, First Recorded Use (OED), OED Check.
 
 What the script does:
-- keeps only rows whose Status is 'Existing' (rows marked NEW are left out
-  until they are checked against the OED);
+- keeps every row whose OED Check starts 'Confirmed'; the page lists these
+  words and no others, so a word taken out of the workbook leaves the page
+  at the next run (an older 'Master List' workbook is still read: rows whose
+  Status is 'Existing');
 - merges duplicate entries: rows such as 'Pandit', 'Pundit', and
   'Pandit/Pundit' become one entry, headed by the first form of the
   slashed row, with the other forms as other spellings;
@@ -54,6 +56,19 @@ PROPER_NAMES = {
     "shankar", "sherpa", "shiva", "sikh", "sudra", "surya", "telugu",
     "terai", "upanishad", "vaisya", "varanasi", "ved", "veda",
     "vedanta", "vishnu", "warli", "yamuna", "zen",
+    # Added with the confirmed list v1.1.
+    "akali", "arjun", "arjuna", "bhangi", "bhungi", "bhangy", "bhil", "bheel",
+    "brahma", "brahmā", "brahmaloka", "brahmaputra", "chamar", "chumar",
+    "diwali", "divali", "dewali", "deepavali", "dom", "dome",
+    "dussehra", "dasehra", "dashera", "garuda", "garud", "gond",
+    "gujarati", "gujerati", "guzerati", "hinayana", "hindutva", "jain", "jaina",
+    "kali", "koli", "kolee", "kumbh mela", "kunbi", "kanbi", "koonbee",
+    "lakshmi", "laxmi", "mahabharata", "mahabharat", "mahayanism", "maithili",
+    "maitreya", "manu", "maratha", "mahratta", "mahratti", "onam", "pongal",
+    "purana", "puran", "rigveda", "rig-veda", "rig veda", "saiva", "shaiva",
+    "shakta", "sakta", "santal", "santhal", "sonthal", "svetambara",
+    "shvetambara", "tathagata", "theravada", "toda", "trimurti", "tripitaka",
+    "vaishnava", "vaishnav", "vajrayana",
 }
 
 # 3.6.6 words whose OED headword is spelled differently.
@@ -78,25 +93,46 @@ def cased(form):
     return f if norm(f) in PROPER_NAMES else f.lower()
 
 
+HEADERS = {
+    "word": ("Word",),
+    "alts": ("Alternative Spellings",),
+    "origin": ("Source Language",),
+    "script": ("Original Script Spelling",),
+    "iast": ("IAST Transliteration",),
+    "ipa": ("IPA Spelling",),
+    "meaning": ("Meaning",),
+    "first": ("First Recorded Use (OED)", "First Recorded Use (English)"),
+}
+
+
+def keep(row, col):
+    """Confirmed list: every row whose OED Check starts 'Confirmed'.
+    Older master list: rows whose Status is 'Existing'."""
+    if "OED Check" in col:
+        return str(row[col["OED Check"]] or "").strip().startswith("Confirmed")
+    if "Status" in col:
+        return str(row[col["Status"]] or "").strip() == "Existing"
+    return True
+
+
 def read_rows(path):
     wb = openpyxl.load_workbook(path, read_only=True, data_only=True)
-    ws = wb["Master List"]
+    ws = wb["Confirmed Loanwords"] if "Confirmed Loanwords" in wb.sheetnames else wb["Master List"]
+    data = list(ws.iter_rows(values_only=True))
+    col = {str(h).strip(): i for i, h in enumerate(data[0]) if h}
+    idx = {}
+    for key, names in HEADERS.items():
+        found = [col[n] for n in names if n in col]
+        if not found:
+            sys.exit(f"[!!] Column not found in the workbook: {names[0]}")
+        idx[key] = found[0]
     rows = []
-    for r in list(ws.iter_rows(values_only=True))[1:]:
-        if not r or not r[0]:
+    for r in data[1:]:
+        if not r or not r[idx["word"]] or not keep(r, col):
             continue
-        if str(r[8] or "").strip() != "Existing":
-            continue
-        rows.append({
-            "word": str(r[0]).strip(),
-            "alts": split_forms(r[1]),
-            "origin": str(r[2] or "").strip(),
-            "script": str(r[3] or "").strip(),
-            "iast": str(r[4] or "").strip(),
-            "ipa": str(r[5] or "").strip(),
-            "meaning": str(r[6] or "").strip(),
-            "first": str(r[7] or "").strip(),
-        })
+        rec = {k: str(r[i] if r[i] is not None else "").strip() for k, i in idx.items()}
+        rec["alts"] = split_forms(rec["alts"])
+        rows.append(rec)
     wb.close()
     return rows
 
@@ -167,6 +203,7 @@ def merge(rows):
         origins = []
         for m in members:
             o = re.sub(r"\s*/\s*", " / ", m["origin"])
+            o = re.sub(r"\bPunjabi\b", "Panjabi", o)  # the OED's spelling
             if o and o not in origins:
                 origins.append(o)
 
