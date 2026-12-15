@@ -263,6 +263,10 @@ Use the established English transliteration of each title – without diacritica
 - Harililamrut
 - Haricharitramrut Sagar
 
+***Shri* in a title.** Where *Shri* begins a title, it is part of the title and written attached: Shriharililamrut, Shriharililakalpataru. The title may also be used without *Shri*: Harililamrut. Keep one form per book.
+
+**Hyphenating long compound titles.** Long compound titles – including those beginning with *Shri* – are hyphenated to aid pronunciation. The Editorial Team names where the breaks fall for each title, and the hyphenated forms will be listed here. Until a title's hyphenated form is listed, keep its current closed form.
+
 **Broader Hindu corpus:**
 
 - Bhagavad Gita

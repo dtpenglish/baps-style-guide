@@ -9,14 +9,16 @@ For the in-house **macron-only convention** used in glossary work and editorial 
 ## 5.2.1 The Rule
 > **In publications for general readers do not use diacritical marks in the headings, text, or legends. Diacritics are not preferred in prose text. They may be used in transliterations of bhajans, scripture verses, *shlokas*, and *padas*.**
 
-There is one named exception: *Brahmā*, the deity of creation, keeps its macron in prose to distinguish it from *Brahma* (Aksharbrahma). See [5.2.3](#523-the-one-exception-in-prose).
+There is one named exception: *Brahmā*, the deity of creation, keeps its macron in prose and in headings to distinguish it from *Brahma* (Aksharbrahma). See [5.2.3](#523-the-one-exception-in-prose).
+
+Macron-only spellings ([5.3](macron-convention.md)) are generally not used in prose. They are allowed in named cases – a passage that discusses a word's spelling or sound, for example – and in other contexts where the editor judges them necessary.
 
 That is:
 
 | Element | Diacritics? |
 |---|---|
-| Headings | No |
-| Body / prose text | No – except *Brahmā* ([5.2.3](#523-the-one-exception-in-prose)) |
+| Headings | No – except *Brahmā* ([5.2.3](#523-the-one-exception-in-prose)) |
+| Body / prose text | No – except *Brahmā* ([5.2.3](#523-the-one-exception-in-prose)), and macron-only forms in named cases (above) |
 | Photo captions, footnotes, legends | No – except *Brahmā* ([5.2.3](#523-the-one-exception-in-prose)) |
 | Personal names, place names, organization names, titles of works | No – the only exception is *Brahmā* |
 | **Bhajan and scripture-verse transliterations** (*shloka*, *pada*) | **Yes – diacritics may be used** |
@@ -41,7 +43,7 @@ Two different referents share the same plain-Roman spelling. Without a mark, the
 | **Brahma** (no macron) | Aksharbrahma |
 | **Brahmā** (macron on the final *a*) | the deity of creation, one of the *ishwars* |
 
-So the deity always keeps its macron in prose – body text, captions, footnotes, and legends. This is the only word in prose that carries a diacritic.
+So the deity always keeps its macron in prose – body text, captions, footnotes, and legends – and in headings. This is the only word in prose or headings that carries a diacritic.
 
 ??? example "Show me – Brahma and Brahmā"
 
@@ -51,7 +53,7 @@ So the deity always keeps its macron in prose – body text, captions, footnotes
 
 - The exception covers this one word only. It does not extend to other names or terms, even where a macron would help pronunciation.
 - In a verse transliteration the word takes the verse form, as any other word does ([5.2.4](#524-verses-diacritics-may-be-used)).
-- Headings are not yet covered: a heading that names the deity is an open question at [10.6.2](../discussions/transliteration.md#1062-diacritics-yes-no-which). Until it is decided, avoid naming the deity in a heading where you can.
+- The exception applies in headings too: a heading that names the deity spells it *Brahmā*.
 - To type the macron, see [5.3.5 Typing the Macron](macron-convention.md#535-typing-the-macron).
 
 ## 5.2.4 Verses – Diacritics May Be Used

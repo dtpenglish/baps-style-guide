@@ -10,7 +10,7 @@ How we render Sanskrit, Gujarati, and Hindi terms in Roman script across BAPS pu
     1. **[SAP Diacritics Policy](sap-policy.md)** – the rule for **prose**: no diacritics in headings, body text, captions, footnotes, or names, in any general-reader publication. **Diacritics are not preferred in prose text.** One named exception: *Brahmā*, the deity of creation, keeps its macron to distinguish it from *Brahma* (Aksharbrahma) – see [5.2.3](sap-policy.md#523-the-one-exception-in-prose).
     2. **[Macron-Only Convention](macron-convention.md)** – the BAPS in-house diacritic system, used **mainly for transliterations of bhajans and Sanskrit verses** (*shlokas*, *padas*, scripture-verse content).
 
-    The two are complementary, not in conflict: the SAP rule covers prose; the macron-only convention covers verse transliterations. Apart from *Brahmā*, names never carry diacritics in either context.
+    The two are complementary, not in conflict: the SAP rule covers prose; the macron-only convention covers verse transliterations, and appears in prose only in named cases ([5.1.2](#512-macron-only-spelling-in-prose)). Apart from *Brahmā*, names never carry diacritics in either context.
 
 ## Quick Decision
 
@@ -31,9 +31,9 @@ The same decision as a table:
 
 | Context | Form | Source |
 |---|---|---|
-| *Brahmā*, the deity of creation, in prose | Macron kept – distinguishes it from *Brahma* (Aksharbrahma) | SAP Policy §5.2.3 |
-| Heading, chapter title | No diacritics | SAP Policy |
-| Body text in a general-reader publication | No diacritics (except *Brahmā*) | SAP Policy |
+| *Brahmā*, the deity of creation, in prose and headings | Macron kept – distinguishes it from *Brahma* (Aksharbrahma) | SAP Policy §5.2.3 |
+| Heading, chapter title | No diacritics (except *Brahmā*) | SAP Policy |
+| Body text in a general-reader publication | No diacritics (except *Brahmā*); macron-only forms only in named cases ([5.1.2](#512-macron-only-spelling-in-prose)) | SAP Policy |
 | Photo caption, footnote, legend | No diacritics (except *Brahmā*) | SAP Policy |
 | Personal name, place name, title of a work | No diacritics, even in verses (only exception: *Brahmā*) | SAP Policy §5.2.2 |
 | Bhajan / *shloka* / *pada* / scripture-verse transliteration | Macron-only (BAPS in-house default); other systems by project decision | Macron-Only Convention |
@@ -48,5 +48,7 @@ The detail lives on the two policy pages.
 - [Spelling Variants](spelling-variants.md) – accepted plain-Roman spellings and the variants to avoid
 - [Indic Loanwords in the OED](indic-loanwords.md) – Indian-origin words that are in the OED, and SAP's treatment of them
 
-## 5.1.2 Open Question
-The SAP rule for prose is ‘no diacritics’, with the single *Brahmā* exception. The macron-only convention is the in-house rule for transliterations of bhajans and Sanskrit verses. Whether the macron-only convention should ever appear in prose in a finished publication aimed at the general reader is an open question – see [Open Discussions: Transliteration](../discussions/transliteration.md) and send your view via [Feedback](../feedback.md).
+## 5.1.2 Macron-Only Spelling in Prose
+The SAP rule for prose is ‘no diacritics’, with the single *Brahmā* exception. The macron-only convention is the in-house rule for transliterations of bhajans and Sanskrit verses.
+
+In prose for the general reader, macron-only spellings are **generally not used**. They are allowed in named cases – a passage that discusses a word's spelling or sound, for example – and in other contexts where the editor judges them necessary. See [5.2.1](sap-policy.md#521-the-rule).

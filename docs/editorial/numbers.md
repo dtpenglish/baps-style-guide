@@ -2,7 +2,7 @@
 
 *Last reviewed by the SAP DTP team: 2026-12-13.*
 
-When to spell out numbers in words and when to use numerals; how to write dates and units of measure.
+When to spell out numbers in words and when to use numerals; how to write dates, units of measure, and currency.
 
 ## 3.8.1 The Rule
 - **Spell out** whole numbers from **one through ten** in narrative prose.
@@ -225,10 +225,18 @@ Indian units (*gau*, maund, *vigho*) and metric units may **both** be used. Two 
 
 Indian units are written out in full, never abbreviated, so they follow the general rule ([3.8.1](#381-the-rule)): *one gau*, *a maund of grain*. Italic or roman follows [3.6 Italics](italics.md); explain the unit in the glossary. Metric units take numerals and the usual abbreviations: *12 km*, *20 kg*.
 
-## 3.8.8 See Also
+## 3.8.8 Currency
+Amounts of money take numerals ([3.8.3](#383-use-numerals)). The form of the currency is the book's choice:
+
+- **Rupees.** *Rupees* (capitalized), *rupees* (lowercase), or the symbol ₹ are all acceptable: *500 Rupees*, *500 rupees*, *₹500*.
+- **Historical coins** (*ral*, *dokdo*). Any singular and plural form in current use is acceptable – for example *dokdo*, *dokda*, *dokdos*. Italic or roman follows [3.6 Italics](italics.md); explain the coin in the glossary.
+
+Use one form throughout a book, and record it in the book's style sheet – see [9.5 Book Style Sheets](../workflows/style-sheets.md).
+
+## 3.8.9 See Also
 - [3.16 Departures from CMS](departures-from-cms.md) – the one-to-ten rule is a departure from CMS.
 - [4 Tithis](../tithis/index.md) – month and tithi names in Hindu-calendar dates.
-- [9.5 Book Style Sheets](../workflows/style-sheets.md) – where a book records its own number threshold.
+- [9.5 Book Style Sheets](../workflows/style-sheets.md) – where a book records its own number threshold and currency form.
 - [3.12 Abbreviations & Acronyms](abbreviations.md) – periods and spacing in *V.S.*
 - [3.14.6 Apostrophes in Degrees and Years](apostrophes.md#3146-apostrophes-in-degrees-and-years) – *the '60s*, *the class of '75*.
 - [3.4.2 Hyphenated Words in Titles](title-case.md#342-hyphenated-words-in-titles) – capitalizing compounds such as *Twenty-First-Century*.

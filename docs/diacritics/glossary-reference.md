@@ -38,7 +38,7 @@ Fields of an entry (the name in brackets is the column in the Excel export):
 | Associated words, frequently used with (`associatedWords`, `frequentlyUsedWith`) | Words met alongside the term | Reference |
 | Used in (`usedIn`) | BAPS books in which the word appears | Reference |
 
-The fields a record should hold, the form of *See* and *See also* cross-references, punctuation of definitions, and conventions for a book's own back-matter glossary are still under discussion – see [10.8 Glossary Conventions](../discussions/glossary-conventions.md).
+AksharKosh will add further fields, and the conventions for cross-references, punctuation, headwords, and a book's own glossary are set out at [5.4.4 Glossary Conventions](#544-glossary-conventions).
 
 ## 5.4.2 How to Use It
 **For routine prose editorial work (the typical case):**
@@ -67,16 +67,13 @@ Personal names, place names, organization names, and titles of works are spelled
 
 **To report an error in an entry** – a wrong spelling, meaning, or example – write via [Feedback](../feedback.md), giving the main spelling and the field.
 
-## 5.4.3 Proposed Defaults for Context-Dependent Terms
-Some terms are rendered differently according to context. The glossary should give each a default – the form to use unless the context clearly needs another.
+## 5.4.3 Defaults for Context-Dependent Terms
+Some terms are rendered differently according to context. The glossary gives each a default – the form to use unless the context clearly needs another. The defaults below are agreed by the Editorial Team and are entered in AksharKosh.
 
-!!! warning "Proposed – for Editorial Team review"
-    These are **proposals**, not rules. They concern doctrinal terms, so each needs Editorial Team approval before it is entered in the glossary as a default. Until then, follow the publication's editor and be consistent within the publication.
-
-| Term | Proposed default | Note |
+| Term | Default | Note |
 |---|---|---|
-| *atma* | Keep *atma*; gloss on first mention | Translate only where the context needs a plain English word. Spelling *atma* / *atman* is open at [10.6.11](../discussions/transliteration.md#10611-anglicized-words-with-alternative-transliterated-spellings). |
-| *jnan* | ‘knowledge’ or ‘spiritual knowledge’, according to context; keep *jnan* where the term itself matters | Spelling *jnan* in prose is proposed at [10.6.4](../discussions/transliteration.md#1064-single-letter-choices). |
+| *atma* | Keep *atma*; gloss on first mention | Translate only where the context needs a plain English word. Spelling: *atma* is the preferred form ([5.5.3](spelling-variants.md#553-preferred-forms-other-spellings-acceptable)). |
+| *jnan* | ‘knowledge’ or ‘spiritual knowledge’, according to context; keep *jnan* where the term itself matters | Spelling: *jnan* in prose ([5.5.2](spelling-variants.md#552-accepted-spellings)). |
 | *seva* | Keep *seva* for devotional service; ‘service’ for service in the general sense | Write ‘the *seva* of God’, not ‘*seva* to God’. |
 | *manushyabhav*, *divyabhav* | Keep the term and explain it in context | *Manushyabhav* is rendered ‘human traits’, not ‘flaws’. |
 | *antaryami* | Keep the term and explain it in context | – |
@@ -85,13 +82,63 @@ Some terms are rendered differently according to context. The glossary should gi
 | *brahmarup* | Keep the term | Any explanation is a doctrinal statement and needs approval before it is published. |
 | *ekantik dharma* | Keep the term | An explanation of its components belongs in the glossary, once approved. |
 
-### 5.4.3.1 Open: *Sukh* and *Anand*
-*Sukh* and *anand* need a ruling. Do not translate both automatically as ‘happiness’. One proposal renders both as ‘bliss’ (with *shanti* as ‘peace’); others would keep the two apart. The Editorial Team has not decided. Send your view via [Feedback](../feedback.md).
+### 5.4.3.1 *Sukh* and *Anand*
+*Sukh* and *anand* are both rendered ‘bliss’; *shanti* is ‘peace’. Do not translate either as ‘happiness’. The rendering is listed at [2.3 Preferred Renderings](../translation/renderings.md#233-renderings).
 
-## 5.4.4 See Also
+## 5.4.4 Glossary Conventions
+How glossary entries are recorded and set – in AksharKosh and in a book's own back-matter glossary.
+
+### 5.4.4.1 Record Fields
+AksharKosh will add six fields to each record, alongside those listed at [5.4.1](#541-where-it-lives):
+
+- capitalization, and roman or italic treatment
+- plural and possessive forms
+- theological context
+- pronunciation
+- citations and translations
+- scope (house-wide, or one book only), status, and source
+
+These fields are not yet in AksharKosh. Who maintains the theological-context field is open at [10.8.1](../discussions/glossary-conventions.md#1081-record-fields).
+
+### 5.4.4.2 *See* and *See Also*
+- ***See*** sends the reader from a variant to the principal entry, with no definition.
+- ***See also*** follows a definition and points to related entries.
+- *See* and *See also* are set in **italic**; the target headword is **roman**.
+- A **colon** separates the definition from *See also*.
+
+??? example "Show me – cross-references"
+
+    - karma. Actions and their consequences: *See also* prarabdha karma
+    - gnan. *See* jnan
+
+Whether an entry that is only a cross-reference ends with a full stop is open – see [5.4.4.3](#5443-final-full-stops).
+
+### 5.4.4.3 Final Full Stops
+A definition written as a full sentence ends with a full stop. Each kind of entry has its own rule – never add or remove full stops mechanically.
+
+Phrase-only definitions, entries that are only a cross-reference, and entries with more than one sense are still open – see [10.8.3](../discussions/glossary-conventions.md#1083-final-full-stops).
+
+### 5.4.4.4 Headwords
+- Headwords are **roman** – not bold or italic – and **without diacritics**, in the plain-Roman form used in the text.
+- A headword's styling may differ from its styling in running text: a word italicized in the text is roman as a headword.
+- Definitions are concise and accessible to the general reader.
+- One definition per term – no duplicate definitions under variant spellings. A variant points to the principal entry with *See* ([5.4.4.2](#5442-see-and-see-also)).
+
+### 5.4.4.5 A Book's Own Glossary
+Italicized Indic words can be collected into a glossary at the end of a book ([3.6.1.1](../editorial/italics.md#3611-indic-words-and-phrases-not-anglicized)). Such a glossary is built as follows:
+
+- **Every italic Indic word** in the book has an entry.
+- Each definition matches the sense in which **this book** uses the word – not every sense in AksharKosh.
+- Headwords are singular.
+- Order is **letter by letter**: spaces and hyphens are ignored, so *Aksharbrahma* comes before *Akshar Purushottam*. A letter with a diacritic sorts after the plain letter.
+- Spellings and definitions are taken from AksharKosh, so the book does not invent its own.
+- Headwords, cross-references, and full stops follow [5.4.4.2](#5442-see-and-see-also)–[5.4.4.4](#5444-headwords).
+
+## 5.4.5 See Also
 - [5.2 SAP Diacritics Policy](sap-policy.md) – the rule for prose: no diacritics in body text, headings, captions, or names.
 - [5.3 The Macron-Only Convention](macron-convention.md) – the rule the `diacriticSpelling` column applies, for verse transliterations.
 - [3.6.4 Shlokas, Padas, and Other Quoted Verses](../editorial/italics.md#364-shlokas-padas-and-other-quoted-verses) – setting verses on the page.
 - [5.5 Spelling Variants](spelling-variants.md) – accepted spellings and the variants to avoid.
 - [5.6 Indic Loanwords in the OED](indic-loanwords.md) – which Indian-origin words are anglicized.
-- [10.8 Glossary Conventions](../discussions/glossary-conventions.md) – open questions on record fields, cross-references, and book glossaries.
+- [2.3 Preferred Renderings](../translation/renderings.md) – agreed English renderings of key terms.
+- [10.8 Glossary Conventions](../discussions/glossary-conventions.md) – the discussion behind 5.4.4, and its remaining open questions.

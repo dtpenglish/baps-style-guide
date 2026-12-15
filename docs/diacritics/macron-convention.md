@@ -8,7 +8,7 @@
     1. **[AksharKosh](glossary-reference.md), the BAPS glossary** – the *Diacritic spelling* field records the macron-only form of each term as a reference.
     2. **Bhajan and scripture-verse transliterations** within publications – where pronunciation cues matter for recitation and prosody.
 
-    It is **not** used in **prose text**. In body paragraphs, headings, photo captions, footnotes, and titles, terms are set in plain Roman with no diacritics. For the prose rule, see the [SAP Diacritics Policy](sap-policy.md). For the larger discussion, see [Diacritics & Transliteration](index.md).
+    It is **generally not** used in **prose text**. In body paragraphs, headings, photo captions, footnotes, and titles, terms are set in plain Roman with no diacritics. It is allowed in prose only in named cases – a passage that discusses a word's spelling or sound, for example – and where the editor judges it necessary ([5.1.2](index.md#512-macron-only-spelling-in-prose)). For the prose rule, see the [SAP Diacritics Policy](sap-policy.md). For the larger discussion, see [Diacritics & Transliteration](index.md).
 
 ## 5.3.1 The Rule
 Long *a* vowels in transliterated Sanskrit, Gujarati, and Hindi terms are marked with a macron: **ā**. No other diacritical marks are used.
@@ -36,13 +36,12 @@ Mark a macron on every long *a*. A long *a* is the vowel sound in *father*, not 
 | Vachanamrut | vachanamrut | **vachanāmrut** |
 | Pramukh | pramukh | **pramukh** *(no long-a vowels)* |
 | Akshardham | akshardham | **aksharadhām** |
-| Gunatitanand | gunatitanand | **guṇātītānand** → **gunātītānand** → **gunatītanand**? |
+| Gunatitanand | gunatitanand | **gunātitānand** *(long a only – long i not marked)* |
 
-!!! warning "Edge case under review"
-    The last entry illustrates a known ambiguity: when a name contains both long *a* and long *i*, the macron-only rule marks only the *a*. *Gunatitanand* becomes *Gunatītanand* in some sources, but our rule strictly marks only long *a*: **Gunātitānand**. The team should agree on whether to mark long *i* in proper names or leave them plain – send your view via [Feedback](../feedback.md).
+**Long *i* and other long vowels:** when a word contains both a long *a* and a long *i* (or *u*), mark the long *a* only: **Gunātitānand**, not *Gunātītānand*. If the context requires it, more diacritics may be used – the editor decides, and keeps the choice consistent within the publication.
 
 ## 5.3.4 What We Do Not Mark
-We do **not** use the following IAST diacritics, even when the source term contains them:
+We do **not** use the following IAST diacritics, even when the source term contains them (unless the context requires more diacritics – see [5.3.3](#533-how-to-apply-it)):
 
 | IAST mark | Examples we leave plain |
 |---|---|
@@ -73,7 +72,7 @@ When transliterating from a Gujarati source, use the Gujarati pronunciation (oft
 ## 5.3.8 Italicization in Macron-Only Contexts
 Within a verse transliteration, the entire verse is italicized as a block (see [Italics §3.6.4](../editorial/italics.md#364-shlokas-padas-and-other-quoted-verses)) – individual term italicization doesn't come up.
 
-Within an editorial / glossary-reference context (this site, the spreadsheet's example column), an untranslated transliterated term is italicized on first appearance and explained briefly: *bhakti* (devotion). Subsequent appearances of the same term are set in roman without italics. Proper nouns (names, titles, place names) are not italicized.
+Within an editorial / glossary-reference context (this site, AksharKosh's usage examples), an untranslated transliterated term is italicized on first appearance and explained briefly: *seva* (selfless service). Subsequent appearances of the same term are set in roman without italics. Proper nouns (names, titles, place names) are not italicized.
 
 !!! warning "Names – no diacritics, regardless of context"
     Personal names, place names, organization names, and titles of works are spelled **without diacritics** in both prose and verse – *Bhagwan Swaminarayan*, *Sarangpur*, *the Vachanamrut*. The macron-only convention does not apply to names. See [§5.2.2](sap-policy.md#522-names-never-with-diacritics).

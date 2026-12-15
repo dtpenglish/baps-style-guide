@@ -98,7 +98,7 @@ The general SAP rule – 'Indic words not in the OED are italicized' – still h
 | Religious holiday in OED | Roman, Cap | **Diwali**, **Easter** |
 | **Tithi** (this rule) | **Roman, Cap, no italics** | **Ekadashi**, **Punam**, **Padvo** |
 | Indic festival not in OED | Roman, Cap | **Janmashtami**, **Annakut**, **Pushpadolotsav** |
-| Generic religious **act** | Italic, lowercase | *darshan*, *arti*, *katha* |
+| Generic religious **act** | Italic, lowercase | *arti*, *katha* |
 | Generic religious **role** | Italic, lowercase | *sadhu*, *kothari*, *mahant* |
 
 Tithis pattern with the **named days** (rows 1, 2, 3, 4) – not with the generic religious acts (row 6).

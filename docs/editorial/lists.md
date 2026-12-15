@@ -25,7 +25,7 @@ When the structure breaks, the meaning becomes ambiguous and the list looks ragg
 
     > The retreat schedule includes
     >
-    > - morning *arti* and *darshan*,
+    > - morning *arti* and darshan,
     > - meditating on the *murti*,
     > - the kothari will lead a discourse, and
     > - free time.
@@ -34,7 +34,7 @@ When the structure breaks, the meaning becomes ambiguous and the list looks ragg
 
     > The retreat schedule includes
     >
-    > - morning *arti* and *darshan*,
+    > - morning *arti* and darshan,
     > - meditation on the *murti*,
     > - a discourse led by the kothari, and
     > - free time.
@@ -43,7 +43,7 @@ When the structure breaks, the meaning becomes ambiguous and the list looks ragg
 
     > The retreat schedule is as follows:
     >
-    > - Morning *arti* and *darshan* begin at 6 a.m.
+    > - Morning *arti* and darshan begin at 6 a.m.
     > - Meditation on the *murti* follows from 7 to 8 a.m.
     > - The kothari leads a discourse at 9 a.m.
     > - Free time runs from 10 a.m. to noon.

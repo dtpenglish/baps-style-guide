@@ -12,6 +12,8 @@ A book style sheet is a short record of the decisions particular to **one book**
 - capitalization choices for the book's recurring terms;
 - the number threshold, if the book departs from [3.8 Numbers](../editorial/numbers.md) (for example, a children's book that spells out all numbers below 100);
 - recurring phrases and their agreed wording;
+- where the guide accepts more than one form, the form this book uses – for example, the plural of an Indic word ([3.6.6](../editorial/italics.md#366-indic-word-list)) or the form of currency (*Rupees*, *rupees*, or ₹; [3.8.8](../editorial/numbers.md#388-currency));
+- in youth and informal titles, whether contractions in narration ([3.2.4](../editorial/tone-and-voice.md#324-contractions)) and singular *they* ([3.17.7](../editorial/grammar-usage.md#3177-singular-they)) are used more freely;
 - any other ruling made for this book.
 
 Everyone working on the book – author, translator, editor, proofreader, and designer – uses the same sheet.

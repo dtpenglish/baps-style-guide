@@ -26,8 +26,8 @@ An item stays open until the team records a decision – silence or a blank is n
 Topics recorded here until they need a page of their own.
 
 ### 10.1.2.1 Fidelity in Scripture Translation
-!!! warning "Needs a qualified decision"
-    This concerns the translation of sacred texts. It is recorded as a proposal for a decision by qualified reviewers, not as a rule.
+!!! success "Resolved – 15 December 2026"
+    The Editorial Team adopted the proposal below as a rule for **all translated discourse**, not scripture only. See [2.2.1.1 Fidelity to the Source](../translation/translation-rules.md#2211-fidelity-to-the-source). The discussion below is kept as the record.
 
 *Proposal:* when translating scripture,
 

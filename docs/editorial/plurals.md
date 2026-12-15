@@ -24,6 +24,10 @@ For **anglicized** words (in the OED), the word and its *s* are roman. Follow th
 - pandits
 - gurus
 
+*Sant* is in the OED, so its English plural is roman: *sants*. The Gujarati plural *santo* may be used instead, set italic. Use one or the other throughout a book.
+
+The agreed plural of each common word is given in the [3.6.6 Indic Word List](italics.md#366-indic-word-list).
+
 ### 3.7.1.2 No Double Plurals
 Where the Gujarati plural form is used, do not add an English *s* to it. The word is already plural.
 
@@ -63,9 +67,12 @@ This also applies to doctrinal designations: *Satpurushes*. Whether such a plura
 |---|---|---|
 | chapati | Yes | chapatis (per OED) |
 | pandit | Yes | pandits |
+| sant | Yes | sants, or *santo* (Gujarati plural) |
 | *rotlo* | No | *rotla* (Gujarati plural) or *rotlos* – never *rotlas* |
+| *divo* | No | *diva* (Gujarati plural) or *divos* – never *divas* |
 | *dandvat* | No | *dandvats* |
 | *kalash* | No | *kalashes* – never *kalashs* |
+| *gavaksh* / *gavaksha* | No | *gavakshas* |
 | *Kathiyavadi* | No | *Kathiyavadis* |
 
 ## 3.7.3 See Also
@@ -73,4 +80,4 @@ This also applies to doctrinal designations: *Satpurushes*. Whether such a plura
 - [3.6.6 Indic Word List](italics.md#366-indic-word-list) – the plural of common Indic words.
 - [2.2 Translation Rules](../translation/translation-rules.md) – when to use the OED form and when a transliteration.
 - [3.12.6 Plurals of Abbreviations](abbreviations.md#3126-plurals-of-abbreviations) – *CDs*, *PhDs*, *1920s*.
-- [10.5 Indic Words](../discussions/indic-words.md) – open questions on the plurals of particular words, currency, and units.
+- [10.5 Indic Words](../discussions/indic-words.md) – the team's decisions on the plurals of particular words, currency, and units.

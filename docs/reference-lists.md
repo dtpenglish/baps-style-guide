@@ -11,11 +11,11 @@ Every word list and look-up table in the guide, gathered on one page. Each list 
 | [3.6.6 Indic Word List](editorial/italics.md#366-indic-word-list) | SAP's decisions for common Indic words: whether each is in the OED, roman or italic, the plural, and a note. |
 | [3.6.1.3 Anglicized Terms – Not Italicized](editorial/italics.md#3613-anglicized-terms-not-italicized) | The OED test for any word not in the 3.6.6 list. |
 | [3.7.1.3 Words That Are Their Own Plural in Gujarati](editorial/plurals.md#3713-words-that-are-their-own-plural-in-gujarati) | Gujarati plural forms used in English. |
-| [5.5 Spelling Variants](diacritics/spelling-variants.md) | Which spelling to use where several are in use – accepted and proposed. |
-| [5.4.3 Proposed Defaults for Context-Dependent Terms](diacritics/glossary-reference.md#543-proposed-defaults-for-context-dependent-terms) | Default senses for terms whose meaning depends on context. The full glossary is AksharKosh – see [5.4](diacritics/glossary-reference.md). |
-| [10.6.11 Anglicized Words with Alternative Transliterated Spellings](discussions/transliteration.md#10611-anglicized-words-with-alternative-transliterated-spellings) | OED forms against Gujarati-based spellings (*atma* / *atman*). Under discussion. |
-| [10.6.12 Variations in the Gujarati Spelling of the Same Word](discussions/transliteration.md#10612-variations-in-the-gujarati-spelling-of-the-same-word) | Words spelled more than one way. Under discussion. |
-| [10.6.14 Alternative Anglicizations](discussions/transliteration.md#10614-alternative-anglicizations) | Words with more than one English form. Under discussion. |
+| [5.5 Spelling Variants](diacritics/spelling-variants.md) | Which spelling to use where several are in use: the agreed spellings (5.5.2) and the preferred forms where other spellings are also acceptable (5.5.3). |
+| [5.4.3 Defaults for Context-Dependent Terms](diacritics/glossary-reference.md#543-defaults-for-context-dependent-terms) | Default senses for terms whose meaning depends on context. The full glossary is AksharKosh – see [5.4](diacritics/glossary-reference.md). |
+| [10.6.11 Anglicized Words with Alternative Transliterated Spellings](discussions/transliteration.md#10611-anglicized-words-with-alternative-transliterated-spellings) | OED forms against Gujarati-based spellings (*atma* / *atman*). Decided – the preferred forms are in [5.5.3](diacritics/spelling-variants.md#553-preferred-forms-other-spellings-acceptable). |
+| [10.6.12 Variations in the Gujarati Spelling of the Same Word](discussions/transliteration.md#10612-variations-in-the-gujarati-spelling-of-the-same-word) | Words spelled more than one way. Decided – the preferred forms are in [5.5.3](diacritics/spelling-variants.md#553-preferred-forms-other-spellings-acceptable). |
+| [10.6.14 Alternative Anglicizations](discussions/transliteration.md#10614-alternative-anglicizations) | Words with more than one English form. Decided – the preferred forms are in [5.5.3](diacritics/spelling-variants.md#553-preferred-forms-other-spellings-acceptable). |
 
 ## Translation
 
@@ -28,6 +28,7 @@ Every word list and look-up table in the guide, gathered on one page. Each list 
 
 | List | What it gives |
 |---|---|
+| [3.5.1.3 Approved Designations](editorial/doctrinal-titles.md#3513-rule-3-adjective-reverential-noun-capitalize-the-adjective-only-in-an-approved-designation) | The designations whose adjective is capitalized (*Ekantik Sadhu*, *Gunatit Guru* …). |
 | [3.5.3 Multi-Level Summary](editorial/doctrinal-titles.md#353-multi-level-summary) | Doctrinal titles and reverential capitalization at a glance. |
 | [3.3.2.9 Titles of Office](editorial/capitalization.md#3329-titles-of-office) | Titles of office, capitalized or lowercase. |
 | [3.15.7.1 Recognized Shastras](editorial/citations.md#31571-recognized-shastras-established-english-forms) | The established English forms of shastra titles. |

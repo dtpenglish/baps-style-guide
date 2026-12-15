@@ -2,10 +2,10 @@
 
 *Last reviewed by the SAP DTP team: 2026-05-17.*
 
-Open questions on naming, citing, and formatting our scriptural texts.
+Questions on naming, citing, and formatting our scriptural texts – all now decided.
 
-!!! success "Several questions on this page have been resolved"
-    The italicization, citation format, and section-separator questions in 10.4.1 are now settled – see [3.15.7 Hindu Shastra Citations](../editorial/citations.md#3157-hindu-shastra-citations). The 'Shri' question at 10.4.2 remains open.
+!!! success "The questions on this page have been resolved"
+    The italicization, citation format, and section-separator questions in 10.4.1 are settled – see [3.15.7 Hindu Shastra Citations](../editorial/citations.md#3157-hindu-shastra-citations). Hyphenation (10.4.1) and the 'Shri' question (10.4.2) were decided on 15 December 2026 – see [3.15.7.1](../editorial/citations.md#31571-recognized-shastras-established-english-forms).
 
 ## 10.4.1 Title Forms
 
@@ -15,10 +15,16 @@ Open questions on naming, citing, and formatting our scriptural texts.
 - **Section separator?** → **None.** No punctuation between title and reference, no punctuation between Roman-numeral volume and discourse number.
 - **Full vs abbreviated titles?** → Use the full form in devotional / youth-oriented writing; abbreviated forms aid scanning in academic / citation-heavy work. See [3.15.7.9](../editorial/citations.md#31579-use-of-abbreviations).
 
-### Still Open
+### Hyphenation
+!!! success "Resolved – 15 December 2026"
+    The Editorial Team decided to hyphenate **all** long compound titles, including those beginning with *Shri*. The team names where the breaks fall for each title; until a title's hyphenated form is listed, keep its current closed form. See [3.15.7.1](../editorial/citations.md#31571-recognized-shastras-established-english-forms). The question below is kept as the record.
+
 - How do we **hyphenate** long compound titles to aid pronunciation? (Shriharililamrut, Haricharitramrutsagar, etc.)
 
 ## 10.4.2 'Shri' – Honorific or Part of the Title?
+!!! success "Resolved – 15 December 2026"
+    The Editorial Team chose the first option: *Shri* is **part of the title**, written attached: *Shriharililamrut* (subject to hyphenation once the team names the breaks – see 10.4.1). The title may also be used without *Shri*: *Harililamrut*. See [3.15.7.1](../editorial/citations.md#31571-recognized-shastras-established-english-forms). The discussion below is kept as the record.
+
 > Also, is it 'Shriharililamrut' or 'Shri Harililamrut' or 'Shrihari Lilamrut' – is 'Shri' an honorific or part of the title? Same with Shriharililakalpataru, etc.
 
 Open question: when *Shri* prefixes the name of a person inside a title (e.g. *Shri Hari* in *Shriharililamrut*), is it:

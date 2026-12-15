@@ -176,27 +176,31 @@ This table answers ‘italicize this term?’ – not ‘how do I form its plura
 The list gives the treatment of common Indic words in English prose: whether the word is in the OED, roman or italic, the plural, and a note. **In the OED** reads *Yes* (an anglicized word, spelled as the OED spells it), *No*, or *Variant* (the OED has another spelling). For any word not listed, check [5.6 Indic Loanwords in the OED](../diacritics/indic-loanwords.md), then apply the OED test at [3.6.1.1](#3611-indic-words-and-phrases-not-anglicized) and [3.6.1.3](#3613-anglicized-terms-not-italicized). For spellings, definitions, plurals, and diacritic forms of a single word, see its entry in AksharKosh, the BAPS glossary ([5.4](../diacritics/glossary-reference.md)), and [5.5 Spelling Variants](../diacritics/spelling-variants.md).
 
 - **Finding a word:** use the site search box, or your browser's find (Ctrl+F) on this page. Each word has its own row.
-- **To be decided** means the treatment is not yet settled. Until it is, follow the book's style sheet and keep one form throughout the publication.
+- **Two plurals** (*rotla* or *rotlos*): either is acceptable, never both together. Keep one throughout a book and record it in the book's style sheet ([9.5](../workflows/style-sheets.md)).
+- **To be decided**, where it appears, means the treatment is not yet settled. Until it is, follow the book's style sheet and keep one form throughout the publication.
 - **Adding, removing, or respelling a word:** send the change through [Feedback](../feedback.md), with the word in the subject. Editors with access to the site can edit the table in `docs/editorial/italics.md` directly: one row per word, in alphabetical order, and the same five columns.
 
 | Word | In the OED | Treatment | Plural | Note |
 |---|---|---|---|---|
 | ashram | Yes | Roman | ashrams | – |
-| atma | Variant: *atman* | To be decided | – | The OED form is *atman*; SAP spelling not yet decided. |
+| atma | Variant: *atman* | Italic | *atmas* | The OED form is *atman*; SAP spells it *atma* and sets it italic by decision, as *satsang* is. |
 | avatar | Yes | Roman | avatars | – |
-| bhakti | Yes | To be decided | – | Italic in some current texts. |
+| bhakti | Yes | Roman | – | Roman by decision; italic in some earlier texts. |
 | chapati | Yes | Roman | chapatis | OED spelling; see [3.7](plurals.md). |
 | dal | Yes | Roman | – | – |
 | dandvat | No | Italic | *dandvats* | – |
-| darshan | Yes | To be decided | – | Italic in some current texts. |
+| darshan | Yes | Roman | – | Roman by decision; italic in some earlier texts. |
+| divo | No | Italic | *diva* or *divos* | Gujarati plural or English *-s*, never both: see [3.7](plurals.md). |
 | dharma | Yes | Roman | – | Ekantik Dharma as a formal name: see [3.5.1.1](doctrinal-titles.md#3511-rule-1-proper-nouns-and-formal-doctrinal-titles-capitalize-everything). |
+| gavaksh | No | Italic | *gavakshas* | Singular *gavaksh* or *gavaksha*; keep one form in a book. |
 | guru | Yes | Roman | gurus | *Guru* for the Satpurush: see [3.5](doctrinal-titles.md). |
 | karma | Yes | Roman | – | – |
-| kothari | No | Italic | *kotharis* | As a position title: see [10.3.7](../discussions/gurus-and-honorifics.md#1037-sadhus). |
+| kalash | No | Italic | *kalashes* | Never *kalashs*: see [3.7.1.4](plurals.md#3714-words-ending-in-s-sh-ch-x-or-z). |
+| kothari | No | Italic | *kotharis* | Before a name, a capitalized title: *Kothari Jnaneshwardas Swami*; see [2.2.5.7](../translation/translation-rules.md#2257-sadhus) and [3.3.2.9](capitalization.md#3329-titles-of-office). |
 | mandir | Yes | Roman | mandirs | Capitalized in a name: Sarangpur Mandir. |
 | mantra | Yes | Roman | mantras | – |
-| maya | Yes | To be decided | – | Italic in some current texts. |
-| moksha | Yes | To be decided | – | Italic in some current texts. |
+| maya | Yes | Italic | – | Italic by decision, as *satsang* is. |
+| moksha | Yes | Italic | – | Italic by decision, as *satsang* is. |
 | murti | No | Italic | *murtis* | In phrases: see [3.6.1.5](#3615-multiword-sanskrit-and-indic-phrases). |
 | pandit | Yes | Roman | pandits | – |
 | patshala | No | Italic | *patshalas* | – |
@@ -204,11 +208,12 @@ The list gives the treatment of common Indic words in English prose: whether the
 | puja | Yes | Roman | pujas | In phrases: see [3.6.1.5](#3615-multiword-sanskrit-and-indic-phrases). |
 | puri | Yes | Roman | puris | – |
 | rotlo | No | Italic | *rotla* or *rotlos* | Gujarati plural or English *-s*, never both: see [3.7](plurals.md). |
-| sadhu | Yes | Roman | sadhus | Generic sense: roman, lowercase. Capitalized for the Satpurush: see [3.5 Rule 3](doctrinal-titles.md#3513-rule-3-adjective-reverential-noun-for-the-satpurush-capitalize-both-roman). |
-| samadhi | Yes | To be decided | – | Italic in some current texts. |
+| sadhu | Yes | Roman | sadhus | Generic sense: roman, lowercase. Capitalized for the Satpurush: see [3.5 Rule 3](doctrinal-titles.md#3513-rule-3-adjective-reverential-noun-capitalize-the-adjective-only-in-an-approved-designation). |
+| samadhi | Yes | Roman | samadhis | Roman by decision; italic in some earlier texts. |
+| sant | Yes | Roman | sants or *santo* | English *-s* (roman) or the Gujarati plural (italic), never both: see [3.7](plurals.md). |
 | satpurush | No | Italic | – | Generic sense. *The Satpurush*: capitalized, roman – see [3.5](doctrinal-titles.md). |
 | satsang | Yes | Italic | – | Generic sense. *Satsang* (the BAPS tradition): capitalized, roman – see [3.3.2.11](capitalization.md#33211-satsang-as-a-doctrinal-term). |
-| seva | Yes | To be decided | – | Italic in some current texts. |
+| seva | Yes | Italic | – | Italic by decision, as *satsang* is. |
 | shastra | Yes | Roman | shastras | Shastra titles: see [3.15.7](citations.md#3157-hindu-shastra-citations). |
 | sud | No | Italic | – | Lowercase, always: see [4 Tithis](../tithis/index.md). |
 | swami | Yes | Italic | *swamis* | Generic sense. For a specific person: capitalized, roman – see [3.5.1.5](doctrinal-titles.md#3515-swami-as-a-substitute-for-a-specific-name). |

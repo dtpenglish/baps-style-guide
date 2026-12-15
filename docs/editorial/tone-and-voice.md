@@ -62,7 +62,7 @@ Use the English construction, not one carried over from Gujarati or Indian Engli
 | comply **with** | comply to |
 | **comprise** (no preposition): *The book comprises ten chapters.* | comprise of |
 | **consider** X **to be** Y, or **consider** X Y | consider X as Y |
-| **contemplate upon** God, the form of God, the atma (devotional sense) | contemplate on God |
+| **contemplate upon** God, the form of God, the *atma* (devotional sense) | contemplate on God |
 | **crave** (no preposition): *crave praise* | crave for praise |
 | dependent **on** | dependent of |
 | detachment **from** | detachment towards |
@@ -89,7 +89,8 @@ Use the English construction, not one carried over from Gujarati or Indian Engli
 ## 3.2.4 Contractions
 | Context | Rule | Example |
 |---|---|---|
-| Narration | No contractions. | ✅ *He did not reply.* ❌ *He didn't reply.* |
+| Narration | No contractions – except in youth and informal titles (next row). | ✅ *He did not reply.* ❌ *He didn't reply.* |
+| Narration in youth and informal titles | Contractions may be used more freely. Record the choice in the book's style sheet ([9.5](../workflows/style-sheets.md)). | ✅ *He didn't reply.* |
 | Dialogue | Contractions allowed where natural to the speaker. | ✅ “I'm coming,” she called. |
 | Scriptural translation | No contractions, including speech within the scripture. | ✅ *I will do it later; what is the hurry?* |
 | Quotations from published sources | Keep exactly as published. | |
@@ -144,6 +145,11 @@ Mark the passage and raise it. Do not rewrite or remove it yourself.
 ## 3.2.8 Publication Profiles
 The rules in this guide apply to every publication. These profiles add the emphasis each kind of publication needs.
 
+In every publication:
+
+- **Register.** Use a dignified, respectful, natural tone in scriptural work. Adapt vocabulary and syntax to the reader without distorting doctrine.
+- **Direct discourse of God and the gurus.** The words of Bhagwan Swaminarayan, Aksharbrahma Gunatitanand Swami, and the gurus are set like any other speech: double quotation marks ([3.10 Punctuation](punctuation.md)) and lowercase pronouns ([3.3 Capitalization](capitalization.md)). They take no further distinct treatment – no display setting or italics to set them apart.
+
 ### 3.2.8.1 Brochures and Reports
 - Be concise.
 - Use statistics that can be verified.
@@ -166,21 +172,35 @@ The rules in this guide apply to every publication. These profiles add the empha
 - End with a practical message.
 - Avoid abbreviated shastra forms – see [3.15.7 Hindu Shastra Citations](citations.md#3157-hindu-shastra-citations).
 
+### 3.2.8.4 Scripture
+- Keep fidelity to the source – see [2.2 Translation Rules](../translation/translation-rules.md).
+- Use dignified language and precise theology.
+- Keep lists explicit, and the sequence and logic accurate.
+- Keep interpretive additions to a minimum.
+- Document notes and terminology.
+
+### 3.2.8.5 Biography and Devotional Works
+- Write a respectful, engaging narrative.
+- Keep the chronology accurate.
+- Let dialogue sound natural.
+- Draw a clear line between documented events and interpretation – see [3.2.6](#326-claims-and-superlatives).
+
+### 3.2.8.6 Youth Magazines
+- Write accessible but substantial prose, in full sentences.
+- Use meaningful subheadings.
+- Develop each piece logically.
+- Use relatable examples.
+- Weave in the spiritual application.
+- Contractions in narration ([3.2.4](#324-contractions)) and singular *they* ([3.17.7](grammar-usage.md#3177-singular-they)) may be used more freely in youth and informal titles. Record the choice in the book's style sheet ([9.5](../workflows/style-sheets.md)).
+
+### 3.2.8.7 Children's Books
+- Use age-appropriate words and concrete explanations.
+- Write shorter sentences, but complete ones.
+- Tell engaging narratives.
+- Simplify theology accurately, and have it checked by a qualified reviewer.
+
 ## 3.2.9 Open Questions for the Team
-- **Direct discourse.** Pronouns for Bhagwan Swaminarayan, Aksharbrahma Gunatitanand Swami, and the gurus are lowercase – see [3.3 Capitalization](capitalization.md) – and direct speech takes double quotes ([3.10 Punctuation](punctuation.md)). Still open: does their direct discourse need any further distinct treatment, such as display setting or italics?
-- **Register.** How do we balance scholarly and devotional registers in the same publication?
-- **Audience.** What's our default audience – devotee or general reader? Do different publications shift this?
-
-!!! question "Proposals for team discussion – not yet rules"
-    The following answers to the register and audience questions have been proposed. They are recorded here for discussion and are not house rules.
-
-    - **Register.** Use a dignified, respectful, natural tone in scriptural work.
-    - **Audience.** Adapt vocabulary and syntax to the intended reader without distorting doctrine.
-    - **Scripture.** Fidelity; dignified language; precise theology; explicit lists; accurate sequence and logic; minimal interpretive additions; notes and terminology documented.
-    - **Biography and devotional works.** A respectful, engaging narrative; accurate chronology; natural dialogue; a clear line between documented events and interpretation.
-    - **Youth magazines.** Accessible but substantial prose; full sentences; meaningful subheadings; logical development; relatable examples; spiritual application woven in.
-    - **Children's books.** Age-appropriate words; concrete explanations; shorter complete sentences; engaging narratives; accurate simplified theology, checked by a qualified reviewer.
-    - **Youth and informal titles.** Whether contractions in narration ([3.2.4](#324-contractions)) or singular *they* ([3.17](grammar-usage.md)) may be used more freely in these titles is open: raise it with the editor rather than deciding it silently.
+- **Default reader.** When a book does not name its reader, is the default a devotee or a general reader? The register for each kind of publication is settled at [3.2.8](#328-publication-profiles).
 
 Please send your thoughts via [Feedback](../feedback.md).
 

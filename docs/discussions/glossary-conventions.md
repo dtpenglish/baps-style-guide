@@ -4,7 +4,10 @@
 
 Open questions on how glossary entries are structured and set: the fields each record holds, cross-references, punctuation, headword styling, and a book's own back-matter glossary.
 
-The BAPS glossary, AksharKosh, is described at [5.4 Glossary Reference](../diacritics/glossary-reference.md). Everything below is a proposal or an open question – none of it is a rule yet.
+The BAPS glossary, AksharKosh, is described at [5.4 Glossary Reference](../diacritics/glossary-reference.md).
+
+!!! success "Resolved – 15 December 2026"
+    The Editorial Team has decided 10.8.1–10.8.5. The conventions are now rules at [5.4.4 Glossary Conventions](../diacritics/glossary-reference.md#544-glossary-conventions). The discussion below is kept as the record. Still open: who maintains the theological-context field (10.8.1), and full stops on phrase-only definitions, cross-reference-only entries, and entries with more than one sense (10.8.3).
 
 ## 10.8.1 Record Fields
 AksharKosh already records, for each term, the main spelling, alternative and incorrect spellings, the diacritic spelling, word class, whether it is an Indic loanword, meanings, plural forms, synonyms and antonyms, usage examples, associated words, the books it is used in, and whether the entry is a draft or published ([5.4.1](../diacritics/glossary-reference.md#541-where-it-lives)).
@@ -28,7 +31,8 @@ Of these, AksharKosh does not yet hold the roman or italic treatment, possessive
 Open questions:
 
 - Which of these fields are worth adding? AksharKosh is a separate site, so a new field needs team agreement and a change by its developer.
-- Who maintains the theological-context field? Its wording is doctrinal and needs approval.
+    - **Resolved:** add all six – capitalization and roman or italic treatment; plural and possessive forms; theological context; pronunciation; citations and translations; scope, status, and source. AksharKosh will add them. See [5.4.4.1](../diacritics/glossary-reference.md#5441-record-fields).
+- Who maintains the theological-context field? Its wording is doctrinal and needs approval. **Open.**
 
 ## 10.8.2 *See* and *See Also*
 *Proposal:*
@@ -36,17 +40,21 @@ Open questions:
 - ***See*** sends the reader from a variant to the principal entry, with no definition: *gnan.* See *jnan*.
 - ***See also*** follows a definition and points to related entries: *karma.* Actions and their consequences. See also *prarabdha karma*.
 
-Variants already point to one entry rather than competing with it ([5.4.2](../diacritics/glossary-reference.md#542-how-to-use-it)). The example above assumes *jnan* as the principal spelling, which is itself open at [10.6.4](transliteration.md#1064-single-letter-choices).
+Variants already point to one entry rather than competing with it ([5.4.2](../diacritics/glossary-reference.md#542-how-to-use-it)). The example above assumes *jnan* as the principal spelling, now agreed at [10.6.4](transliteration.md#1064-single-letter-choices).
 
 Open questions:
 
 - Typography: is *See* / *See also* italic, roman, or bold? Is the target headword italic?
+    - **Resolved:** *See* / *See also* italic; the target headword roman.
 - Punctuation between the definition and *See also*.
+    - **Resolved:** a colon. See [5.4.4.2](../diacritics/glossary-reference.md#5442-see-and-see-also).
 
 ## 10.8.3 Final Full Stops
 *Proposal:* a definition written as a full sentence ends with a full stop.
 
-Open questions:
+**Resolved:** the proposal approach is accepted – a full-sentence definition ends with a full stop, and each kind of entry has its own rule. See [5.4.4.3](../diacritics/glossary-reference.md#5443-final-full-stops).
+
+Open questions (not yet decided):
 
 - Phrase-only definitions. The sample definitions at [3.3.2.16](../editorial/capitalization.md#33216-definitions-use-sentence-case-not-title-case) are phrases that end with a full stop. Is that the house style?
 - Entries that are only a cross-reference.
@@ -66,10 +74,12 @@ At present the defined term takes its standard form (title case for a proper nam
 Open questions:
 
 - Headwords bold, roman, or italic?
+    - **Resolved:** roman.
 - Does the headword carry diacritics where the glossary records them, or the plain-Roman form used in the text?
+    - **Resolved:** without diacritics – the plain-Roman form used in the text. The proposal above is accepted with it. See [5.4.4.4](../diacritics/glossary-reference.md#5444-headwords).
 
 ## 10.8.5 A Book's Own Glossary
-Italicized Indic words can be collected into a glossary at the end of a book ([3.6.1.1](../editorial/italics.md#3611-indic-words-and-phrases-not-anglicized)). Nothing on the site yet sets out how that glossary is built.
+Italicized Indic words can be collected into a glossary at the end of a book ([3.6.1.1](../editorial/italics.md#3611-indic-words-and-phrases-not-anglicized)). How that glossary is built is now set out at [5.4.4.5](../diacritics/glossary-reference.md#5445-a-books-own-glossary).
 
 *Proposal:*
 
@@ -80,13 +90,16 @@ Italicized Indic words can be collected into a glossary at the end of a book ([3
 Open questions:
 
 - Alphabetical order: letter by letter or word by word? How are diacritics treated in sorting?
+    - **Resolved:** letter by letter; a letter with a diacritic sorts after the plain letter.
 - Does every italic Indic word in the book need an entry, or only those not explained in the text?
+    - **Resolved:** every italic Indic word has an entry. The proposal above is accepted with it.
 
 ## 10.8.6 Have an Opinion?
 Send your view via [Feedback](../feedback.md) – use a subject like *Glossary: …* (e.g. *Glossary: See also typography*).
 
 ## 10.8.7 See Also
 - [5.4 Glossary Reference](../diacritics/glossary-reference.md) – AksharKosh, the BAPS glossary, and its fields.
+- [5.4.4 Glossary Conventions](../diacritics/glossary-reference.md#544-glossary-conventions) – the agreed conventions.
 - [5.5 Spelling Variants](../diacritics/spelling-variants.md) – accepted spellings and the variants to avoid.
 - [3.3.2.16 Definitions Use Sentence Case (Not Title Case)](../editorial/capitalization.md#33216-definitions-use-sentence-case-not-title-case) – the current rule for definitions.
 - [10.6 Transliteration](transliteration.md) – open spelling questions that affect headwords.

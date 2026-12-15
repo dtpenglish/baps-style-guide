@@ -28,10 +28,10 @@ Follow this for the common case. The rules below cover the full set of edge case
     - *Bhagwan Swaminarayan*, *Aksharbrahma Gunatitanand Swami*, *Pramukh Swami Maharaj* – personal names, **always capitalized** ([3.3.2.1](#3321-always-capitalized)).
     - *Swaminarayan Sampradaya* – formal name of a tradition: **capitalized**. ([3.3.2.8](#3328-sampradaya)). Lowercase *sampradaya* would apply if used generically.
     - *V.S.* – Vikram Samvat abbreviation, takes periods and a non-breaking space before the year ([3.12.1](abbreviations.md#3121-periods-truncations-vs-contractions)).
-    - *Brahmaswarup Sadhu* – doctrinal adjective + reverential noun for the Satpurush: **both capitalized, roman** under Rule 3 of [3.5 Doctrinal Titles](doctrinal-titles.md).
-    - *Sanstha* – capitalized as part of a formal name; would be lowercase in fully generic use (see [open question 10.2](../discussions/sanstha-and-mandirs.md)).
+    - *Brahmaswarup Sadhu* – an approved designation for the Satpurush: **both capitalized, roman** under Rule 3 of [3.5 Doctrinal Titles](doctrinal-titles.md).
+    - *the Sanstha* – capitalized where it stands for BAPS ([3.3.2.19](#33219-names-of-the-sanstha-and-its-mandirs)); lowercase *sanstha* for an organization in general.
     - *Diwali*, *Sarangpur Mandir* – festival and place name: **capitalized** ([3.3.2.1](#3321-always-capitalized)).
-    - *satsang*, *darshan*, *murti* – generic common nouns: **lowercase**. *satsang* would be capitalized only when used as the doctrinal designation ([3.3.2.11](#33211-satsang-as-a-doctrinal-term)). *murti* is italicized because it's not in the OED – see [3.6 Italics](italics.md).
+    - *satsang*, darshan, *murti* – generic common nouns: **lowercase**. *satsang* would be capitalized only when used as the doctrinal designation ([3.3.2.11](#33211-satsang-as-a-doctrinal-term)). *murti* is italicized because it's not in the OED – see [3.6 Italics](italics.md).
 
 ## 3.3.1 Core Rules
 ### 3.3.1.1 Indic Languages Don't Capitalize – Apply English Rules
@@ -104,10 +104,10 @@ This applies regardless of whether diacritics appear in the body text.
     - *BAPS Shri Swaminarayan Mandir, Sarangpur* → *the mandir*
     - *Festival of Inspirations* → *the festival*
 
-    How to shorten the name of the Sanstha itself is still open – see [10.2.1](../discussions/sanstha-and-mandirs.md#1021-sanstha-names-and-short-forms).
+    The Sanstha's own name and short forms are set at [3.3.2.19](#33219-names-of-the-sanstha-and-its-mandirs).
 
 !!! tip "Mandir, not temple"
-    Prefer *mandir* to *temple* wherever possible: *BAPS Shri Swaminarayan Mandir*, *the mandir*, *the mandir in Sarangpur*. Generic *mandir* is lowercase; it is capitalized only as part of a name. Whether *mandir* is set roman or italic is decided in [3.6 Italics](italics.md), not here. The short form of a mandir's name (*Sarangpur Mandir* or *the mandir in Sarangpur*) is still open – see [10.2.2](../discussions/sanstha-and-mandirs.md#1022-mandirs-naming-individual-mandirs). Until it is settled, record the form used in each book's [style sheet](../workflows/style-sheets.md).
+    Prefer *mandir* to *temple* wherever possible: *BAPS Shri Swaminarayan Mandir*, *the mandir*, *the mandir in Sarangpur*. Generic *mandir* is lowercase; it is capitalized only as part of a name. Whether *mandir* is set roman or italic is decided in [3.6 Italics](italics.md), not here. Full names and short names of mandirs are set at [3.3.2.19](#33219-names-of-the-sanstha-and-its-mandirs).
 
 ### 3.3.2.3 *Earth* / *earth*
 The capitalization depends on whether the reference is to the **planet by name** or to **soil, ground, the world, or the elemental matter**.
@@ -173,7 +173,7 @@ Common adjectives – *spiritual*, *devotional*, *philosophical*, *traditional*,
 
 The same applies to historical and Indian titles: *Maharaja Sayajirao Gaekwad III*, but *the maharaja of Baroda*; *Governor Sir John Malcolm*, but *the governor of Bombay*.
 
-A title used in direct address in place of a name is capitalized – see [3.3.2.13](#33213-terms-of-address-direct-address-and-family-relationships). Honorific forms such as *His Holiness* are an open question at [10.3.6 Anglophone Honorifics](../discussions/gurus-and-honorifics.md#1036-anglophone-honorifics).
+A title used in direct address in place of a name is capitalized – see [3.3.2.13](#33213-terms-of-address-direct-address-and-family-relationships). The honorifics *His Holiness* and *Param Pujya* are capitalized and roman – see [2.2.5.6](../translation/translation-rules.md#2256-honorifics-his-holiness-and-param-pujya).
 
 | Title | Before a name (capitalized) | Standing alone or after a name (lowercase) |
 |---|---|---|
@@ -190,6 +190,9 @@ A title used in direct address in place of a name is capitalized – see [3.3.2.
 | diwan | Diwan [name] | the diwan; the diwan of Junagadh |
 | collector | Collector [name] | the collector; the collector of Kheda |
 | judge | Judge [name] | the judge |
+| *kothari* (sadhu's position title) | Kothari Jnaneshwardas Swami | the *kothari*; the *kothari* of Sarangpur Mandir |
+
+A sadhu's position title, such as *kothari*, follows the same pattern: capitalized and roman before a name, lowercase and italic as a description. See [2.2.5.7 Sadhus](../translation/translation-rules.md#2257-sadhus).
 
 Titles that are part of a guru's or sadhu's name (*Swami*, *Maharaj*) are not titles of office – they are always capitalized. See [3.5 Doctrinal Titles & Reverential Capitalization](doctrinal-titles.md).
 
@@ -309,21 +312,39 @@ A pronoun at the start of a sentence takes a capital for ordinary grammatical re
 
 The error, and why to avoid it, is set out at [11.4.1](../pitfalls/index.md#1141-capitalizing-pronouns-for-reverence-he-his-him).
 
+### 3.3.2.19 Names of the Sanstha and Its Mandirs
+**The Sanstha.** The forms in current use are all acceptable:
+
+- BAPS Shri Swaminarayan Sanstha
+- BAPS Swaminarayan Sanstha
+- BAPS Sanstha
+- the Sanstha – capitalized where it stands for BAPS
+- BAPS – may be used alone after the full name
+
+Keep one set of forms per book and record it in the book's [style sheet](../workflows/style-sheets.md).
+
+**Mandirs.**
+
+- **Generic use** is lowercase: *a mandir*, *the mandir*.
+- **Full official name:** *BAPS Shri Swaminarayan Mandir*, followed by the place where needed: *BAPS Shri Swaminarayan Mandir, Sarangpur*.
+- **Established short names** are capitalized: *London Mandir*, *Paris Mandir*.
+- **Descriptive phrases** stay lowercase: *the BAPS mandir in Paris*, *the mandir in Neasden*. A place name alone does not turn *mandir* into a proper noun – only an established short name does.
+
+Use the full or the short name as the context requires.
+
 ## 3.3.3 Open Questions
 The capitalization of several specific terms is still under team discussion. The full list lives in [Open Discussions](../discussions/index.md). Highlights:
 
-- **Sanstha names** – Sanstha / sanstha; BAPS Sanstha vs the Sanstha. Proposals are recorded at [10.2.1](../discussions/sanstha-and-mandirs.md#1021-sanstha-names-and-short-forms).
-- **Mandir names** – *Sarangpur Mandir* / *Sarangpur mandir* / *the BAPS mandir in Sarangpur*. Proposals are recorded at [10.2.2](../discussions/sanstha-and-mandirs.md#1022-mandirs-naming-individual-mandirs).
+- **The London mandir** – *London* or *Neasden*? See [10.2.2](../discussions/sanstha-and-mandirs.md#1022-mandirs-naming-individual-mandirs).
 - **Honorifics** – *Bhagwan* / *bhagwan*; *Shri* / *shri*. See [Gurus & Honorifics](../discussions/gurus-and-honorifics.md).
-- **Philosophical terms** – *Advaita* / *advaita*; *Darshan* / *darshan*. See [Transliteration](../discussions/transliteration.md).
 
 ## 3.3.4 See Also
 - [3.4 Title Case in Detail](title-case.md) – the full title-case rules for headings and titles of works.
-- [3.5 Doctrinal Titles & Reverential Capitalization](doctrinal-titles.md) – the four-rule system for BAPS reverential designations.
+- [3.5 Doctrinal Titles & Reverential Capitalization](doctrinal-titles.md) – the four-rule system for BAPS reverential designations, and the approved designations.
 - [3.6 Italics](italics.md) – what to italicize; capitalization and italics are separate decisions.
 - [4 Tithis](../tithis/index.md) – capitalized tithi names; lowercase italic *sud* and *vad*.
 - [2.2.5 Names of Prominent Figures](../translation/translation-rules.md#225-names-of-prominent-figures) – capitalizing names in translation.
 - [5.2 SAP Diacritics Policy](../diacritics/sap-policy.md) – no diacritics in titles or headings.
 - [3.16 Departures from CMS](departures-from-cms.md) – where SAP capitalization differs from CMS.
-- [10.2 Sanstha & Mandirs](../discussions/sanstha-and-mandirs.md) – open questions and proposals on short names.
+- [10.2 Sanstha & Mandirs](../discussions/sanstha-and-mandirs.md) – the record of the decisions on the Sanstha's and mandirs' names.
 - [11.4.1 Capitalizing Pronouns for Reverence](../pitfalls/index.md#1141-capitalizing-pronouns-for-reverence-he-his-him) – the pitfall behind 3.3.2.18.

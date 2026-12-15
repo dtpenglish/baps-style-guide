@@ -86,6 +86,7 @@ For American-ruled books, see [3.19 American-Ruled Books](american-english.md).
 - **He stays for a particular man and for sadhus.** Masculine pronouns are used for a named or particular man and for sadhus. Do not neutralize gender where it carries meaning in the source.
     - ✅ *Each sadhu washed **his** own bowl.*
 - **God and the Satpurush.** Masculine pronouns, lowercase – see [3.3 Capitalization](capitalization.md) and [11.4.1](../pitfalls/index.md#1141-capitalizing-pronouns-for-reverence-he-his-him).
+- **Youth and informal titles may use singular *they* more freely.** Record the choice in the book's style sheet ([9.5](../workflows/style-sheets.md)). See [3.2.8.6](tone-and-voice.md#3286-youth-magazines).
 
 ## 3.17.8 Usage Points
 ### 3.17.8.1 *Each Other* and *One Another*

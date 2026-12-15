@@ -60,27 +60,47 @@ The use of the indefinite article *a* / *an* is a strong signal: *a satpurush* i
 
 This supports the noun test; it does not replace it. An adjective before the noun can still be descriptive (a *gunatit* state), so apply the noun test first.
 
-### 3.5.1.3 Rule 3 – Adjective + Reverential Noun for the Satpurush → Capitalize Both, Roman
-When referring to the manifest Satpurush (the living Gunatit Guru) using an **adjective + reverential noun** – even without a specific name – **capitalize both the adjective and the noun, set roman**. The pairing functions as a doctrinal designation, not a quality descriptor.
+### 3.5.1.3 Rule 3 – Adjective + Reverential Noun → Capitalize the Adjective Only in an Approved Designation
+When a **reverential noun** refers to the manifest Satpurush (the living Gunatit Guru), **capitalize the noun and set it roman**. An adjective before it does **not** take a capital from the noun. Capitalize the adjective only where the phrase is an **approved designation**; a descriptive adjective stays lowercase.
 
-Examples:
+The reverential nouns are *Sadhu*, *Guru*, *Satpurush*, *Sant*, and *Bhakta* where it refers to the Satpurush.
 
-- **Brahmaswarup Sadhu**
+**Approved designations** – adjective and noun both capitalized, roman:
+
+- **Ekantik Sadhu**
 - **Gunatit Guru**
-- **Pragat Guru**
-- **Divya Sadhu**
-- **Pragat Satpurush**
+- **Brahmaswarup Sadhu**
+- **Ekantik Bhakta**
+- **Param Ekantik Bhakta**
 
-The noun (*Sadhu*, *Guru*, *Satpurush*, *Sant*) stands for a specific person in BAPS theology, and the adjective is part of how that person is doctrinally identified – so the whole pairing is treated as a designation. This is a BAPS-specific devotional convention.
+The Editorial Team adds to this list. To propose a designation, write via [Feedback](../feedback.md). The formal designations under Rule 1 (*Param Ekantik Sadhu*, *Param Ekantik Sant*) keep their capitals.
 
-To distinguish Rule 3 from Rule 2: the noun is the test. If the noun is a **reverential noun for the manifest Satpurush** (Sadhu, Guru, Satpurush, Sant), apply Rule 3 → cap both. If the noun is an **abstract or generic concept** (state, devotion, understanding, lifestyle), apply Rule 2 → lowercase both.
+**Test each phrase in this order:**
 
-!!! note "Under Editorial Team review"
-    Rule 3 stands and is to be applied as written. It is under review by the Editorial Team and may change. The points under review are recorded in Part 10:
+1. Is the phrase a proper name? Capitalize it.
+2. Is the noun a reverential noun for a specific referent – the Satpurush? Capitalize the noun.
+3. Is each adjective part of an approved designation, or merely descriptive? Capitalize only the first kind.
+4. Is the phrase a generic quality? Lowercase.
+5. Then apply the italics rules ([3.6 Italics](italics.md)).
+6. If unsure, check the glossary and flag the case. Never make a global replacement.
 
-    - **The alternative form** – a lowercase adjective with a capitalized noun (‘the manifest Sadhu’). See [10.3.8 Adjective + Reverential Noun: An Alternative for Review](../discussions/gurus-and-honorifics.md#1038-adjective-reverential-noun-an-alternative-for-review).
-    - ***Bhakta*** – *Bhakta* is not a Rule 3 noun. Whether *Ekantik Bhakta* and *Param Ekantik Bhakta* are capitalized when they refer to the Satpurush is undecided; refer each case to the Editorial Team. See [10.3.9 Ekantik Bhakta and Param Ekantik Bhakta](../discussions/gurus-and-honorifics.md#1039-ekantik-bhakta-and-param-ekantik-bhakta).
+| Phrase | Form |
+|---|---|
+| adjective in an approved designation | Ekantik Sadhu, Gunatit Guru |
+| English adjective, referring to the Satpurush | the God-realized Sadhu, the true Sadhu |
+| *manifest* with a reverential noun | the manifest Guru, the manifest Satpurush |
+| Indic adjective with a reverential noun | Param Ekantik Sadhu (designation) or *param ekantik* Sadhu (descriptive) |
+| generic sadhu | the sadhus, a God-realized sadhu |
+
+English adjectives (*true*, *manifest*, *God-realized*) are descriptive, so they stay lowercase before *Sadhu*, *Guru*, and *Satpurush* alike. An Indic adjective used descriptively is italic and lowercase. The generic word *sadhu* is roman and lowercase.
+
+**Bhakta.** *Ekantik Bhakta*, *Param Ekantik Bhakta*, and *His Bhakta* are capitalized and roman where they refer to the Satpurush. In the general sense, *ekantik bhakta*, *param ekantik bhakta*, and generic *bhakta* / *bhaktas* are italic and lowercase; ‘ideal devotee’ and ‘perfect devotee’ are lowercase. Decide each instance by its referent – never by a global replacement.
+
+To distinguish Rule 3 from Rule 2: the noun is the test. If the noun is a **reverential noun for the manifest Satpurush**, apply Rule 3 – capitalize the noun, and the adjective only in an approved designation. If the noun is an **abstract or generic concept** (state, devotion, understanding, lifestyle), apply Rule 2 – lowercase both.
+
+!!! note "Still open"
     - **Plurals** – Rule 3 covers singular designations only. The plural (‘the Gunatit Gurus’, ‘the Gunatit gurus’ or ‘the *gunatit* gurus’) is undecided. See [10.3.4 The Brahmaswarup Gurus](../discussions/gurus-and-honorifics.md#1034-the-brahmaswarup-gurus).
+    - **Model paragraphs** – example sentences and model paragraphs written to Rule 3 will be added to this chapter. Whether they draw on other shastras as well as the Vachanamrut is open at [10.3.8](../discussions/gurus-and-honorifics.md#1038-adjective-reverential-noun-an-alternative-for-review).
 
 ### 3.5.1.4 Rule 4 – Named, Identifiable Persons → Capitalize Everything
 When the Satpurush is mentioned **by name**, capitalize every component including the adjectives, exactly as in Rule 1.
@@ -92,7 +112,7 @@ Examples:
 - **Brahmaswarup Pramukh Swami Maharaj**
 - **Pragat Brahmaswarup Mahant Swami Maharaj**
 
-These are proper titles of specific individuals.
+These are proper titles of specific individuals. *Brahmaswarup* before a guru's name is optional – see [2.2.5.4 The Brahmaswarup Gurus](../translation/translation-rules.md#2254-the-brahmaswarup-gurus).
 
 ### 3.5.1.5 *Swami* as a Substitute for a Specific Name
 When ***Swami*** is used to refer back to a **specific, previously identified individual** (e.g. Shukanand Swami in a passage already introducing him), it functions as a shortened proper name and is **capitalized, roman**:
@@ -110,21 +130,22 @@ Phrases like ***the God-realized sadhu***, ***the true sadhu***, ***a holy sadhu
 > Swamishri spoke extensively about the concept of the God-realized sadhu as the gateway to liberation.
 > Bhagatji was indeed the enlightened sadhu that Yagnapurushdasji had described.
 
-**Exception – when the phrase refers specifically to the manifest Satpurush.** When *the True Sadhu*, *the God-Realized Sadhu*, *the Holy Sadhu* and similar phrases are used as a **doctrinal designation for the manifest Gunatit Guru** (rather than describing any spiritually elevated person), treat them as Rule 3 – capitalize both the adjective and *Sadhu*, set roman:
+**When the phrase refers specifically to the manifest Satpurush.** When *the true Sadhu*, *the God-realized Sadhu*, *the holy Sadhu* and similar phrases refer to the **manifest Gunatit Guru** (rather than describing any spiritually elevated person), apply Rule 3: capitalize *Sadhu*, and keep the descriptive adjective lowercase. The same applies before *Guru* and *Satpurush*:
 
-> Bhagwan Swaminarayan continues to grace the world through the **God-Realized Sadhu**.
-> Liberation is attained through the company of the **True Sadhu**.
+> Bhagwan Swaminarayan continues to grace the world through the **God-realized Sadhu**.
+> Liberation is attained through the company of the **true Sadhu**.
 
-The use of *the* (definite article) plus a doctrinal-context cue is a strong signal that the phrase is naming the Satpurush rather than describing a category. For hyphenated adjectives like *God-Realized*, capitalize both elements (per [§3.4.2 Hyphenated Words in Titles](title-case.md#342-hyphenated-words-in-titles), applied here to the doctrinal designation).
+The use of *the* (definite article) plus a doctrinal-context cue is a strong signal that the phrase refers to the Satpurush rather than describing a category. In *God-realized*, *God* keeps its capital as a proper noun; *realized* stays lowercase.
 
 ??? example "Show me – all four rules in one paragraph"
 
-    > Pragat Brahmaswarup Mahant Swami Maharaj is the current guru of the Swaminarayan Sampradaya. As the Brahmaswarup Sadhu of our age, he continues the *guru parampara* that began with Aksharbrahma Gunatitanand Swami. The state of *brahmaswarup* is the goal of every aspirant: to become *ekantik* and dwell in the company of the Satpurush. Bhagwan Swaminarayan said that the Param Ekantik Sant is the visible form through whom God is realized.
+    > Pragat Brahmaswarup Mahant Swami Maharaj is the current guru of the Swaminarayan Sampradaya. As the Brahmaswarup Sadhu of our age, he continues the *guru parampara* that began with Aksharbrahma Gunatitanand Swami. The state of *brahmaswarup* is the goal of every aspirant: to become *ekantik* and dwell in the company of the Satpurush. Bhagwan Swaminarayan said that the Param Ekantik Sant is the visible form through whom God is realized, and he continues to grace the world through the God-realized Sadhu.
 
     - **Pragat Brahmaswarup Mahant Swami Maharaj** – full formal title of a named person → **Rule 1 + 4**: every word capitalized, roman.
-    - **Brahmaswarup Sadhu** (with definite article *the* and doctrinal context) – adjective + reverential noun naming the Satpurush → **Rule 3**: both capitalized, roman.
+    - **Brahmaswarup Sadhu** (with definite article *the* and doctrinal context) – an approved designation for the Satpurush → **Rule 3**: both capitalized, roman.
     - **Bhagwan Swaminarayan** – named person → **Rule 4**: capitalized, roman.
-    - **Param Ekantik Sant** – adjective + reverential noun naming the Satpurush, definite article cue → **Rule 3**: both capitalized, roman.
+    - **Param Ekantik Sant** – formal doctrinal designation → **Rule 1**: both capitalized, roman.
+    - **God-realized Sadhu** – descriptive English adjective + reverential noun for the Satpurush → **Rule 3**: noun capitalized, adjective lowercase.
     - **brahmaswarup** (in *the state of brahmaswarup*) – generic descriptive use of the quality → **Rule 2**: lowercase, italic.
     - **ekantik** (in *to become ekantik*) – generic descriptive use → **Rule 2**: lowercase, italic.
 
@@ -132,7 +153,7 @@ The use of *the* (definite article) plus a doctrinal-context cue is a strong sig
 Ask these questions in order, and stop at the first **yes**:
 
 1. **Is it an official doctrinal title or a named person?** (Rules 1 & 4) → Capitalize everything, roman.
-2. **Is the noun a reverential noun for the manifest Satpurush – *Sadhu*, *Guru*, *Satpurush*, *Sant* – even without a specific name?** (Rule 3) → Capitalize both adjective and noun, roman.
+2. **Is the noun a reverential noun for the manifest Satpurush – *Sadhu*, *Guru*, *Satpurush*, *Sant*, *Bhakta* – even without a specific name?** (Rule 3) → Capitalize the noun, roman. Capitalize the adjective only if the phrase is an approved designation; otherwise the adjective is lowercase (italic if Indic).
 3. **Is the noun an abstract or generic concept – *state*, *devotion*, *understanding*, *lifestyle*?** (Rule 2) → Lowercase both adjective and noun; italic adjective.
 
 ## 3.5.3 Multi-Level Summary
@@ -146,14 +167,16 @@ Ask these questions in order, and stop at the first **yes**:
 | *ekantik dharma* or *ekantik* dharma (descriptive) | italic lowercase | lowercase | Italic, or italic + roman | 2 |
 | the Satpurush | – | Cap | Roman | 1 |
 | Swami (referring to a specific named sadhu) | – | Cap | Roman | – |
-| Brahmaswarup Sadhu | Cap | Cap | Roman | 3 |
-| Gunatit Guru | Cap | Cap | Roman | 3 |
-| Pragat Satpurush | Cap | Cap | Roman | 3 |
-| Divya Sadhu | Cap | Cap | Roman | 3 |
+| Brahmaswarup Sadhu (approved designation) | Cap | Cap | Roman | 3 |
+| Gunatit Guru (approved designation) | Cap | Cap | Roman | 3 |
+| Ekantik Bhakta (approved designation – the Satpurush) | Cap | Cap | Roman | 3 |
+| *ekantik bhakta* (general sense) | italic lowercase | italic lowercase | Italic | 2 |
+| *param ekantik* Sadhu (descriptive – the Satpurush) | italic lowercase | Cap | Italic + roman | 3 |
+| the manifest Guru, the manifest Satpurush | lowercase | Cap | Roman | 3 |
 | the God-realized sadhu (descriptive – any God-realized person) | – | lowercase | Roman | (descriptive) |
 | the true sadhu (descriptive) | – | lowercase | Roman | (descriptive) |
-| the God-Realized Sadhu (designation – the manifest Satpurush) | Cap | Cap | Roman | 3 |
-| the True Sadhu (designation – the manifest Satpurush) | Cap | Cap | Roman | 3 |
+| the God-realized Sadhu (the manifest Satpurush) | lowercase | Cap | Roman | 3 |
+| the true Sadhu (the manifest Satpurush) | lowercase | Cap | Roman | 3 |
 | a *brahmarup* devotee | italic lowercase | lowercase | Italic + roman | 2 |
 | a *gunatit* state | italic lowercase | lowercase | Italic + roman | 2 |
 | a *satpurush* (common-noun usage) | – | italic lowercase | Italic | 2 |
@@ -162,11 +185,12 @@ Ask these questions in order, and stop at the first **yes**:
 
 ## 3.5.4 How This Fits the Rest of the Guide
 - The general SAP rules ([Italics](italics.md), [Capitalization](capitalization.md)) still apply. Rules 1–4 above resolve the cases where those general rules don't disambiguate adjective treatment.
-- Rule 3 is the most distinctive – it's the BAPS-specific devotional convention that treats *Sadhu*, *Guru*, *Satpurush*, *Sant* as standing for a specific person whenever they refer to the living Gunatit Guru, and capitalizes the qualifying adjective along with the noun (*Brahmaswarup Sadhu*, *Gunatit Guru*) because the adjective is part of how the Satpurush is doctrinally identified. CMS allows this kind of cap as a documented style choice for religious publications, provided it's applied consistently.
+- Rule 3 is the BAPS-specific convention: *Sadhu*, *Guru*, *Satpurush*, *Sant*, and *Bhakta* are capitalized whenever they refer to the living Gunatit Guru, because they stand for a specific person. An adjective before them follows the general rule at [3.3.2.15 Adjectives Before Capitalized Nouns](capitalization.md#33215-adjectives-before-capitalized-nouns-general-rule): it is capitalized only in an approved designation (*Brahmaswarup Sadhu*, *Gunatit Guru*), the doctrinal equivalent of an established title.
 - For tithis (*Ekadashi*, *Punam*, *Padvo*…) and fortnight markers (*sud*, *vad*), see [Tithis](../tithis/index.md) – they follow their own rule.
 
 ## 3.5.5 See Also
+- [2.2.5 Names of Prominent Figures](../translation/translation-rules.md#225-names-of-prominent-figures) – the forms of the gurus' and sadhus' names.
 - [3.3 Capitalization](capitalization.md) – the general capitalization rules.
 - [3.6 Italics](italics.md) – italicizing Indic terms, including Rule 2 adjectives.
 - [4 Tithis](../tithis/index.md) – capitalization of tithis and *sud* / *vad*.
-- [10.3 Gurus & Honorifics](../discussions/gurus-and-honorifics.md) – open discussion on honorifics, and the Rule 3 points under Editorial Team review.
+- [10.3 Gurus & Honorifics](../discussions/gurus-and-honorifics.md) – names and honorifics, the record of the Rule 3 decision, and the plural designations still open.

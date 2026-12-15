@@ -10,7 +10,16 @@ The rules below apply to all SAP English publications.
 - Keep **technical terms** untranslated – for example *antahkaran*, *upasana*, *swadharma* – and gloss them on first mention. Translate ordinary words. For the preferred English of recurring terms, see [2.3 Preferred Renderings](renderings.md).
 - Use **English-language punctuation**.
 - Consult the [SAP Word List / glossary](../diacritics/glossary-reference.md) for preferences among common spellings. If a word is not in the list, transliterate it according to the conventions in this guide.
-- Fidelity in scripture translation – keeping the meaning, sequence, and emphasis of the source, and giving clarification in notes or the glossary – is under discussion: see [10.1.2.1 Fidelity in Scripture Translation](../discussions/index.md#10121-fidelity-in-scripture-translation).
+- Stay **faithful to the source** – see [2.2.1.1](#2211-fidelity-to-the-source).
+
+### 2.2.1.1 Fidelity to the Source
+This applies to all translated discourse, not only to scripture.
+
+- Keep the original **meaning, sequence, and emphasis**, and the **logical links** between statements.
+- Give any cultural or philosophical clarification the reader needs in a **note or the glossary**, not by adding to the translated text.
+- Add **no adjective or intensifier** the source lacks: *samagam* is ‘association’, not ‘profound association’.
+
+Fidelity is not word-for-word translation: the English should still be clear and idiomatic (see above).
 
 ## 2.2.2 When to Anglicize (use OED Spelling)
 - If a suitable **anglicized term exists** for a word, use it.
@@ -51,6 +60,56 @@ Non-English names of prominent political or cultural figures are spelled accordi
 - Mahatma Gandhi
 - Sachin Tendulkar
 
+The sections below set the forms of the names of Bhagwan Swaminarayan, the gurus, and the sadhus. Where two forms are acceptable, choose one and keep to it throughout the book; record it in the book's [style sheet](../workflows/style-sheets.md). For the capitalization of doctrinal designations, see [3.5 Doctrinal Titles & Reverential Capitalization](../editorial/doctrinal-titles.md).
+
+### 2.2.5.1 Bhagwan Swaminarayan
+All the name forms in current use are acceptable, as the author chooses and the context requires:
+
+- Bhagwan Swaminarayan
+- Swaminarayan Bhagwan
+- Shriji Maharaj
+- Sahajanand Swami
+- Shri Hari or Shrihari – both acceptable
+- Parabrahma
+- Paramatma
+
+*Manifest* and *incarnate* may both be used, as the context requires.
+
+In a translation, keep the form the source text uses: where the Gujarati names him ‘Swami Shri Sahajanandji Maharaj’, keep that name in the English.
+
+### 2.2.5.2 Aksharbrahma Gunatitanand Swami
+*Aksharbrahma Gunatitanand Swami* and *Aksharbrahma Gunatitanand Swami Maharaj* are both correct.
+
+*Akshar* or *Aksharbrahma*, and the names of the abode (*Akshardham*, *Brahmadham*, *Brahmamahol*), are open – see [10.3.2](../discussions/gurus-and-honorifics.md#1032-aksharbrahma-gunatitanand-swami).
+
+### 2.2.5.3 Murti Names and *Murti* in Translation
+- **Akshar-Purushottam** or **Akshar Purushottam** – both acceptable; never *AksharPurushottam*. Example: Shri Akshar-Purushottam Maharaj.
+- Use ***murti*** only where the word means the consecrated image. Elsewhere, translate *murti* and *swarup* as ‘form’.
+
+### 2.2.5.4 The Brahmaswarup Gurus
+*Brahmaswarup* before a guru's name is optional, at the book editor's choice: *Brahmaswarup Shastriji Maharaj* or *Shastriji Maharaj*. Keep the choice consistent through the book.
+
+Whether *Pragat Brahmaswarup* is used for the present guru, and how the gurus are named together in the plural, are open – see [10.3.4](../discussions/gurus-and-honorifics.md#1034-the-brahmaswarup-gurus).
+
+### 2.2.5.5 Mahant Swami Maharaj
+Both forms of each pair are acceptable:
+
+- **Guruhari** (capital, roman) or ***guruhari*** (italic): Guruhari Mahant Swami Maharaj or *guruhari* Mahant Swami Maharaj.
+- **Swami Bapa** (two words) or **Swamibapa** (one word).
+
+When to use *manifest* and when *pragat* is open – see [10.3.5](../discussions/gurus-and-honorifics.md#1035-pragat-brahmaswarup-mahant-swami-maharaj).
+
+### 2.2.5.6 Honorifics – *His Holiness* and *Param Pujya*
+*His Holiness* and *Param Pujya* are both accepted; use each as the context requires. Both are capitalized and roman: *His Holiness Mahant Swami Maharaj*, *Param Pujya Mahant Swami Maharaj*.
+
+*His Divine Holiness* is open – see [10.3.6](../discussions/gurus-and-honorifics.md#1036-anglophone-honorifics).
+
+### 2.2.5.7 Sadhus
+- **Suffix:** a sadhu's name takes *-das* or no suffix – not *-ji*: *Narayanmunidas Swami* or *Narayanmuni Swami*.
+- **Position titles** (such as *kothari*): capitalized and roman before a name, lowercase and italic as a description: Kothari Jnaneshwardas Swami, but the *kothari* of Sarangpur Mandir. See [3.3.2.9 Titles of Office](../editorial/capitalization.md#3329-titles-of-office).
+
+*Sadgurus* or *sadgurus*, and collective references to senior sadhus, are open – see [10.3.7](../discussions/gurus-and-honorifics.md#1037-sadhus).
+
 ## 2.2.6 Gujarati-Based Spellings
 Use the established BAPS spellings, which follow Gujarati pronunciation. Do not convert them to Sanskrit forms.
 
@@ -77,6 +136,7 @@ Is the word in the OED?
 
 ## 2.2.8 See Also
 - [2.3 Preferred Renderings](renderings.md) – the preferred English for recurring Gujarati terms.
+- [3.5 Doctrinal Titles & Reverential Capitalization](../editorial/doctrinal-titles.md) – capitalizing designations of the Satpurush.
 - [3.6 Italics](../editorial/italics.md) – the formatting result of these decisions.
 - [3.9 Quotation Marks](../editorial/quotation-marks.md) – presenting a transliteration with its translation.
 - [5.4 Glossary Reference](../diacritics/glossary-reference.md) – the agreed spelling of each term.
