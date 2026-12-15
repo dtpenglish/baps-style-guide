@@ -85,7 +85,7 @@ These are settled – don't re-debate:
 
 ## Glossary
 
-The **glossary** is `glossary-all-2026-04-15_v1.2.xlsx` – versioned separately, not in this repo. Reference page: **5.4**.
+The **glossary** is **AksharKosh** (https://glossary.themacrosoft.com), a separate site with its own sign-in. Reference page: **5.4**, which links to it and maps its fields to the guide's rules. The guide links to AksharKosh but never reproduces its entries: no AksharKosh exports or data in this repo, and no login details anywhere in it. Its Excel export (`glossary-all-[date].xlsx`, earlier `glossary-all-2026-04-15_v1.2.xlsx`) is an offline snapshot, kept outside the repo.
 
 ## Workflow
 

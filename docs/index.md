@@ -55,6 +55,7 @@ hide:
 - **… write a date** → [3.8.6 Dates](editorial/numbers.md#386-dates)
 - **… check whether an Indic word is roman or italic** → [3.6.6 Word List](editorial/italics.md#366-indic-word-list)
 - **… check whether an Indic word is in the OED** → [5.6 Indic Loanwords](diacritics/indic-loanwords.md)
+- **… look up a BAPS word's spelling, plural, or diacritic form** → [5.4 AksharKosh](diacritics/glossary-reference.md#541-where-it-lives)
 - **… translate a recurring Gujarati term** → [2.3 Preferred Renderings](translation/renderings.md)
 - **… use commas with *i.e.*, *e.g.*, *etc.*** → [3.12.7](editorial/abbreviations.md#3127-commas-with-ie-eg-and-etc)
 - **… place a footnote number** → [3.11 Footnotes](editorial/footnotes.md)

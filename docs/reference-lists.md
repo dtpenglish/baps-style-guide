@@ -6,12 +6,13 @@ Every word list and look-up table in the guide, gathered on one page. Each list 
 
 | List | What it gives |
 |---|---|
+| [5.4 AksharKosh – the BAPS Glossary](diacritics/glossary-reference.md#541-where-it-lives) | Every BAPS term: main and other spellings, diacritic spelling, word class, meanings, plural, synonyms, examples, and the books it appears in. A separate site; sign-in required. |
 | [5.6 Indic Loanwords in the OED](diacritics/indic-loanwords.md) | 781 words of Indian origin that are in the OED: other spellings, meaning, source language, first use in English, script, IAST and IPA forms, and SAP's treatment. Searchable and filterable. |
 | [3.6.6 Indic Word List](editorial/italics.md#366-indic-word-list) | SAP's decisions for common Indic words: whether each is in the OED, roman or italic, the plural, and a note. |
 | [3.6.1.3 Anglicized Terms – Not Italicized](editorial/italics.md#3613-anglicized-terms-not-italicized) | The OED test for any word not in the 3.6.6 list. |
 | [3.7.1.3 Words That Are Their Own Plural in Gujarati](editorial/plurals.md#3713-words-that-are-their-own-plural-in-gujarati) | Gujarati plural forms used in English. |
 | [5.5 Spelling Variants](diacritics/spelling-variants.md) | Which spelling to use where several are in use – accepted and proposed. |
-| [5.4.3 Proposed Defaults for Context-Dependent Terms](diacritics/glossary-reference.md#543-proposed-defaults-for-context-dependent-terms) | Default senses for terms whose meaning depends on context. The full glossary is a separate workbook – see [5.4](diacritics/glossary-reference.md). |
+| [5.4.3 Proposed Defaults for Context-Dependent Terms](diacritics/glossary-reference.md#543-proposed-defaults-for-context-dependent-terms) | Default senses for terms whose meaning depends on context. The full glossary is AksharKosh – see [5.4](diacritics/glossary-reference.md). |
 | [10.6.11 Anglicized Words with Alternative Transliterated Spellings](discussions/transliteration.md#10611-anglicized-words-with-alternative-transliterated-spellings) | OED forms against Gujarati-based spellings (*atma* / *atman*). Under discussion. |
 | [10.6.12 Variations in the Gujarati Spelling of the Same Word](discussions/transliteration.md#10612-variations-in-the-gujarati-spelling-of-the-same-word) | Words spelled more than one way. Under discussion. |
 | [10.6.14 Alternative Anglicizations](discussions/transliteration.md#10614-alternative-anglicizations) | Words with more than one English form. Under discussion. |

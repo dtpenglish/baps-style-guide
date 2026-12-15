@@ -2,7 +2,7 @@
 
 *Last reviewed by the SAP DTP team: 2026-12-13.*
 
-How to form the plural of an Indic word in SAP English publications.
+How to form the plural of an Indic word in SAP English publications. The plural of a single word is recorded in its AksharKosh entry ([5.4](../diacritics/glossary-reference.md)).
 
 ## 3.7.1 The Rules
 ### 3.7.1.1 Plurals of Transliterated Indic Words

@@ -7,8 +7,8 @@ The accepted plain-Roman spellings of common Indic words and names, and the vari
 ## 5.5.1 How to Use This List
 - Use the **preferred spelling** in prose, headings, captions, and footnotes. The list gives plain-Roman forms only; diacritics follow [5.2 SAP Diacritics Policy](sap-policy.md).
 - **Words accepted as OED loanwords keep the OED spelling** (*dharma*, *karma*, *guru*, *mantra*, *yoga*). Check the OED before choosing a transliterated form for such a word. Whether the word is italicized is a separate question – see [3.6 Italics](../editorial/italics.md).
-- The [glossary](glossary-reference.md) is the fuller record. This list collects the spellings that come up most often, so they can be checked quickly.
-- A word not listed here, and not in the glossary, is not yet decided. Be consistent within the publication and propose a spelling via [Feedback](../feedback.md).
+- AksharKosh, the BAPS glossary ([5.4](glossary-reference.md)), is the fuller record. This list collects the spellings that come up most often, so they can be checked quickly.
+- A word not listed here, and not in AksharKosh, is not yet decided. Be consistent within the publication and propose a spelling via [Feedback](../feedback.md).
 - The list is editable. When the team accepts a spelling, it is added to 5.5.2 and the change is recorded in the [changelog](../changelog.md).
 
 ## 5.5.2 Accepted Spellings

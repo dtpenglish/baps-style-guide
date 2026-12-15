@@ -173,7 +173,7 @@ If the verse is unfamiliar to the readership, italicize the first appearance of 
 This table answers ‘italicize this term?’ – not ‘how do I form its plural?’. Pluralization (Gujarati plural vs *-s* on the italic word vs OED form) is a separate decision; see [Plurals §3.7](plurals.md). For individual words, see the [3.6.6 Indic Word List](#366-indic-word-list).
 
 ## 3.6.6 Indic Word List
-The list gives the treatment of common Indic words in English prose: whether the word is in the OED, roman or italic, the plural, and a note. **In the OED** reads *Yes* (an anglicized word, spelled as the OED spells it), *No*, or *Variant* (the OED has another spelling). For any word not listed, check [5.6 Indic Loanwords in the OED](../diacritics/indic-loanwords.md), then apply the OED test at [3.6.1.1](#3611-indic-words-and-phrases-not-anglicized) and [3.6.1.3](#3613-anglicized-terms-not-italicized). For spellings, definitions, and diacritic forms, see the [5.4 Glossary Reference](../diacritics/glossary-reference.md) and [5.5 Spelling Variants](../diacritics/spelling-variants.md).
+The list gives the treatment of common Indic words in English prose: whether the word is in the OED, roman or italic, the plural, and a note. **In the OED** reads *Yes* (an anglicized word, spelled as the OED spells it), *No*, or *Variant* (the OED has another spelling). For any word not listed, check [5.6 Indic Loanwords in the OED](../diacritics/indic-loanwords.md), then apply the OED test at [3.6.1.1](#3611-indic-words-and-phrases-not-anglicized) and [3.6.1.3](#3613-anglicized-terms-not-italicized). For spellings, definitions, plurals, and diacritic forms of a single word, see its entry in AksharKosh, the BAPS glossary ([5.4](../diacritics/glossary-reference.md)), and [5.5 Spelling Variants](../diacritics/spelling-variants.md).
 
 - **Finding a word:** use the site search box, or your browser's find (Ctrl+F) on this page. Each word has its own row.
 - **To be decided** means the treatment is not yet settled. Until it is, follow the book's style sheet and keep one form throughout the publication.
@@ -220,6 +220,6 @@ The list gives the treatment of common Indic words in English prose: whether the
 - [3.9 Quotation Marks](quotation-marks.md) – presenting a transliteration with its translation.
 - [2.2 Translation Rules](../translation/translation-rules.md) – when to translate, transliterate, or use the OED form.
 - [5.1 Diacritics & Transliteration](../diacritics/index.md) – which spellings to use for italicized terms.
-- [5.4 Glossary Reference](../diacritics/glossary-reference.md) – the glossary that records each term's spelling.
+- [5.4 Glossary Reference](../diacritics/glossary-reference.md) – AksharKosh, the glossary that records each term's spelling.
 - [5.5 Spelling Variants](../diacritics/spelling-variants.md) – preferred spellings where several are in use.
 - [5.6 Indic Loanwords in the OED](../diacritics/indic-loanwords.md) – every Indian-origin word in the OED.

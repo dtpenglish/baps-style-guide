@@ -2,30 +2,41 @@
 
 *Last reviewed by the SAP DTP team: 2026-12-13.*
 
-The master glossary is a **reference repository** that records, for each BAPS term:
+The BAPS glossary is **AksharKosh**, an online database of the Sanskrit, Gujarati, and Hindi terms used across BAPS publications. For each term it records:
 
 - the **plain-Roman** spelling (used in prose, headings, captions),
 - the **macron-only diacritic** spelling, where appropriate, for use in **bhajan and scripture-verse transliterations** only,
-- the word class, definition, source language, and any usage notes.
+- the word class, meanings, plural, other spellings, synonyms, example sentences, and the BAPS books the word appears in.
 
-Before introducing or correcting a term in any publication, check the glossary first.
+Before introducing or correcting a term in any publication, check AksharKosh first. This guide gives the rules; AksharKosh gives the word.
 
 !!! tip "Diacritic spellings are for verses, not prose"
-    The `diacriticSpelling` column is what to use when transliterating a *bhajan*, *shloka*, *pada*, or other verse content where the macron helps the reader pronounce the term. **In prose text** – body paragraphs, headings, photo captions, footnotes, titles – use the plain-Roman headword. Diacritics are not preferred in prose. The one exception is *Brahmā*, the deity of creation, which keeps its macron in prose to distinguish it from *Brahma* (Aksharbrahma). See [SAP Diacritics Policy](sap-policy.md).
+    The diacritic spelling is what to use when transliterating a *bhajan*, *shloka*, *pada*, or other verse content where the macron helps the reader pronounce the term. **In prose text** – body paragraphs, headings, photo captions, footnotes, titles – use the plain-Roman headword. Diacritics are not preferred in prose. The one exception is *Brahmā*, the deity of creation, which keeps its macron in prose to distinguish it from *Brahma* (Aksharbrahma). See [SAP Diacritics Policy](sap-policy.md).
 
 ## 5.4.1 Where It Lives
-The glossary covers Sanskrit, Gujarati, and Hindi terms used across BAPS publications. A link to the current version will be provided here once it is ready.
+**AksharKosh:** [glossary.themacrosoft.com](https://glossary.themacrosoft.com)
 
-Columns:
+- **Sign-in is required.** AksharKosh is a separate site with its own access; this guide links to it but does not reproduce its entries. For access, ask the SAP DTP team via [Feedback](../feedback.md).
+- **Use published entries only.** An entry marked *draft* is still awaiting a check.
+- **The online database is the master.** An Excel export (*glossary-all-[date].xlsx*) is a snapshot for offline work; check AksharKosh when the export is more than a few weeks old.
+- **Where an entry and this guide disagree, the guide wins.** The entries are kept in line with the rules here – spelling, capitals, plurals, numbers, punctuation. Report a disagreement via [Feedback](../feedback.md).
 
-| Column | Contents | When to use |
+Fields of an entry (the name in brackets is the column in the Excel export):
+
+| Field | Contents | Rule |
 |---|---|---|
-| `term` | The plain-Roman headword (e.g. *sadhu*) | **Prose, headings, captions** – the default in every general-reader publication |
-| `wordClass` | Part of speech (noun, proper noun, verb, etc.) | Reference |
-| `diacriticSpelling` | Macron-only spelling, where applicable (e.g. *sādhu*) | **Bhajan and scripture-verse transliterations only** |
-| `definition` | Brief gloss for editorial reference | Reference |
-| `sourceLanguage` | Sanskrit / Gujarati / Hindi | Reference |
-| `notes` | Usage notes, alternative spellings, cross-references | Reference |
+| Main spelling (`mainSpelling`) | The plain-Roman headword (e.g. *sadhu*) | **Prose, headings, captions** – the default in every general-reader publication. Spelling: [5.5](spelling-variants.md); capitals: [3.3](../editorial/capitalization.md) |
+| Alternative spellings (`alternativeSpellings`) | Other spellings of the same word, so that a search finds it | Not for use in prose – see [5.5](spelling-variants.md) |
+| Incorrect spellings (`incorrectSpellings`) | Spellings to avoid | – |
+| Diacritic spelling (`diacriticSpelling`) | Macron-only spelling, where applicable (e.g. *sādhu*) | **Bhajan and scripture-verse transliterations only** – [5.3](macron-convention.md) |
+| Word class (`wordClass`) | Noun, Proper Noun, Verb, Adjective, and so on | A Proper Noun is capitalized ([3.3](../editorial/capitalization.md)) |
+| Indic loanword (`indicLoanword`) | *Y* if the word is in the OED as an English word, in this spelling or another | *Y*: see [5.6](indic-loanwords.md) and [3.6.1.3](../editorial/italics.md#3613-anglicized-terms-not-italicized). Roman or italic for a given word: [3.6.6](../editorial/italics.md#366-indic-word-list) |
+| Meanings (`meanings`) | Definitions, in sentence case | [3.3.2.16](../editorial/capitalization.md#33216-definitions-use-sentence-case-not-title-case) |
+| Plural forms (`pluralForms`) | The plural used in English | [3.7](../editorial/plurals.md) |
+| Synonyms, antonyms (`synonyms`, `antonyms`) | Related words | Reference |
+| Usage examples (`usageExamples`) | Example sentences, written to the rules of this guide | Reference |
+| Associated words, frequently used with (`associatedWords`, `frequentlyUsedWith`) | Words met alongside the term | Reference |
+| Used in (`usedIn`) | BAPS books in which the word appears | Reference |
 
 The fields a record should hold, the form of *See* and *See also* cross-references, punctuation of definitions, and conventions for a book's own back-matter glossary are still under discussion – see [10.8 Glossary Conventions](../discussions/glossary-conventions.md).
 
@@ -33,14 +44,14 @@ The fields a record should hold, the form of *See* and *See also* cross-referenc
 **For routine prose editorial work (the typical case):**
 
 1. Encounter a term in your text – say, *gunatitanand*.
-2. Search the glossary for the headword.
-3. Use the spelling from the **`term`** column (plain Roman, no diacritics) in body text, headings, captions, footnotes, and titles.
-4. If the term has a usage note, follow it.
+2. Search AksharKosh for the headword. A search also finds the alternative spellings.
+3. Use the **main spelling** (plain Roman, no diacritics) in body text, headings, captions, footnotes, and titles.
+4. For a plural, use the **plural forms** field.
 
 **When transliterating a bhajan or scripture verse:**
 
-1. For each transliterated term within the verse, look up the headword in the glossary.
-2. Use the **`diacriticSpelling`** column – the macron-only form – for the verse text.
+1. For each transliterated term within the verse, look up the headword in AksharKosh.
+2. Use the **diacritic spelling** – the macron-only form – for the verse text.
 3. The English translation alongside the verse stays in prose form (no diacritics).
 4. See [Italics §3.6.4 Shlokas, Padas, and Other Quoted Verses](../editorial/italics.md#364-shlokas-padas-and-other-quoted-verses) for the typographic treatment.
 
@@ -48,11 +59,13 @@ The fields a record should hold, the form of *See* and *See also* cross-referenc
 
 Personal names, place names, organization names, and titles of works are spelled in plain Roman both in prose and in verse transliterations. See [SAP Diacritics Policy §5.2.2](sap-policy.md#522-names-never-with-diacritics).
 
-**For new terms not in the glossary:**
+**For new terms not in AksharKosh:**
 
-1. Check that it isn't a variant spelling of an existing entry. *Sadguru*, *Sadgurū*, and *Satguru* should not all become separate rows. [5.5 Spelling Variants](spelling-variants.md) lists accepted spellings and the variants to avoid.
+1. Check that it isn't a variant spelling of an existing entry. *Sadguru*, *Sadgurū*, and *Satguru* should not all become separate entries. [5.5 Spelling Variants](spelling-variants.md) lists accepted spellings and the variants to avoid.
 2. Propose an addition via [Feedback](../feedback.md).
-3. Apply the [macron-only convention](macron-convention.md) when writing the diacritic-spelling field for the new entry.
+3. Apply the [macron-only convention](macron-convention.md) when writing the diacritic spelling for the new entry.
+
+**To report an error in an entry** – a wrong spelling, meaning, or example – write via [Feedback](../feedback.md), giving the main spelling and the field.
 
 ## 5.4.3 Proposed Defaults for Context-Dependent Terms
 Some terms are rendered differently according to context. The glossary should give each a default – the form to use unless the context clearly needs another.

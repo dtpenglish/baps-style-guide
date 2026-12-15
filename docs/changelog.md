@@ -5,6 +5,11 @@ The format follows [Keep a Changelog](https://keepachangelog.com/). Versions are
 
 ---
 
+## [1.32] – 2026-12-15
+
+### Changed
+- **5.4 Glossary Reference now points to AksharKosh** ([5.4](diacritics/glossary-reference.md)), the online BAPS glossary. The page gives the link, notes that AksharKosh is a separate site with its own sign-in, and lists its fields with the rule in this guide that governs each – main spelling, alternative spellings, diacritic spelling, word class, Indic loanword, meanings, plural forms, and the rest. Only published entries are to be used, and where an entry and the guide disagree, the guide wins. 3.6.6, 3.7, and 5.5 now name AksharKosh, and Quick Find, Reference Lists, and the Home page link to it.
+
 ## [1.31] – 2026-12-14
 
 ### Added
