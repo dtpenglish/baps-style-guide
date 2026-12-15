@@ -26,7 +26,7 @@ Fields of an entry (the name in brackets is the column in the Excel export):
 | Field | Contents | Rule |
 |---|---|---|
 | Main spelling (`mainSpelling`) | The plain-Roman headword (e.g. *sadhu*) | **Prose, headings, captions** – the default in every general-reader publication. Spelling: [5.5](spelling-variants.md); capitals: [3.3](../editorial/capitalization.md) |
-| Alternative spellings (`alternativeSpellings`) | Other spellings of the same word, so that a search finds it | Not for use in prose – see [5.5](spelling-variants.md) |
+| Alternative spellings (`alternativeSpellings`) | Other spellings of the same word, for reference (the search does not look at them) | Not for use in prose – see [5.5](spelling-variants.md) |
 | Incorrect spellings (`incorrectSpellings`) | Spellings to avoid | – |
 | Diacritic spelling (`diacriticSpelling`) | Macron-only spelling, where applicable (e.g. *sādhu*) | **Bhajan and scripture-verse transliterations only** – [5.3](macron-convention.md) |
 | Word class (`wordClass`) | Noun, Proper Noun, Verb, Adjective, and so on | A Proper Noun is capitalized ([3.3](../editorial/capitalization.md)) |
@@ -44,7 +44,7 @@ The fields a record should hold, the form of *See* and *See also* cross-referenc
 **For routine prose editorial work (the typical case):**
 
 1. Encounter a term in your text – say, *gunatitanand*.
-2. Search AksharKosh for the headword. A search also finds the alternative spellings.
+2. Search AksharKosh for the headword. The search looks at main spellings only – not alternative spellings, synonyms, or diacritic forms – so search in plain Roman, and if a spelling finds nothing, try another spelling or the first few letters (*yagn* finds *yagna*; *yajna* finds nothing).
 3. Use the **main spelling** (plain Roman, no diacritics) in body text, headings, captions, footnotes, and titles.
 4. For a plural, use the **plural forms** field.
 
