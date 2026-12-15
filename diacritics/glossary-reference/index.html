@@ -69,11 +69,11 @@
   
   <script>
     window.SG_SITE_INFO = {
-      version: "1.31",
-      date: "14 December 2026",
+      version: "1.32",
+      date: "15 December 2026",
       mode: "live",
-      sha: "02da7be718199eeac0f392499c4070972527ce67",
-      built: "14 Dec 2026, 13:55",
+      sha: "05899d22a49653d71b02ab63ac48256d5b40f5a2",
+      built: "15 Dec 2026, 04:56",
       repo: "dtpenglish/baps-style-guide",
       branch: "main",
       uncommitted: 0,
@@ -3217,57 +3217,93 @@
 
 <h1 id="54-glossary-reference">5.4 Glossary Reference<a class="headerlink" href="#54-glossary-reference" title="Anchor link to this section">¶</a></h1>
 <p><em>Last reviewed by the <abbr title="Swaminarayan Aksharpith">SAP</abbr> <abbr title="Desktop Publishing">DTP</abbr> team: 2026-12-13.</em></p>
-<p>The master glossary is a <strong>reference repository</strong> that records, for each <abbr title="Bochasanwasi Akshar Purushottam Swaminarayan Sanstha">BAPS</abbr> term:</p>
+<p>The <abbr title="Bochasanwasi Akshar Purushottam Swaminarayan Sanstha">BAPS</abbr> glossary is <strong>AksharKosh</strong>, an online database of the Sanskrit, Gujarati, and Hindi terms used across <abbr title="Bochasanwasi Akshar Purushottam Swaminarayan Sanstha">BAPS</abbr> publications. For each term it records:</p>
 <ul>
 <li>the <strong>plain-Roman</strong> spelling (used in prose, headings, captions),</li>
 <li>the <strong>macron-only diacritic</strong> spelling, where appropriate, for use in <strong>bhajan and scripture-verse transliterations</strong> only,</li>
-<li>the word class, definition, source language, and any usage notes.</li>
+<li>the word class, meanings, plural, other spellings, synonyms, example sentences, and the <abbr title="Bochasanwasi Akshar Purushottam Swaminarayan Sanstha">BAPS</abbr> books the word appears in.</li>
 </ul>
-<p>Before introducing or correcting a term in any publication, check the glossary first.</p>
+<p>Before introducing or correcting a term in any publication, check AksharKosh first. This guide gives the rules; AksharKosh gives the word.</p>
 <div class="admonition tip">
 <p class="admonition-title">Diacritic spellings are for verses, not prose</p>
-<p>The <code>diacriticSpelling</code> column is what to use when transliterating a <em>bhajan</em>, <em>shloka</em>, <em>pada</em>, or other verse content where the macron helps the reader pronounce the term. <strong>In prose text</strong> – body paragraphs, headings, photo captions, footnotes, titles – use the plain-Roman headword. Diacritics are not preferred in prose. The one exception is <em>Brahmā</em>, the deity of creation, which keeps its macron in prose to distinguish it from <em>Brahma</em> (Aksharbrahma). See <a href="../sap-policy/"><abbr title="Swaminarayan Aksharpith">SAP</abbr> Diacritics Policy</a>.</p>
+<p>The diacritic spelling is what to use when transliterating a <em>bhajan</em>, <em>shloka</em>, <em>pada</em>, or other verse content where the macron helps the reader pronounce the term. <strong>In prose text</strong> – body paragraphs, headings, photo captions, footnotes, titles – use the plain-Roman headword. Diacritics are not preferred in prose. The one exception is <em>Brahmā</em>, the deity of creation, which keeps its macron in prose to distinguish it from <em>Brahma</em> (Aksharbrahma). See <a href="../sap-policy/"><abbr title="Swaminarayan Aksharpith">SAP</abbr> Diacritics Policy</a>.</p>
 </div>
 <h2 id="541-where-it-lives">5.4.1 Where It Lives<a class="headerlink" href="#541-where-it-lives" title="Anchor link to this section">¶</a></h2>
-<p>The glossary covers Sanskrit, Gujarati, and Hindi terms used across <abbr title="Bochasanwasi Akshar Purushottam Swaminarayan Sanstha">BAPS</abbr> publications. A link to the current version will be provided here once it is ready.</p>
-<p>Columns:</p>
+<p><strong>AksharKosh:</strong> <a href="https://glossary.themacrosoft.com">glossary.themacrosoft.com</a></p>
+<ul>
+<li><strong>Sign-in is required.</strong> AksharKosh is a separate site with its own access; this guide links to it but does not reproduce its entries. For access, ask the <abbr title="Swaminarayan Aksharpith">SAP</abbr> <abbr title="Desktop Publishing">DTP</abbr> team via <a href="../../feedback/">Feedback</a>.</li>
+<li><strong>Use published entries only.</strong> An entry marked <em>draft</em> is still awaiting a check.</li>
+<li><strong>The online database is the master.</strong> An Excel export (<em>glossary-all-[date].xlsx</em>) is a snapshot for offline work; check AksharKosh when the export is more than a few weeks old.</li>
+<li><strong>Where an entry and this guide disagree, the guide wins.</strong> The entries are kept in line with the rules here – spelling, capitals, plurals, numbers, punctuation. Report a disagreement via <a href="../../feedback/">Feedback</a>.</li>
+</ul>
+<p>Fields of an entry (the name in brackets is the column in the Excel export):</p>
 <table>
 <thead>
 <tr>
-<th>Column</th>
+<th>Field</th>
 <th>Contents</th>
-<th>When to use</th>
+<th>Rule</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td><code>term</code></td>
+<td>Main spelling (<code>mainSpelling</code>)</td>
 <td>The plain-Roman headword (e.g. <em>sadhu</em>)</td>
-<td><strong>Prose, headings, captions</strong> – the default in every general-reader publication</td>
+<td><strong>Prose, headings, captions</strong> – the default in every general-reader publication. Spelling: <a href="../spelling-variants/">5.5</a>; capitals: <a href="../../editorial/capitalization/">3.3</a></td>
 </tr>
 <tr>
-<td><code>wordClass</code></td>
-<td>Part of speech (noun, proper noun, verb, etc.)</td>
-<td>Reference</td>
+<td>Alternative spellings (<code>alternativeSpellings</code>)</td>
+<td>Other spellings of the same word, so that a search finds it</td>
+<td>Not for use in prose – see <a href="../spelling-variants/">5.5</a></td>
 </tr>
 <tr>
-<td><code>diacriticSpelling</code></td>
+<td>Incorrect spellings (<code>incorrectSpellings</code>)</td>
+<td>Spellings to avoid</td>
+<td>–</td>
+</tr>
+<tr>
+<td>Diacritic spelling (<code>diacriticSpelling</code>)</td>
 <td>Macron-only spelling, where applicable (e.g. <em>sādhu</em>)</td>
-<td><strong>Bhajan and scripture-verse transliterations only</strong></td>
+<td><strong>Bhajan and scripture-verse transliterations only</strong> – <a href="../macron-convention/">5.3</a></td>
 </tr>
 <tr>
-<td><code>definition</code></td>
-<td>Brief gloss for editorial reference</td>
+<td>Word class (<code>wordClass</code>)</td>
+<td>Noun, Proper Noun, Verb, Adjective, and so on</td>
+<td>A Proper Noun is capitalized (<a href="../../editorial/capitalization/">3.3</a>)</td>
+</tr>
+<tr>
+<td>Indic loanword (<code>indicLoanword</code>)</td>
+<td><em>Y</em> if the word is in the <abbr title="Oxford English Dictionary">OED</abbr> as an English word, in this spelling or another</td>
+<td><em>Y</em>: see <a href="../indic-loanwords/">5.6</a> and <a href="../../editorial/italics/#3613-anglicized-terms-not-italicized">3.6.1.3</a>. Roman or italic for a given word: <a href="../../editorial/italics/#366-indic-word-list">3.6.6</a></td>
+</tr>
+<tr>
+<td>Meanings (<code>meanings</code>)</td>
+<td>Definitions, in sentence case</td>
+<td><a href="../../editorial/capitalization/#33216-definitions-use-sentence-case-not-title-case">3.3.2.16</a></td>
+</tr>
+<tr>
+<td>Plural forms (<code>pluralForms</code>)</td>
+<td>The plural used in English</td>
+<td><a href="../../editorial/plurals/">3.7</a></td>
+</tr>
+<tr>
+<td>Synonyms, antonyms (<code>synonyms</code>, <code>antonyms</code>)</td>
+<td>Related words</td>
 <td>Reference</td>
 </tr>
 <tr>
-<td><code>sourceLanguage</code></td>
-<td>Sanskrit / Gujarati / Hindi</td>
+<td>Usage examples (<code>usageExamples</code>)</td>
+<td>Example sentences, written to the rules of this guide</td>
 <td>Reference</td>
 </tr>
 <tr>
-<td><code>notes</code></td>
-<td>Usage notes, alternative spellings, cross-references</td>
+<td>Associated words, frequently used with (<code>associatedWords</code>, <code>frequentlyUsedWith</code>)</td>
+<td>Words met alongside the term</td>
+<td>Reference</td>
+</tr>
+<tr>
+<td>Used in (<code>usedIn</code>)</td>
+<td><abbr title="Bochasanwasi Akshar Purushottam Swaminarayan Sanstha">BAPS</abbr> books in which the word appears</td>
 <td>Reference</td>
 </tr>
 </tbody>
@@ -3277,25 +3313,26 @@
 <p><strong>For routine prose editorial work (the typical case):</strong></p>
 <ol>
 <li>Encounter a term in your text – say, <em>gunatitanand</em>.</li>
-<li>Search the glossary for the headword.</li>
-<li>Use the spelling from the <strong><code>term</code></strong> column (plain Roman, no diacritics) in body text, headings, captions, footnotes, and titles.</li>
-<li>If the term has a usage note, follow it.</li>
+<li>Search AksharKosh for the headword. A search also finds the alternative spellings.</li>
+<li>Use the <strong>main spelling</strong> (plain Roman, no diacritics) in body text, headings, captions, footnotes, and titles.</li>
+<li>For a plural, use the <strong>plural forms</strong> field.</li>
 </ol>
 <p><strong>When transliterating a bhajan or scripture verse:</strong></p>
 <ol>
-<li>For each transliterated term within the verse, look up the headword in the glossary.</li>
-<li>Use the <strong><code>diacriticSpelling</code></strong> column – the macron-only form – for the verse text.</li>
+<li>For each transliterated term within the verse, look up the headword in AksharKosh.</li>
+<li>Use the <strong>diacritic spelling</strong> – the macron-only form – for the verse text.</li>
 <li>The English translation alongside the verse stays in prose form (no diacritics).</li>
 <li>See <a href="../../editorial/italics/#364-shlokas-padas-and-other-quoted-verses">Italics §3.6.4 Shlokas, Padas, and Other Quoted Verses</a> for the typographic treatment.</li>
 </ol>
 <p><strong>Names – never with diacritics, in either context:</strong></p>
 <p>Personal names, place names, organization names, and titles of works are spelled in plain Roman both in prose and in verse transliterations. See <a href="../sap-policy/#522-names-never-with-diacritics"><abbr title="Swaminarayan Aksharpith">SAP</abbr> Diacritics Policy §5.2.2</a>.</p>
-<p><strong>For new terms not in the glossary:</strong></p>
+<p><strong>For new terms not in AksharKosh:</strong></p>
 <ol>
-<li>Check that it isn’t a variant spelling of an existing entry. <em>Sadguru</em>, <em>Sadgurū</em>, and <em>Satguru</em> should not all become separate rows. <a href="../spelling-variants/">5.5 Spelling Variants</a> lists accepted spellings and the variants to avoid.</li>
+<li>Check that it isn’t a variant spelling of an existing entry. <em>Sadguru</em>, <em>Sadgurū</em>, and <em>Satguru</em> should not all become separate entries. <a href="../spelling-variants/">5.5 Spelling Variants</a> lists accepted spellings and the variants to avoid.</li>
 <li>Propose an addition via <a href="../../feedback/">Feedback</a>.</li>
-<li>Apply the <a href="../macron-convention/">macron-only convention</a> when writing the diacritic-spelling field for the new entry.</li>
+<li>Apply the <a href="../macron-convention/">macron-only convention</a> when writing the diacritic spelling for the new entry.</li>
 </ol>
+<p><strong>To report an error in an entry</strong> – a wrong spelling, meaning, or example – write via <a href="../../feedback/">Feedback</a>, giving the main spelling and the field.</p>
 <h2 id="543-proposed-defaults-for-context-dependent-terms">5.4.3 Proposed Defaults for Context-Dependent Terms<a class="headerlink" href="#543-proposed-defaults-for-context-dependent-terms" title="Anchor link to this section">¶</a></h2>
 <p>Some terms are rendered differently according to context. The glossary should give each a default – the form to use unless the context clearly needs another.</p>
 <div class="admonition warning">
@@ -3391,7 +3428,7 @@
     <span class="md-icon" title="Last update">
       <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M21 13.1c-.1 0-.3.1-.4.2l-1 1 2.1 2.1 1-1c.2-.2.2-.6 0-.8l-1.3-1.3c-.1-.1-.2-.2-.4-.2m-1.9 1.8-6.1 6V23h2.1l6.1-6.1zM12.5 7v5.2l4 2.4-1 1L11 13V7zM11 21.9c-5.1-.5-9-4.8-9-9.9C2 6.5 6.5 2 12 2c5.3 0 9.6 4.1 10 9.3-.3-.1-.6-.2-1-.2s-.7.1-1 .2C19.6 7.2 16.2 4 12 4c-4.4 0-8 3.6-8 8 0 4.1 3.1 7.5 7.1 7.9l-.1.2z"></path></svg>
     </span>
-    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-timeago" title="December 14, 2026 08:40:10 UTC"><span class="timeago" datetime="2026-12-14T08:40:10+00:00" locale="en"></span></span><span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-iso_date" title="December 14, 2026 08:40:10 UTC">2026-12-14</span>
+    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-timeago" title="December 15, 2026 04:56:18 UTC"><span class="timeago" datetime="2026-12-15T04:56:18+00:00" locale="en"></span></span><span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-iso_date" title="December 15, 2026 04:56:18 UTC">2026-12-15</span>
   </span>
 
     
