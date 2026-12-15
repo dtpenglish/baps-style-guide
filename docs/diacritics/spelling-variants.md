@@ -25,8 +25,10 @@ The accepted plain-Roman spellings of common Indic words and names, and the vari
 | Brahmaswarup | Brahmasvarup | *w* after *s*. |
 | *dev* or *deva* | – | Both acceptable – keep one per book. |
 | *devta* | *devata* | Final *a* dropped. |
+| *Dvapar-yug* | *Dvaparayuga*, *Dvapar Yug*, *dvapar-yug* | Capital *D*; hyphenated. |
 | *guna* | *gun* | Established form keeps its final *a*. |
 | *jnan* (prose) | *gnan*, *jnana* | *jn* in prose; *gn* only in transliterated verse. Not the OED spelling (*jnana*) – an agreed exception. |
+| *Kali-yug* | *Kaliyuga*, *Kaliyug*, *Kali Yuga*, *kali-yug* | Capital *K*; hyphenated. |
 | Krishna | Krushna | Established name – see the ઋ note below. |
 | *lok* | *loka* | Final *a* dropped. |
 | Mahabharat | Mahabharata | Shastra title. |
@@ -35,12 +37,13 @@ The accepted plain-Roman spellings of common Indic words and names, and the vari
 | Ramayan | Ramayana | Shastra title. |
 | Sampradaya | Sampraday | Established form keeps its final *a*. |
 | *sankhya*, *sankhya-yogi* | *samkhya*, *sankhyayogi*, *sankhya yogi* | Hyphenated compound – see [10.6.10](../discussions/transliteration.md#10610-when-to-split-a-gujarati-compound). |
-| *Satya-yug* | *Satyug*, *Satya Yug*, *satya-yug* | Capital *S*; hyphenated. |
+| *Satya-yug* | *Satyuga*, *Satyug*, *Satya Yug*, *satya-yug* | Capital *S*; hyphenated. |
 | *shloka* | *sloka*, *shlok* | *Shlok* is the Gujarati form, used only in full transliteration. |
 | Shrimad Bhagvat | Shrimad Bhagwat, Bhagavata | Shastra title; *v*, not *w*, in *Bhagvat*. |
 | Swami | Svami | *w* after *s*. |
 | *swabhav* | *svabhav* | *w* after *s*. |
 | *swarup* | *svarup* | *w* after *s*; also in compounds. |
+| *Treta-yug* | *Tretayuga*, *Treta Yug*, *treta-yug* | Capital *T*; hyphenated. |
 | Vachanamrut | Wachanamrut, Vachanamrit | Shastra title. |
 | Vedanta | Vedant | Established form keeps its final *a*. |
 

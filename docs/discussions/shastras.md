@@ -17,13 +17,13 @@ Questions on naming, citing, and formatting our scriptural texts – all now dec
 
 ### Hyphenation
 !!! success "Resolved – 15 December 2026"
-    The Editorial Team decided to hyphenate **all** long compound titles, including those beginning with *Shri*. The team names where the breaks fall for each title; until a title's hyphenated form is listed, keep its current closed form. See [3.15.7.1](../editorial/citations.md#31571-recognized-shastras-established-english-forms). The question below is kept as the record.
+    The Editorial Team first decided to hyphenate all long compound titles, then revised the decision: long compound titles, including those beginning with *Shri*, **may** be written closed, spaced, or hyphenated. The accepted forms are listed at 3.15.7.1; the author chooses one form for each publication and records it in the book's style sheet. The team no longer needs to name where the breaks fall. See [3.15.7.1](../editorial/citations.md#31571-recognized-shastras-established-english-forms). The question below is kept as the record.
 
 - How do we **hyphenate** long compound titles to aid pronunciation? (Shriharililamrut, Haricharitramrutsagar, etc.)
 
 ## 10.4.2 'Shri' – Honorific or Part of the Title?
 !!! success "Resolved – 15 December 2026"
-    The Editorial Team chose the first option: *Shri* is **part of the title**, written attached: *Shriharililamrut* (subject to hyphenation once the team names the breaks – see 10.4.1). The title may also be used without *Shri*: *Harililamrut*. See [3.15.7.1](../editorial/citations.md#31571-recognized-shastras-established-english-forms). The discussion below is kept as the record.
+    The Editorial Team chose the first option: *Shri* is **part of the title**, written attached: *Shriharililamrut* (or a hyphenated form such as *Shri-Hari-Lilamrut* – see 10.4.1). The title may also be used without *Shri*: *Harililamrut*. See [3.15.7.1](../editorial/citations.md#31571-recognized-shastras-established-english-forms). The discussion below is kept as the record.
 
 > Also, is it 'Shriharililamrut' or 'Shri Harililamrut' or 'Shrihari Lilamrut' – is 'Shri' an honorific or part of the title? Same with Shriharililakalpataru, etc.
 

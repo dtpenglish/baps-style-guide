@@ -191,8 +191,9 @@ A title used in direct address in place of a name is capitalized – see [3.3.2.
 | collector | Collector [name] | the collector; the collector of Kheda |
 | judge | Judge [name] | the judge |
 | *kothari* (sadhu's position title) | Kothari Jnaneshwardas Swami | the *kothari*; the *kothari* of Sarangpur Mandir |
+| *mahant* (sadhu's position title) | Mahant [name] Swami | the *mahant*; the *mahant* of Sarangpur Mandir |
 
-A sadhu's position title, such as *kothari*, follows the same pattern: capitalized and roman before a name, lowercase and italic as a description. See [2.2.5.7 Sadhus](../translation/translation-rules.md#2257-sadhus).
+A sadhu's position title, such as *kothari* or *mahant*, follows the same pattern: capitalized and roman before a name, lowercase and italic as a description. See [2.2.5.7 Sadhus](../translation/translation-rules.md#2257-sadhus).
 
 Titles that are part of a guru's or sadhu's name (*Swami*, *Maharaj*) are not titles of office – they are always capitalized. See [3.5 Doctrinal Titles & Reverential Capitalization](doctrinal-titles.md).
 
@@ -243,7 +244,7 @@ Common terms of respect – *sir*, *ma'am*, *miss* – stay lowercase even in di
 - the Middle Ages, the Renaissance, the Reformation
 - the Jazz Age, the Roaring Twenties
 - the Vedic Period, the Maurya Era
-- the Hindu *yugas* – *Satyuga*, *Tretayuga*, *Dvaparayuga*, *Kaliyuga* – capitalized as proper-noun cosmic ages
+- the Hindu *yugas* – *Satya-yug*, *Treta-yug*, *Dvapar-yug*, *Kali-yug* – capitalized as proper-noun cosmic ages
 
 **Lowercase** when the description is generic or merely descriptive:
 
@@ -302,7 +303,7 @@ This departs from CMS, which lowercases *chapter*, *appendix*, and similar words
 ### 3.3.2.18 Pronouns for God and the Satpurush
 Pronouns that refer to God, Bhagwan Swaminarayan, the Satpurush, or the gurus are **lowercase**: *he*, *him*, *his*, *himself*, *you*, *your*. Reverence is carried by the nouns (*Bhagwan*, *the Satpurush*, *Swamishri*) and the register, not by capital pronouns.
 
-Use **masculine** pronouns for God and for the Satpurush: *God and his Sant*.
+Use **masculine** pronouns for God and for the Satpurush: *God and his Sant*. In *his Bhakta* the pronoun stays lowercase too; only *Bhakta* is capitalized ([3.5.1.3](doctrinal-titles.md#3513-rule-3-adjective-reverential-noun-capitalize-the-adjective-only-in-an-approved-designation)).
 
 - ✅ Bhagwan Swaminarayan blessed the devotees, and his words stayed with them for life.
 - ✅ O Maharaj, you are our only refuge.
@@ -329,13 +330,14 @@ Keep one set of forms per book and record it in the book's [style sheet](../work
 - **Full official name:** *BAPS Shri Swaminarayan Mandir*, followed by the place where needed: *BAPS Shri Swaminarayan Mandir, Sarangpur*.
 - **Established short names** are capitalized: *London Mandir*, *Paris Mandir*.
 - **Descriptive phrases** stay lowercase: *the BAPS mandir in Paris*, *the mandir in Neasden*. A place name alone does not turn *mandir* into a proper noun – only an established short name does.
+- **The London mandir:** *London Mandir* and *Neasden Mandir* are both established short names; the descriptive phrases *the mandir in London* and *the mandir in Neasden* are also acceptable. Choose by context, and keep one form per book.
 
 Use the full or the short name as the context requires.
 
 ## 3.3.3 Open Questions
 The capitalization of several specific terms is still under team discussion. The full list lives in [Open Discussions](../discussions/index.md). Highlights:
 
-- **The London mandir** – *London* or *Neasden*? See [10.2.2](../discussions/sanstha-and-mandirs.md#1022-mandirs-naming-individual-mandirs).
+- **The yugas** – the spellings *Satya-yug*, *Treta-yug*, *Dvapar-yug*, *Kali-yug* are agreed; whether the names are set italic (as in [3.3.2.14](#33214-ages-and-time-periods)) or roman is undecided.
 - **Honorifics** – *Bhagwan* / *bhagwan*; *Shri* / *shri*. See [Gurus & Honorifics](../discussions/gurus-and-honorifics.md).
 
 ## 3.3.4 See Also

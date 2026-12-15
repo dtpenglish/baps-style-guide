@@ -94,13 +94,16 @@ The Editorial Team adds to this list. To propose a designation, write via [Feedb
 
 English adjectives (*true*, *manifest*, *God-realized*) are descriptive, so they stay lowercase before *Sadhu*, *Guru*, and *Satpurush* alike. An Indic adjective used descriptively is italic and lowercase. The generic word *sadhu* is roman and lowercase.
 
-**Bhakta.** *Ekantik Bhakta*, *Param Ekantik Bhakta*, and *His Bhakta* are capitalized and roman where they refer to the Satpurush. In the general sense, *ekantik bhakta*, *param ekantik bhakta*, and generic *bhakta* / *bhaktas* are italic and lowercase; ‘ideal devotee’ and ‘perfect devotee’ are lowercase. Decide each instance by its referent – never by a global replacement.
+**Bhakta.** *Ekantik Bhakta*, *Param Ekantik Bhakta*, and *his Bhakta* are capitalized and roman where they refer to the Satpurush. In *his Bhakta* only *Bhakta* takes the capital; the pronoun stays lowercase ([3.3.2.18](capitalization.md#33218-pronouns-for-god-and-the-satpurush)). In the general sense, *ekantik bhakta*, *param ekantik bhakta*, and generic *bhakta* / *bhaktas* are italic and lowercase; ‘ideal devotee’ and ‘perfect devotee’ are lowercase. Decide each instance by its referent – never by a global replacement.
 
 To distinguish Rule 3 from Rule 2: the noun is the test. If the noun is a **reverential noun for the manifest Satpurush**, apply Rule 3 – capitalize the noun, and the adjective only in an approved designation. If the noun is an **abstract or generic concept** (state, devotion, understanding, lifestyle), apply Rule 2 – lowercase both.
 
+**Plurals.** For the gurus of the lineage as a group, make the approved designation plural and keep both capitals: *the Gunatit Gurus*. A number does not change the form: *the five Gunatit Gurus* – check any such count against the source. Generic plurals stay lowercase under Rule 2: *ekantik* sadhus, *gunatit* devotees.
+
+**Model paragraphs.** Example sentences and model paragraphs written to Rule 3 will be added to this chapter. They quote the Vachanamrut and other shastras – Swamini Vato, Shikshapatri, Satsang Diksha, and others.
+
 !!! note "Still open"
-    - **Plurals** – Rule 3 covers singular designations only. The plural (‘the Gunatit Gurus’, ‘the Gunatit gurus’ or ‘the *gunatit* gurus’) is undecided. See [10.3.4 The Brahmaswarup Gurus](../discussions/gurus-and-honorifics.md#1034-the-brahmaswarup-gurus).
-    - **Model paragraphs** – example sentences and model paragraphs written to Rule 3 will be added to this chapter. Whether they draw on other shastras as well as the Vachanamrut is open at [10.3.8](../discussions/gurus-and-honorifics.md#1038-adjective-reverential-noun-an-alternative-for-review).
+    Whether ‘*brahmaswarup* Gunatit gurus’ – an italic lowercase adjective before the plural designation – is acceptable. See [10.3.4 The Brahmaswarup Gurus](../discussions/gurus-and-honorifics.md#1034-the-brahmaswarup-gurus).
 
 ### 3.5.1.4 Rule 4 – Named, Identifiable Persons → Capitalize Everything
 When the Satpurush is mentioned **by name**, capitalize every component including the adjectives, exactly as in Rule 1.
@@ -112,7 +115,7 @@ Examples:
 - **Brahmaswarup Pramukh Swami Maharaj**
 - **Pragat Brahmaswarup Mahant Swami Maharaj**
 
-These are proper titles of specific individuals. *Brahmaswarup* before a guru's name is optional – see [2.2.5.4 The Brahmaswarup Gurus](../translation/translation-rules.md#2254-the-brahmaswarup-gurus).
+These are proper titles of specific individuals. *Pragat Brahmaswarup* is the prefix used for the present guru during his lifetime. *Brahmaswarup* before a guru's name is optional – see [2.2.5.4 The Brahmaswarup Gurus](../translation/translation-rules.md#2254-the-brahmaswarup-gurus).
 
 ### 3.5.1.5 *Swami* as a Substitute for a Specific Name
 When ***Swami*** is used to refer back to a **specific, previously identified individual** (e.g. Shukanand Swami in a passage already introducing him), it functions as a shortened proper name and is **capitalized, roman**:
@@ -169,6 +172,7 @@ Ask these questions in order, and stop at the first **yes**:
 | Swami (referring to a specific named sadhu) | – | Cap | Roman | – |
 | Brahmaswarup Sadhu (approved designation) | Cap | Cap | Roman | 3 |
 | Gunatit Guru (approved designation) | Cap | Cap | Roman | 3 |
+| the Gunatit Gurus (the gurus of the lineage as a group) | Cap | Cap | Roman | 3 |
 | Ekantik Bhakta (approved designation – the Satpurush) | Cap | Cap | Roman | 3 |
 | *ekantik bhakta* (general sense) | italic lowercase | italic lowercase | Italic | 2 |
 | *param ekantik* Sadhu (descriptive – the Satpurush) | italic lowercase | Cap | Italic + roman | 3 |
@@ -193,4 +197,4 @@ Ask these questions in order, and stop at the first **yes**:
 - [3.3 Capitalization](capitalization.md) – the general capitalization rules.
 - [3.6 Italics](italics.md) – italicizing Indic terms, including Rule 2 adjectives.
 - [4 Tithis](../tithis/index.md) – capitalization of tithis and *sud* / *vad*.
-- [10.3 Gurus & Honorifics](../discussions/gurus-and-honorifics.md) – names and honorifics, the record of the Rule 3 decision, and the plural designations still open.
+- [10.3 Gurus & Honorifics](../discussions/gurus-and-honorifics.md) – names and honorifics, the record of the Rule 3 decisions, including the plural designations.

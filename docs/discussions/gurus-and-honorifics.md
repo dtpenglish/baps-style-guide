@@ -39,7 +39,7 @@ Proposals for discussion:
 !!! success "Resolved – 15 December 2026"
     The Editorial Team decided that the name is correct both with and without *Maharaj*. See [2.2.5.2 Aksharbrahma Gunatitanand Swami](../translation/translation-rules.md#2252-aksharbrahma-gunatitanand-swami). The discussion below is kept as the record.
 
-    **Still open:** *Akshar* or *Aksharbrahma*; the names of the abode; the proposal on *Akshar* and *Akshardham* below.
+    **Resolved:** the proposal on *Akshar* and *Akshardham* below is accepted – keep the meaning of the source: *Akshar* for Aksharbrahma, *Akshardham* for the abode, never one for the other; where the source uses the abode figuratively, keep it. See [2.2.5.2](../translation/translation-rules.md#2252-aksharbrahma-gunatitanand-swami).
 
 Variations in current use:
 
@@ -84,7 +84,11 @@ Proposal for discussion:
 !!! success "Resolved – 15 December 2026"
     The Editorial Team chose Option C: *Brahmaswarup* before a guru's name is optional, at the book editor's choice, and kept consistent in the book. See [2.2.5.4 The Brahmaswarup Gurus](../translation/translation-rules.md#2254-the-brahmaswarup-gurus). The discussion below is kept as the record.
 
-    **Still open:** whether *Pragat Brahmaswarup* is the prefix for the present guru, and the plural designations below.
+    **Resolved:** *Pragat Brahmaswarup* is the prefix used for the present guru during his lifetime: *Pragat Brahmaswarup Mahant Swami Maharaj*. See [2.2.5.4](../translation/translation-rules.md#2254-the-brahmaswarup-gurus).
+
+    **Resolved:** the plural designation is *the Gunatit Gurus* (Option A) – the approved designation made plural, both words capitalized. A number does not change the form (*the five Gunatit Gurus*; check any count against the source). Generic plurals stay lowercase (*ekantik* sadhus, *gunatit* devotees). See [3.5.1.3 Rule 3](../editorial/doctrinal-titles.md#3513-rule-3-adjective-reverential-noun-capitalize-the-adjective-only-in-an-approved-designation).
+
+    **Open:** whether ‘*brahmaswarup* Gunatit gurus’ is acceptable.
 
 Standard form in current use:
 
@@ -117,7 +121,7 @@ Open questions:
 !!! success "Resolved – 15 December 2026"
     The Editorial Team decided that both forms of each pair are acceptable: *Guruhari* (capital, roman) or *guruhari* (italic); *Swami Bapa* (two words) or *Swamibapa* (one word). On the honorifics proposal, *His Holiness* and *Param Pujya* are both accepted, by context (see [10.3.6](#1036-anglophone-honorifics)). See [2.2.5.5 Mahant Swami Maharaj](../translation/translation-rules.md#2255-mahant-swami-maharaj). The discussion below is kept as the record.
 
-    **Still open:** when to use *manifest*, and when *pragat*.
+    **Resolved:** *manifest* or *pragat* (Option B) – either, as the context requires, one per book; *manifest* lowercase, *pragat* italic lowercase as a descriptive word. See [2.2.5.5](../translation/translation-rules.md#2255-mahant-swami-maharaj).
 
 Variations in current use for Mahant Swami Maharaj:
 
@@ -147,7 +151,7 @@ Proposal for discussion:
 !!! success "Resolved – 15 December 2026"
     The Editorial Team accepted both *His Holiness* and *Param Pujya*, used as the context requires. See [2.2.5.6 Honorifics – *His Holiness* and *Param Pujya*](../translation/translation-rules.md#2256-honorifics-his-holiness-and-param-pujya). The discussion below is kept as the record.
 
-    **Still open:** *His Divine Holiness*.
+    **Resolved:** *His Divine Holiness* is not used (Option C); use *His Holiness* or *Param Pujya*. See [2.2.5.6](../translation/translation-rules.md#2256-honorifics-his-holiness-and-param-pujya).
 
 Variations in current use:
 
@@ -165,7 +169,7 @@ Evidence for discussion:
 !!! success "Resolved – 15 December 2026"
     The Editorial Team decided: a sadhu's name takes *-das* or no suffix, not *-ji* (*Narayanmunidas Swami* or *Narayanmuni Swami*); a position title is capitalized and roman before a name (*Kothari Jnaneshwardas Swami*) and lowercase italic as a description (the *kothari* of Sarangpur Mandir). See [2.2.5.7 Sadhus](../translation/translation-rules.md#2257-sadhus) and [3.3.2.9 Titles of Office](../editorial/capitalization.md#3329-titles-of-office). The discussion below is kept as the record.
 
-    **Still open:** *Sadgurus* or *sadgurus*, and collective references to senior sadhus.
+    **Resolved:** as a title, senior sadhus are the *sadgurus* – italic, lowercase. As a group, *senior sadhus* and *senior swamis* are both acceptable, one per book. *Mahant* follows *kothari*: capitalized and roman before a name, lowercase and italic as a description (the *mahant* of Sarangpur Mandir). See [2.2.5.7 Sadhus](../translation/translation-rules.md#2257-sadhus) and [3.3.2.9 Titles of Office](../editorial/capitalization.md#3329-titles-of-office).
 
 Variations in current use for senior sadhus:
 
@@ -193,7 +197,7 @@ Open questions:
 !!! success "Resolved – 15 December 2026"
     The Editorial Team adopted the alternative (Option B). It replaces the former Rule 3: a descriptive adjective does not take a capital from the doctrinal noun it describes; only an adjective that is part of an approved designation is capitalized, and the six-step test below is now the rule. The approved designations are published: *Ekantik Sadhu*, *Gunatit Guru*, *Brahmaswarup Sadhu*, *Ekantik Bhakta*, *Param Ekantik Bhakta*; the Editorial Team adds others. English adjectives are descriptive and lowercase before *Sadhu*, *Satpurush*, and *Guru* alike. See [3.5.1.3 Rule 3](../editorial/doctrinal-titles.md#3513-rule-3-adjective-reverential-noun-capitalize-the-adjective-only-in-an-approved-designation). The discussion below is kept as the record.
 
-    **Still open:** whether the model paragraphs to be added to 3.5 include references to other shastras as well as the Vachanamrut.
+    **Resolved:** the model paragraphs to be added to 3.5 quote the Vachanamrut and other shastras (Option B) – Swamini Vato, Shikshapatri, Satsang Diksha, and others. See [3.5.1.3 Rule 3](../editorial/doctrinal-titles.md#3513-rule-3-adjective-reverential-noun-capitalize-the-adjective-only-in-an-approved-designation).
 
 **Status before the decision:** for Editorial Team discussion. 3.5 Rule 3 stood and was applied as written until the Editorial Team decided otherwise.
 
@@ -235,7 +239,7 @@ Questions for the Editorial Team:
 
 Proposal for discussion:
 
-- *Ekantik Bhakta*, *Param Ekantik Bhakta*, and *His Bhakta* capitalized and roman where they refer to the Satpurush.
+- *Ekantik Bhakta*, *Param Ekantik Bhakta*, and *his Bhakta* capitalized and roman where they refer to the Satpurush.
 - *ekantik bhakta*, *param ekantik bhakta*, and generic *bhakta* / *bhaktas* italic lowercase in the general sense. ‘Ideal devotee’ and ‘perfect devotee’ lowercase.
 - No global replacement: decide each instance by its referent.
 

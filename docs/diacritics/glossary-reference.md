@@ -98,7 +98,7 @@ AksharKosh will add six fields to each record, alongside those listed at [5.4.1]
 - citations and translations
 - scope (house-wide, or one book only), status, and source
 
-These fields are not yet in AksharKosh. Who maintains the theological-context field is open at [10.8.1](../discussions/glossary-conventions.md#1081-record-fields).
+These fields are not yet in AksharKosh. The theological-context field is written and approved by the Editorial Team.
 
 ### 5.4.4.2 *See* and *See Also*
 - ***See*** sends the reader from a variant to the principal entry, with no definition.
@@ -111,12 +111,16 @@ These fields are not yet in AksharKosh. Who maintains the theological-context fi
     - karma. Actions and their consequences: *See also* prarabdha karma
     - gnan. *See* jnan
 
-Whether an entry that is only a cross-reference ends with a full stop is open – see [5.4.4.3](#5443-final-full-stops).
+Whether an entry that is only a cross-reference ends with a full stop is the author's choice – see [5.4.4.3](#5443-final-full-stops).
 
 ### 5.4.4.3 Final Full Stops
 A definition written as a full sentence ends with a full stop. Each kind of entry has its own rule – never add or remove full stops mechanically.
 
-Phrase-only definitions, entries that are only a cross-reference, and entries with more than one sense are still open – see [10.8.3](../discussions/glossary-conventions.md#1083-final-full-stops).
+For the other kinds of entry, the author chooses; keep the choice consistent within a glossary and record it in the book's style sheet ([9.5](../workflows/style-sheets.md)):
+
+- **Phrase-only definitions** – a full stop or none.
+- **Entries that are only a cross-reference** – a full stop or none.
+- **Entries with more than one sense** – the senses numbered, or separated by semicolons.
 
 ### 5.4.4.4 Headwords
 - Headwords are **roman** – not bold or italic – and **without diacritics**, in the plain-Roman form used in the text.
@@ -141,4 +145,4 @@ Italicized Indic words can be collected into a glossary at the end of a book ([3
 - [5.5 Spelling Variants](spelling-variants.md) – accepted spellings and the variants to avoid.
 - [5.6 Indic Loanwords in the OED](indic-loanwords.md) – which Indian-origin words are anglicized.
 - [2.3 Preferred Renderings](../translation/renderings.md) – agreed English renderings of key terms.
-- [10.8 Glossary Conventions](../discussions/glossary-conventions.md) – the discussion behind 5.4.4, and its remaining open questions.
+- [10.8 Glossary Conventions](../discussions/glossary-conventions.md) – the discussion behind 5.4.4.

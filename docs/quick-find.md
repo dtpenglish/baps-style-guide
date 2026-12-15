@@ -16,7 +16,7 @@ For full-text search, press <kbd>/</kbd> or use the search bar (top right).
 - **Adjectives – doctrinal qualifiers (*Brahmaswarup*, *Gunatit*, *Param Ekantik*)** → [3.5](editorial/doctrinal-titles.md)
 - **Adjectives – proper (*Hindu*, *Vedic*, *Swaminarayan*, *Gandhian*)** → [3.3.2.6](editorial/capitalization.md#3326-proper-adjectives-derived-from-names-places-religions-and-scriptures)
 - **Ages and time periods (Vedic Period, Maurya Era, *yugas*)** → [3.3.2.14](editorial/capitalization.md#33214-ages-and-time-periods)
-- **Aksharbrahma Gunatitanand Swami (*Maharaj* optional)** → [2.2.5.2](translation/translation-rules.md#2252-aksharbrahma-gunatitanand-swami)
+- **Aksharbrahma Gunatitanand Swami (*Maharaj* optional; *Akshar*, *Akshardham*)** → [2.2.5.2](translation/translation-rules.md#2252-aksharbrahma-gunatitanand-swami)
 - **AksharKosh (the BAPS glossary)** → [5.4.1](diacritics/glossary-reference.md#541-where-it-lives)
 - **Akshar-Purushottam (not *AksharPurushottam*)** → [2.2.5.3](translation/translation-rules.md#2253-murti-names-and-murti-in-translation)
 - ***All … not* (Gujarati calque)** → [11.3.4](pitfalls/index.md#1134-all-not-for-no)
@@ -108,6 +108,7 @@ For full-text search, press <kbd>/</kbd> or use the search bar (top right).
 - **Dates – Hindu calendar and Gregorian equivalent** → [3.8.6.3](editorial/numbers.md#3863-hindu-calendar-dates)
 - **Decimals** → [3.8.4.4](editorial/numbers.md#3844-fractions-and-decimals)
 - **Decision summary – italicize?** → [3.6.5](editorial/italics.md#365-decision-summary)
+- **Default reader (a devotee)** → [3.2.8](editorial/tone-and-voice.md#328-publication-profiles)
 - **Defining and non-defining clauses (*which* / *that*)** → [3.10.7.4](editorial/punctuation.md#31074-defining-and-non-defining-clauses)
 - **Definitions in glossary (sentence case, not title case)** → [3.3.2.16](editorial/capitalization.md#33216-definitions-use-sentence-case-not-title-case)
 - **Departures from CMS (side-by-side table)** → [3.16](editorial/departures-from-cms.md)
@@ -155,6 +156,7 @@ For full-text search, press <kbd>/</kbd> or use the search bar (top right).
 ## G
 - **Gerunds – possessive before** → [3.17.1](editorial/grammar-usage.md#3171-possessive-before-a-gerund)
 - **Glossary – a book's own glossary (order, which words)** → [5.4.4.5](diacritics/glossary-reference.md#5445-a-books-own-glossary)
+- **Glossary – full stops and entries with several senses (author's choice)** → [5.4.4.3](diacritics/glossary-reference.md#5443-final-full-stops)
 - **Glossary – conventions (*See*, *See also*, full stops, headwords)** → [5.4.4](diacritics/glossary-reference.md#544-glossary-conventions)
 - **Glossary – defaults (*atma*, *jnan*, *seva*)** → [5.4.3](diacritics/glossary-reference.md#543-defaults-for-context-dependent-terms)
 - **Glossary reference (AksharKosh)** → [5.4](diacritics/glossary-reference.md)
@@ -169,7 +171,8 @@ For full-text search, press <kbd>/</kbd> or use the search bar (top right).
 - ***Have darshan* / *practise satsang*** → [11.3.2](pitfalls/index.md#1132-going-for-darshan-arti)
 - **Headings – diacritics not allowed** → [3.3.1.4](editorial/capitalization.md#3314-diacritics-in-titles-and-headings)
 - **Headings – title case** → [3.4](editorial/title-case.md)
-- ***His Holiness* / *Param Pujya*** → [2.2.5.6](translation/translation-rules.md#2256-honorifics-his-holiness-and-param-pujya)
+- ***his Bhakta* (lowercase *his*)** → [3.5.1.3](editorial/doctrinal-titles.md#3513-rule-3-adjective-reverential-noun-capitalize-the-adjective-only-in-an-approved-designation)
+- ***His Holiness* / *Param Pujya* (not *His Divine Holiness*)** → [2.2.5.6](translation/translation-rules.md#2256-honorifics-his-holiness-and-param-pujya)
 - **Hyphenated words in titles** → [3.4.2](editorial/title-case.md#342-hyphenated-words-in-titles)
 - **Hyphens – compound modifiers, *-ly* adverbs** → [3.10.10](editorial/punctuation.md#31010-hyphens)
 - **Hyphens – compound numbers** → [3.8.5](editorial/numbers.md#385-compound-modifiers-and-unit-spacing)
@@ -206,7 +209,7 @@ For full-text search, press <kbd>/</kbd> or use the search bar (top right).
 
 ## K
 - ***Keep association with* / *asked a question to*** → [11.3.7](pitfalls/index.md#1137-word-for-word-phrases-keep-association-with-asked-a-question-to)
-- ***Kothari* and other position titles** → [3.3.2.9](editorial/capitalization.md#3329-titles-of-office)
+- ***Kothari*, *mahant*, and other position titles** → [3.3.2.9](editorial/capitalization.md#3329-titles-of-office)
 
 ## L
 - **Lakh and crore** → [3.8.4.6](editorial/numbers.md#3846-digit-grouping-lakh-and-crore)
@@ -227,7 +230,8 @@ For full-text search, press <kbd>/</kbd> or use the search bar (top right).
 - **Magazine article citation** → [3.15.4.2](editorial/citations.md#31542-magazine-article)
 - **Mahima – one English word per term in scripture** → [11.4.2](pitfalls/index.md#1142-glory-greatness-as-default-translations)
 - **Mandir, not temple** → [3.3.2.2](editorial/capitalization.md#3322-lowercase)
-- **Mandir names (*London Mandir*, *the mandir in Neasden*)** → [3.3.2.19](editorial/capitalization.md#33219-names-of-the-sanstha-and-its-mandirs)
+- **Mandir names (*London Mandir* / *Neasden Mandir*, *the mandir in Neasden*)** → [3.3.2.19](editorial/capitalization.md#33219-names-of-the-sanstha-and-its-mandirs)
+- ***Manifest* or *pragat* (by context)** → [2.2.5.5](translation/translation-rules.md#2255-mahant-swami-maharaj)
 - **Master pages (InDesign)** → [6.5](indesign/master-pages.md)
 - **Minus sign** → [3.10.2.4](editorial/punctuation.md#31024-minus-sign)
 - **Mixed numbers (*three and a half years*)** → [3.8.4.4](editorial/numbers.md#3844-fractions-and-decimals)
@@ -279,7 +283,7 @@ For full-text search, press <kbd>/</kbd> or use the search bar (top right).
 - **Place of publication (omitted in citations)** → [3.15.9](editorial/citations.md#3159-common-pitfalls)
 - **Places – lowercase *the* (*the Netherlands*)** → [3.3.2.1](editorial/capitalization.md#3321-always-capitalized)
 - **Pleonastic prepositions (*discuss about*, *return back*, *order for*, etc.)** → [11.2.9](pitfalls/index.md#1129-pleonastic-prepositions-discuss-about-return-back-reach-at-mention-about-order-for)
-- **Plural designations (*Gunatit Gurus*, open question)** → [10.3.4](discussions/gurus-and-honorifics.md#1034-the-brahmaswarup-gurus)
+- **Plural designations (*the Gunatit Gurus*)** → [3.5.1.3](editorial/doctrinal-titles.md#3513-rule-3-adjective-reverential-noun-capitalize-the-adjective-only-in-an-approved-designation)
 - **Plurals – abbreviations** → [3.12.6](editorial/abbreviations.md#3126-plurals-of-abbreviations)
 - **Plurals – Indic words** → [3.7](editorial/plurals.md)
 - **Plurals – *rotla* / *rotlos*, *diva* / *divos*, *sants* / *santo*** → [3.7.2](editorial/plurals.md#372-decision-summary)
@@ -288,6 +292,7 @@ For full-text search, press <kbd>/</kbd> or use the search bar (top right).
 - **Possessives** → [3.14](editorial/apostrophes.md)
 - **Predicative adjectives (Rule 2)** → [3.5.1.2](editorial/doctrinal-titles.md#3512-rule-2-generic-descriptions-of-qualities-or-states-all-lowercase)
 - ***Prepone* (avoid in general-readership prose)** → [11.2.2](pitfalls/index.md#1122-prepone)
+- ***Pragat Brahmaswarup* (the present guru)** → [2.2.5.4](translation/translation-rules.md#2254-the-brahmaswarup-gurus)
 - **Prepositions and verb patterns (*angry with*, *comprise*)** → [3.2.3.3](editorial/tone-and-voice.md#3233-prepositions-and-verb-patterns)
 - **Prepress checklist (before press or EPUB)** → [9.4.2](workflows/checklists.md#942-prepress-checklist)
 - **Progressive aspect on stative verbs (*I am understanding*, *He is having*)** → [11.2.15](pitfalls/index.md#11215-progressive-aspect-on-stative-verbs)
@@ -320,9 +325,11 @@ For full-text search, press <kbd>/</kbd> or use the search bar (top right).
 - **Round numbers in speech** → [3.8.1](editorial/numbers.md#381-the-rule)
 
 ## S
+- ***Sadgurus* – italic lowercase; *senior sadhus* / *senior swamis*** → [2.2.5.7](translation/translation-rules.md#2257-sadhus)
 - **Sadhus' names (*-das*, not *-ji*)** → [2.2.5.7](translation/translation-rules.md#2257-sadhus)
 - ***Same to same* / reduplication for emphasis (avoid)** → [11.2.16](pitfalls/index.md#11216-same-to-same-reduplication-for-emphasis)
 - **Sampradaya** → [3.3.2.8](editorial/capitalization.md#3328-sampradaya)
+- ***Sant* – roman or italic (author's choice)** → [3.6.6](editorial/italics.md#366-indic-word-list)
 - **Sanstha & mandirs (discussion)** → [10.2](discussions/sanstha-and-mandirs.md)
 - **Sanstha names (*BAPS*, *the Sanstha*)** → [3.3.2.19](editorial/capitalization.md#33219-names-of-the-sanstha-and-its-mandirs)
 - ***Satsang* / *satsang*** → [3.3.2.11](editorial/capitalization.md#33211-satsang-as-a-doctrinal-term)
@@ -330,7 +337,7 @@ For full-text search, press <kbd>/</kbd> or use the search bar (top right).
 - **Scripts (JSX) – overview** → [8.1](scripts/index.md)
 - **Scripts (JSX) – reference** → [8.2](scripts/jsx-reference.md)
 - ***See* / *See also* in a glossary** → [5.4.4.2](diacritics/glossary-reference.md#5442-see-and-see-also)
-- **Shastra titles – hyphenating long compounds** → [3.15.7.1](editorial/citations.md#31571-recognized-shastras-established-english-forms)
+- **Shastra titles – closed, spaced, or hyphenated (author's choice)** → [3.15.7.1](editorial/citations.md#31571-recognized-shastras-established-english-forms)
 - ***Shri* in shastra titles (*Shriharililamrut*)** → [3.15.7.1](editorial/citations.md#31571-recognized-shastras-established-english-forms)
 - ***Sukh* and *anand* (‘bliss’)** → [2.3.3](translation/renderings.md#233-renderings)
 - **Translation – fidelity to the source** → [2.2.1.1](translation/translation-rules.md#2211-fidelity-to-the-source)
@@ -419,7 +426,7 @@ For full-text search, press <kbd>/</kbd> or use the search bar (top right).
 - **Yoga / yogic** → [3.3.2.7](editorial/capitalization.md#3327-yogic-vs-yoga)
 - **Youth titles – contractions** → [3.2.4](editorial/tone-and-voice.md#324-contractions)
 - **Youth titles – singular *they*** → [3.17.7](editorial/grammar-usage.md#3177-singular-they)
-- **Yugas (Satyuga, Tretayuga, Dvaparayuga, Kaliyuga)** → [3.3.2.14](editorial/capitalization.md#33214-ages-and-time-periods)
+- **Yugas (*Satya-yug*, *Treta-yug*, *Dvapar-yug*, *Kali-yug*)** → [3.3.2.14](editorial/capitalization.md#33214-ages-and-time-periods)
 
 ---
 *This index is maintained by hand. If a rule is missing or has moved, send a note via [Feedback](feedback.md).*

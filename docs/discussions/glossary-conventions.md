@@ -2,12 +2,12 @@
 
 *Last reviewed by the SAP DTP team: 2026-12-13.*
 
-Open questions on how glossary entries are structured and set: the fields each record holds, cross-references, punctuation, headword styling, and a book's own back-matter glossary.
+Questions – all now decided – on how glossary entries are structured and set: the fields each record holds, cross-references, punctuation, headword styling, and a book's own back-matter glossary.
 
 The BAPS glossary, AksharKosh, is described at [5.4 Glossary Reference](../diacritics/glossary-reference.md).
 
 !!! success "Resolved – 15 December 2026"
-    The Editorial Team has decided 10.8.1–10.8.5. The conventions are now rules at [5.4.4 Glossary Conventions](../diacritics/glossary-reference.md#544-glossary-conventions). The discussion below is kept as the record. Still open: who maintains the theological-context field (10.8.1), and full stops on phrase-only definitions, cross-reference-only entries, and entries with more than one sense (10.8.3).
+    The Editorial Team has decided 10.8.1–10.8.5. The conventions are now rules at [5.4.4 Glossary Conventions](../diacritics/glossary-reference.md#544-glossary-conventions). The discussion below is kept as the record. The last two questions – who maintains the theological-context field (10.8.1), and full stops on phrase-only definitions, cross-reference-only entries, and entries with more than one sense (10.8.3) – were also decided on 15 December 2026.
 
 ## 10.8.1 Record Fields
 AksharKosh already records, for each term, the main spelling, alternative and incorrect spellings, the diacritic spelling, word class, whether it is an Indic loanword, meanings, plural forms, synonyms and antonyms, usage examples, associated words, the books it is used in, and whether the entry is a draft or published ([5.4.1](../diacritics/glossary-reference.md#541-where-it-lives)).
@@ -32,7 +32,8 @@ Open questions:
 
 - Which of these fields are worth adding? AksharKosh is a separate site, so a new field needs team agreement and a change by its developer.
     - **Resolved:** add all six – capitalization and roman or italic treatment; plural and possessive forms; theological context; pronunciation; citations and translations; scope, status, and source. AksharKosh will add them. See [5.4.4.1](../diacritics/glossary-reference.md#5441-record-fields).
-- Who maintains the theological-context field? Its wording is doctrinal and needs approval. **Open.**
+- Who maintains the theological-context field? Its wording is doctrinal and needs approval.
+    - **Resolved:** the Editorial Team writes and approves it. See [5.4.4.1](../diacritics/glossary-reference.md#5441-record-fields).
 
 ## 10.8.2 *See* and *See Also*
 *Proposal:*
@@ -54,13 +55,16 @@ Open questions:
 
 **Resolved:** the proposal approach is accepted – a full-sentence definition ends with a full stop, and each kind of entry has its own rule. See [5.4.4.3](../diacritics/glossary-reference.md#5443-final-full-stops).
 
-Open questions (not yet decided):
+Open questions:
 
 - Phrase-only definitions. The sample definitions at [3.3.2.16](../editorial/capitalization.md#33216-definitions-use-sentence-case-not-title-case) are phrases that end with a full stop. Is that the house style?
+    - **Resolved:** a full stop or none – the author's choice, kept consistent within a glossary.
 - Entries that are only a cross-reference.
+    - **Resolved:** a full stop or none – the author's choice, kept consistent within a glossary.
 - Entries with more than one sense: numbered senses, or separated by semicolons?
+    - **Resolved:** either – the author's choice, kept consistent within a glossary. See [5.4.4.3](../diacritics/glossary-reference.md#5443-final-full-stops).
 
-Whatever is decided, apply it as a rule for each kind of entry – do not add or remove full stops mechanically.
+Apply the chosen form as a rule for each kind of entry – do not add or remove full stops mechanically.
 
 ## 10.8.4 Headword Styling
 At present the defined term takes its standard form (title case for a proper name, lowercase otherwise), and the definition is in sentence case ([3.3.2.16](../editorial/capitalization.md#33216-definitions-use-sentence-case-not-title-case)).

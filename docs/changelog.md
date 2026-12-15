@@ -5,6 +5,20 @@ The format follows [Keep a Changelog](https://keepachangelog.com/). Versions are
 
 ---
 
+## [1.34] – 2026-12-15
+
+### Changed
+- **Editorial Team decisions, second round.** The team decided most of the points left open after 1.33. Each rule is in its chapter, the question is marked resolved where it was set out, and [Undecided Points](undecided-points.md) now lists seven questions. Where more than one form is accepted, the author chooses, keeps one form in the book, and records it in its style sheet ([9.5.1](workflows/style-sheets.md)).
+  - **Doctrine ([3.5.1.3](editorial/doctrinal-titles.md#3513-rule-3-adjective-reverential-noun-capitalize-the-adjective-only-in-an-approved-designation)):** the gurus as a group are *the Gunatit Gurus*; *his Bhakta*, with the pronoun lowercase as in [3.3.2.18](editorial/capitalization.md#33218-pronouns-for-god-and-the-satpurush); the model paragraphs for 3.5 will quote the Vachanamrut and other shastras.
+  - **Names and honorifics ([2.2.5](translation/translation-rules.md#225-names-of-prominent-figures)):** *Akshar* for Aksharbrahma and *Akshardham* for the abode, as the source has them; *Pragat Brahmaswarup* is the prefix for the present guru; *manifest* or *pragat*, by context; *His Divine Holiness* is not used; senior sadhus are *sadgurus* (italic lowercase), or *senior sadhus* or *senior swamis*; *mahant* follows *kothari* ([3.3.2.9](editorial/capitalization.md#3329-titles-of-office)).
+  - **Mandirs ([3.3.2.19](editorial/capitalization.md#33219-names-of-the-sanstha-and-its-mandirs)):** *London Mandir* and *Neasden Mandir* are both used, by context.
+  - **Shastra titles ([3.15.7.1](editorial/citations.md#31571-recognized-shastras-established-english-forms)):** revised from 1.33 – long compound titles may be closed, spaced, or hyphenated, at the author's choice (*Shriharililamrut*, *Shri-Hari-Lilamrut*; *Haricharitramrut Sagar*, *Haricharitramrutsagar*).
+  - **The yugas ([3.3.2.14](editorial/capitalization.md#33214-ages-and-time-periods), [5.5.2](diacritics/spelling-variants.md#552-accepted-spellings)):** *Satya-yug*, *Treta-yug*, *Dvapar-yug*, *Kali-yug*.
+  - **Roman or italic ([3.6.6](editorial/italics.md#366-indic-word-list)):** *sant* may be roman or italic; *mahant* and *sadguru* added (italic). [5.6](diacritics/indic-loanwords.md) is rebuilt to match.
+  - **Default reader ([3.2.8](editorial/tone-and-voice.md#328-publication-profiles)):** when a publication names no reader, write for a devotee. The open-questions section of 3.2 is removed.
+  - **Glossary ([5.4.4](diacritics/glossary-reference.md#544-glossary-conventions)):** the Editorial Team writes and approves the theological-context field in AksharKosh; full stops on phrase-only and cross-reference-only entries, and numbered or semicolon-separated senses, are the author's choice.
+  - **Confirmed as written in 1.33:** *darshan* / *Darshan* by sense; *gavakshas*; *Param Ekantik Sadhu*; the 3.5 examples.
+
 ## [1.33] – 2026-12-15
 
 ### Changed

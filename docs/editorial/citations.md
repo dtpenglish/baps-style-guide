@@ -263,9 +263,16 @@ Use the established English transliteration of each title – without diacritica
 - Harililamrut
 - Haricharitramrut Sagar
 
-***Shri* in a title.** Where *Shri* begins a title, it is part of the title and written attached: Shriharililamrut, Shriharililakalpataru. The title may also be used without *Shri*: Harililamrut. Keep one form per book.
+***Shri* in a title.** Where *Shri* begins a title, it is part of the title, not a separate honorific – written attached (Shriharililamrut, Shriharililakalpataru) or joined by a hyphen in a hyphenated form (Shri-Hari-Lilamrut). The title may also be used without *Shri*: Harililamrut. Keep one form per book.
 
-**Hyphenating long compound titles.** Long compound titles – including those beginning with *Shri* – are hyphenated to aid pronunciation. The Editorial Team names where the breaks fall for each title, and the hyphenated forms will be listed here. Until a title's hyphenated form is listed, keep its current closed form.
+**Long compound titles: closed, spaced, or hyphenated.** Long compound titles – including those beginning with *Shri* – may be written closed, spaced, or hyphenated; hyphens can aid pronunciation. The accepted forms are:
+
+- Shriharililamrut / Shri-Hari-Lilamrut / Shrihari-Lilamrut (without *Shri*: Harililamrut / Hari-Lilamrut)
+- Shriharililakalpataru / Shri-Hari-Lila-Kalpataru / Shrihari-Lilakalpataru
+- Haricharitramrut Sagar / Haricharitramrutsagar / Hari-Charitramrut Sagar / Haricharitramrut-Sagar
+- Bhaktachintamani / Bhakta-Chintamani
+
+The author chooses the form for each publication. Keep one form throughout the book and record it in the book's style sheet ([9.5](../workflows/style-sheets.md)). The guide's own lists and references keep the forms used in the BAPS shastras list above.
 
 **Broader Hindu corpus:**
 

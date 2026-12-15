@@ -197,6 +197,7 @@ The list gives the treatment of common Indic words in English prose: whether the
 | karma | Yes | Roman | – | – |
 | kalash | No | Italic | *kalashes* | Never *kalashs*: see [3.7.1.4](plurals.md#3714-words-ending-in-s-sh-ch-x-or-z). |
 | kothari | No | Italic | *kotharis* | Before a name, a capitalized title: *Kothari Jnaneshwardas Swami*; see [2.2.5.7](../translation/translation-rules.md#2257-sadhus) and [3.3.2.9](capitalization.md#3329-titles-of-office). |
+| mahant | Yes | Italic | *mahants* | Italic by decision, as *satsang* is. As *kothari*: before a name, a capitalized title; as a description, the *mahant* of Sarangpur Mandir. See [3.3.2.9](capitalization.md#3329-titles-of-office). |
 | mandir | Yes | Roman | mandirs | Capitalized in a name: Sarangpur Mandir. |
 | mantra | Yes | Roman | mantras | – |
 | maya | Yes | Italic | – | Italic by decision, as *satsang* is. |
@@ -208,9 +209,10 @@ The list gives the treatment of common Indic words in English prose: whether the
 | puja | Yes | Roman | pujas | In phrases: see [3.6.1.5](#3615-multiword-sanskrit-and-indic-phrases). |
 | puri | Yes | Roman | puris | – |
 | rotlo | No | Italic | *rotla* or *rotlos* | Gujarati plural or English *-s*, never both: see [3.7](plurals.md). |
+| sadguru | No | Italic | *sadgurus* | Senior sadhus as a group: *sadgurus*, italic lowercase. *Senior sadhus* and *senior swamis* are also used. See [2.2.5.7](../translation/translation-rules.md#2257-sadhus). |
 | sadhu | Yes | Roman | sadhus | Generic sense: roman, lowercase. Capitalized for the Satpurush: see [3.5 Rule 3](doctrinal-titles.md#3513-rule-3-adjective-reverential-noun-capitalize-the-adjective-only-in-an-approved-designation). |
 | samadhi | Yes | Roman | samadhis | Roman by decision; italic in some earlier texts. |
-| sant | Yes | Roman | sants or *santo* | English *-s* (roman) or the Gujarati plural (italic), never both: see [3.7](plurals.md). |
+| sant | Yes | Roman or italic | sants or *santo* | Either treatment, at the author's choice; keep one in a book and record it in its style sheet ([9.5](../workflows/style-sheets.md)). Plural: English *-s* or the Gujarati plural (italic), never both – see [3.7](plurals.md). |
 | satpurush | No | Italic | – | Generic sense. *The Satpurush*: capitalized, roman – see [3.5](doctrinal-titles.md). |
 | satsang | Yes | Italic | – | Generic sense. *Satsang* (the BAPS tradition): capitalized, roman – see [3.3.2.11](capitalization.md#33211-satsang-as-a-doctrinal-term). |
 | seva | Yes | Italic | – | Italic by decision, as *satsang* is. |

@@ -147,6 +147,7 @@ The rules in this guide apply to every publication. These profiles add the empha
 
 In every publication:
 
+- **Default reader.** When a publication does not name its reader, write for a devotee: gloss Indic terms lightly and keep a devotional register.
 - **Register.** Use a dignified, respectful, natural tone in scriptural work. Adapt vocabulary and syntax to the reader without distorting doctrine.
 - **Direct discourse of God and the gurus.** The words of Bhagwan Swaminarayan, Aksharbrahma Gunatitanand Swami, and the gurus are set like any other speech: double quotation marks ([3.10 Punctuation](punctuation.md)) and lowercase pronouns ([3.3 Capitalization](capitalization.md)). They take no further distinct treatment – no display setting or italics to set them apart.
 
@@ -199,12 +200,7 @@ In every publication:
 - Tell engaging narratives.
 - Simplify theology accurately, and have it checked by a qualified reviewer.
 
-## 3.2.9 Open Questions for the Team
-- **Default reader.** When a book does not name its reader, is the default a devotee or a general reader? The register for each kind of publication is settled at [3.2.8](#328-publication-profiles).
-
-Please send your thoughts via [Feedback](../feedback.md).
-
-## 3.2.10 See Also
+## 3.2.9 See Also
 - [3.3 Capitalization](capitalization.md) – reverential capitalization, terms of address, and lowercase divine pronouns.
 - [3.5 Doctrinal Titles & Reverential Capitalization](doctrinal-titles.md) – how to refer to the gurus and the Satpurush.
 - [3.17 Grammar & Usage](grammar-usage.md) – sentence-level grammar, singular *they*, and usage points.

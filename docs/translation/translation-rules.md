@@ -80,7 +80,7 @@ In a translation, keep the form the source text uses: where the Gujarati names h
 ### 2.2.5.2 Aksharbrahma Gunatitanand Swami
 *Aksharbrahma Gunatitanand Swami* and *Aksharbrahma Gunatitanand Swami Maharaj* are both correct.
 
-*Akshar* or *Aksharbrahma*, and the names of the abode (*Akshardham*, *Brahmadham*, *Brahmamahol*), are open – see [10.3.2](../discussions/gurus-and-honorifics.md#1032-aksharbrahma-gunatitanand-swami).
+**Akshar and Akshardham.** Keep the meaning of the source: *Akshar* for Aksharbrahma, *Akshardham* for the abode. Do not substitute one for the other. Where the source itself uses the abode figuratively, keep it: ‘his throne, which is his Akshardham’.
 
 ### 2.2.5.3 Murti Names and *Murti* in Translation
 - **Akshar-Purushottam** or **Akshar Purushottam** – both acceptable; never *AksharPurushottam*. Example: Shri Akshar-Purushottam Maharaj.
@@ -89,7 +89,9 @@ In a translation, keep the form the source text uses: where the Gujarati names h
 ### 2.2.5.4 The Brahmaswarup Gurus
 *Brahmaswarup* before a guru's name is optional, at the book editor's choice: *Brahmaswarup Shastriji Maharaj* or *Shastriji Maharaj*. Keep the choice consistent through the book.
 
-Whether *Pragat Brahmaswarup* is used for the present guru, and how the gurus are named together in the plural, are open – see [10.3.4](../discussions/gurus-and-honorifics.md#1034-the-brahmaswarup-gurus).
+*Pragat Brahmaswarup* is the prefix used for the present guru during his lifetime: *Pragat Brahmaswarup Mahant Swami Maharaj*.
+
+The gurus of the lineage as a group are *the Gunatit Gurus* – see [3.5.1.3 Rule 3](../editorial/doctrinal-titles.md#3513-rule-3-adjective-reverential-noun-capitalize-the-adjective-only-in-an-approved-designation). Whether ‘*brahmaswarup* Gunatit gurus’ is acceptable is open – see [10.3.4](../discussions/gurus-and-honorifics.md#1034-the-brahmaswarup-gurus).
 
 ### 2.2.5.5 Mahant Swami Maharaj
 Both forms of each pair are acceptable:
@@ -97,18 +99,17 @@ Both forms of each pair are acceptable:
 - **Guruhari** (capital, roman) or ***guruhari*** (italic): Guruhari Mahant Swami Maharaj or *guruhari* Mahant Swami Maharaj.
 - **Swami Bapa** (two words) or **Swamibapa** (one word).
 
-When to use *manifest* and when *pragat* is open – see [10.3.5](../discussions/gurus-and-honorifics.md#1035-pragat-brahmaswarup-mahant-swami-maharaj).
+**Manifest** or ***pragat*** – either may be used, as the context requires: ‘the manifest form of Bhagwan Swaminarayan’ or ‘the *pragat* form of Bhagwan Swaminarayan’. *Manifest* is lowercase; *pragat* as a descriptive word is italic and lowercase. Keep one per book.
 
 ### 2.2.5.6 Honorifics – *His Holiness* and *Param Pujya*
 *His Holiness* and *Param Pujya* are both accepted; use each as the context requires. Both are capitalized and roman: *His Holiness Mahant Swami Maharaj*, *Param Pujya Mahant Swami Maharaj*.
 
-*His Divine Holiness* is open – see [10.3.6](../discussions/gurus-and-honorifics.md#1036-anglophone-honorifics).
+*His Divine Holiness* is not used; use *His Holiness* or *Param Pujya*.
 
 ### 2.2.5.7 Sadhus
 - **Suffix:** a sadhu's name takes *-das* or no suffix – not *-ji*: *Narayanmunidas Swami* or *Narayanmuni Swami*.
-- **Position titles** (such as *kothari*): capitalized and roman before a name, lowercase and italic as a description: Kothari Jnaneshwardas Swami, but the *kothari* of Sarangpur Mandir. See [3.3.2.9 Titles of Office](../editorial/capitalization.md#3329-titles-of-office).
-
-*Sadgurus* or *sadgurus*, and collective references to senior sadhus, are open – see [10.3.7](../discussions/gurus-and-honorifics.md#1037-sadhus).
+- **Position titles** (*kothari*, *mahant*): capitalized and roman before a name, lowercase and italic as a description: Kothari Jnaneshwardas Swami, but the *kothari* of Sarangpur Mandir; the *mahant* of Sarangpur Mandir. See [3.3.2.9 Titles of Office](../editorial/capitalization.md#3329-titles-of-office).
+- **Senior sadhus:** the title is ***sadgurus*** – italic, lowercase, not *Sadgurus*. As a group, *senior sadhus* and *senior swamis* are both acceptable; keep one per book.
 
 ## 2.2.6 Gujarati-Based Spellings
 Use the established BAPS spellings, which follow Gujarati pronunciation. Do not convert them to Sanskrit forms.

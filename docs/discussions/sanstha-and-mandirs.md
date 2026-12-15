@@ -2,7 +2,7 @@
 
 *Last reviewed by the SAP DTP team: 2026-12-13.*
 
-Questions on naming the Sanstha as a whole, and naming individual mandirs. Both are now decided except London or Neasden (10.2.2).
+Questions on naming the Sanstha as a whole, and naming individual mandirs. Both are now decided.
 
 ## 10.2.1 Sanstha – Names and Short Forms
 !!! success "Resolved – 15 December 2026"
@@ -39,7 +39,7 @@ Open questions:
 !!! success "Resolved – 15 December 2026"
     The Editorial Team accepted the proposal below: generic *mandir* lowercase, the full official name *BAPS Shri Swaminarayan Mandir* with the place where needed, established short names capitalized, and descriptive phrases lowercase. Whether to use the full or the short name depends on the context. See [3.3.2.19 Names of the Sanstha and Its Mandirs](../editorial/capitalization.md#33219-names-of-the-sanstha-and-its-mandirs). The discussion below is kept as the record.
 
-    **Still open:** for the London mandir, *London* or *Neasden*?
+    **Resolved:** for the London mandir, *London Mandir* and *Neasden Mandir* are both established short names, and the descriptive phrases *the mandir in London* and *the mandir in Neasden* are also acceptable – chosen by context, one form per book. See [3.3.2.19](../editorial/capitalization.md#33219-names-of-the-sanstha-and-its-mandirs).
 
 Variations in current use for Sarangpur:
 
