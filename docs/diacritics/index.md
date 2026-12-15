@@ -44,7 +44,7 @@ The detail lives on the two policy pages.
 ## 5.1.1 Pages in This Section
 - [SAP Diacritics Policy](sap-policy.md) – no diacritics in prose (one exception: *Brahmā*); diacritics permitted in verse transliterations
 - [Macron-Only Convention](macron-convention.md) – long *a* marked with a macron (**ā**) in transliterations of bhajans and Sanskrit verses
-- [Glossary Reference](glossary-reference.md) – how to use the master glossary file (reference repository)
+- [Glossary Reference](glossary-reference.md) – AksharKosh, the BAPS glossary, and how to use it
 - [Spelling Variants](spelling-variants.md) – accepted plain-Roman spellings and the variants to avoid
 - [Indic Loanwords in the OED](indic-loanwords.md) – Indian-origin words that are in the OED, and SAP's treatment of them
 

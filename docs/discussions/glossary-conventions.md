@@ -4,12 +4,12 @@
 
 Open questions on how glossary entries are structured and set: the fields each record holds, cross-references, punctuation, headword styling, and a book's own back-matter glossary.
 
-The master glossary is described at [5.4 Glossary Reference](../diacritics/glossary-reference.md). Everything below is a proposal or an open question – none of it is a rule yet.
+The BAPS glossary, AksharKosh, is described at [5.4 Glossary Reference](../diacritics/glossary-reference.md). Everything below is a proposal or an open question – none of it is a rule yet.
 
 ## 10.8.1 Record Fields
-The master glossary has six columns today: `term`, `wordClass`, `diacriticSpelling`, `definition`, `sourceLanguage`, and `notes` ([5.4.1](../diacritics/glossary-reference.md#541-where-it-lives)).
+AksharKosh already records, for each term, the main spelling, alternative and incorrect spellings, the diacritic spelling, word class, whether it is an Indic loanword, meanings, plural forms, synonyms and antonyms, usage examples, associated words, the books it is used in, and whether the entry is a draft or published ([5.4.1](../diacritics/glossary-reference.md#541-where-it-lives)).
 
-*Proposal:* a fuller record for each term, holding:
+*Proposal:* a record for each term holding:
 
 - headword and approved spelling
 - capitalization, and roman or italic treatment
@@ -23,9 +23,11 @@ The master glossary has six columns today: `term`, `wordClass`, `diacriticSpelli
 
 The record should also show whether a word is used generically or as a proper name (*darshan* / *Darshan*).
 
+Of these, AksharKosh does not yet hold the roman or italic treatment, possessive forms, theological context, pronunciation, scope, or source.
+
 Open questions:
 
-- Which of these fields are worth adding? The glossary is versioned separately from this site, so a change of columns needs team agreement.
+- Which of these fields are worth adding? AksharKosh is a separate site, so a new field needs team agreement and a change by its developer.
 - Who maintains the theological-context field? Its wording is doctrinal and needs approval.
 
 ## 10.8.2 *See* and *See Also*
@@ -71,9 +73,9 @@ Italicized Indic words can be collected into a glossary at the end of a book ([3
 
 *Proposal:*
 
-- Each definition matches the sense in which **this book** uses the word – not every sense in the master glossary.
+- Each definition matches the sense in which **this book** uses the word – not every sense in AksharKosh.
 - Headwords are singular and in alphabetical order.
-- Spellings and definitions are taken from the master glossary, so the book does not invent its own.
+- Spellings and definitions are taken from AksharKosh, so the book does not invent its own.
 
 Open questions:
 
@@ -84,7 +86,7 @@ Open questions:
 Send your view via [Feedback](../feedback.md) – use a subject like *Glossary: …* (e.g. *Glossary: See also typography*).
 
 ## 10.8.7 See Also
-- [5.4 Glossary Reference](../diacritics/glossary-reference.md) – the master glossary and its columns.
+- [5.4 Glossary Reference](../diacritics/glossary-reference.md) – AksharKosh, the BAPS glossary, and its fields.
 - [5.5 Spelling Variants](../diacritics/spelling-variants.md) – accepted spellings and the variants to avoid.
 - [3.3.2.16 Definitions Use Sentence Case (Not Title Case)](../editorial/capitalization.md#33216-definitions-use-sentence-case-not-title-case) – the current rule for definitions.
 - [10.6 Transliteration](transliteration.md) – open spelling questions that affect headwords.

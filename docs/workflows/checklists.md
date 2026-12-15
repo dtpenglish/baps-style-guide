@@ -20,7 +20,7 @@ For the manuscript, before layout.
 - [ ] Glosses of Indic terms are in single quotes. See [3.9](../editorial/quotation-marks.md).
 - [ ] No diacritics in headings, body text, or captions; diacritics only in transliterated verses. See [5.2](../diacritics/sap-policy.md).
 - [ ] Tithis are roman and capitalized (*Padvo*, *Punam*); *sud* and *vad* are italic and lowercase. See [4](../tithis/index.md).
-- [ ] Names and terms are spelled as in the master glossary, and the same way every time. See [5.4](../diacritics/glossary-reference.md).
+- [ ] Names and terms are spelled as in AksharKosh, the BAPS glossary, and the same way every time. See [5.4](../diacritics/glossary-reference.md).
 
 ### 9.4.1.3 Capitalization and Titles
 - [ ] Doctrinal titles and reverential designations follow the four rules in [3.5](../editorial/doctrinal-titles.md).

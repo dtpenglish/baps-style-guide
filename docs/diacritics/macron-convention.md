@@ -5,7 +5,7 @@
 !!! info "Scope"
     The macron-only convention applies in **two contexts**:
 
-    1. **The [BAPS master glossary](glossary-reference.md)** – the `diacriticSpelling` column records the macron-only form of each term as a reference.
+    1. **[AksharKosh](glossary-reference.md), the BAPS glossary** – the *Diacritic spelling* field records the macron-only form of each term as a reference.
     2. **Bhajan and scripture-verse transliterations** within publications – where pronunciation cues matter for recitation and prosody.
 
     It is **not** used in **prose text**. In body paragraphs, headings, photo captions, footnotes, and titles, terms are set in plain Roman with no diacritics. For the prose rule, see the [SAP Diacritics Policy](sap-policy.md). For the larger discussion, see [Diacritics & Transliteration](index.md).
@@ -79,7 +79,7 @@ Within an editorial / glossary-reference context (this site, the spreadsheet's e
     Personal names, place names, organization names, and titles of works are spelled **without diacritics** in both prose and verse – *Bhagwan Swaminarayan*, *Sarangpur*, *the Vachanamrut*. The macron-only convention does not apply to names. See [§5.2.2](sap-policy.md#522-names-never-with-diacritics).
 
 !!! tip "When in doubt, check the glossary"
-    The [master glossary](glossary-reference.md) records the agreed spelling for ~1,500 BAPS terms. If a term you need isn't there, add it – that's how the glossary grows.
+    [AksharKosh](glossary-reference.md), the BAPS glossary, records the agreed spelling of each BAPS term. If a term you need isn't there, propose it via [Feedback](../feedback.md) – that's how the glossary grows.
 
 ## 5.3.9 See Also
 - [5.2 SAP Diacritics Policy](sap-policy.md) – where diacritics may and may not appear.

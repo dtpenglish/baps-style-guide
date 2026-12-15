@@ -40,7 +40,7 @@ Until a point is decided, follow the book's editor and the book's style sheet ([
 
 | Point | The question | Where | Status |
 |---|---|---|---|
-| Proposed spellings | Fifteen spellings in current use but not yet decided (*jnan*, *dev*, *lok*, *pran*, *shloka*, Krishna, Sampradaya, …). | [5.5.3](diacritics/spelling-variants.md#553-proposed-spellings-awaiting-a-decision) | Proposal awaiting review |
+| Proposed spellings | Fourteen spellings in current use but not yet decided (*jnan*, *dev*, *lok*, *pran*, *shloka*, Krishna, Sampradaya, …). | [5.5.3](diacritics/spelling-variants.md#553-proposed-spellings-awaiting-a-decision) | Proposal awaiting review |
 | *Brahmā* in headings | Does the *Brahmā* macron exception (5.2.3) also apply in headings? | [10.6.2](discussions/transliteration.md#1062-diacritics-yes-no-which) | Decision needed |
 | Macron-only spelling in prose | Should the macron-only convention ever appear in prose for the general reader? | [5.1.2](diacritics/index.md#512-open-question) | Decision needed |
 | Long *i* in names (macron-only) | In the macron-only convention, mark long *i* in proper names (*Gunatītanand*) or leave it plain? (The edge-case note after the examples table.) | [5.3](diacritics/macron-convention.md) | Decision needed |
