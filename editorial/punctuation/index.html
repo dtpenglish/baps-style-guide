@@ -69,11 +69,11 @@
   
   <script>
     window.SG_SITE_INFO = {
-      version: "1.38",
+      version: "1.39",
       date: "16 December 2026",
       mode: "live",
-      sha: "e0c3a43b4f17b1b76269202d1633a6cf9514df07",
-      built: "16 Dec 2026, 15:39",
+      sha: "7bde89650262df982c3d00558bfc059a8374ada6",
+      built: "16 Dec 2026, 17:59",
       repo: "dtpenglish/baps-style-guide",
       branch: "main",
       uncommitted: 0,
@@ -3525,12 +3525,14 @@
 <p>General typographic conventions for <abbr title="Swaminarayan Aksharpith">SAP</abbr> English publications. Footnotes, abbreviations, lists, and apostrophes have their own chapters – see the See Also section below.</p>
 <h2 id="3101-quotation-marks"><span class="sg-hnum">3.10.1</span> Quotation Marks<a class="headerlink" href="#3101-quotation-marks" title="Anchor link to this section">¶</a></h2>
 <p><abbr title="Swaminarayan Aksharpith">SAP</abbr> uses <strong>typographers’ (curly) quotes</strong> throughout – single and double – and reserves the two marks for distinct purposes.</p>
+<div class="admonition rule">
 <ul>
 <li><strong>Single quotes – primary mark.</strong> Use <code>‘ ’</code> for highlighting a word or phrase: a term in a special or technical sense, a motto presented as a phrase, the gloss of an Indic term, the title of a short work, a quoted excerpt of authoritative text.</li>
 <li><strong>Double quotes – speech only.</strong> Use <code>“ ”</code> for direct speech and dialogue: someone quoted as saying or shouting something.</li>
 <li><strong>Nested.</strong> Inside double-quoted speech, use single quotes; inside single-quoted highlights, use double – invert the marks at each level.</li>
 <li>Always use <strong>typographers’ (curly) quotes</strong>: <code>‘ ’</code> and <code>“ ”</code>. Straight quotes (<code>'</code> <code>"</code>) are typewriter relics; reserve them for code samples and form-field examples.</li>
 </ul>
+</div>
 <p>When typing in source files, plain straight <code>'</code> and <code>"</code> are auto-converted to the curly forms when the site renders, so authors don’t need to enter the Unicode characters by hand. Where you genuinely need to show a <em>literal</em> straight quote – e.g. when documenting a code sample – wrap it in backticks so the auto-conversion skips it. The marks shown in code-style above (<code>‘ ’</code>, <code>“ ”</code>) use the same trick – backticks tell the renderer to leave them exactly as typed.</p>
 <p>For quotation marks specifically around translations of Indic terms, see <a href="../quotation-marks/">3.9 Quotation Marks</a>.</p>
 <details class="example">
@@ -3547,7 +3549,9 @@
 <p>The rule of thumb: single quotes are the <strong>primary mark</strong> for highlighting (terms, glosses, mottoes, scare quotes). Double quotes are <strong>reserved for direct speech</strong>.</p>
 </details>
 <h3 id="31011-punctuation-at-a-closing-quotation-mark"><span class="sg-hnum">3.10.1.1</span> Punctuation at a Closing Quotation Mark<a class="headerlink" href="#31011-punctuation-at-a-closing-quotation-mark" title="Anchor link to this section">¶</a></h3>
+<div class="admonition rule">
 <p><abbr title="Swaminarayan Aksharpith">SAP</abbr> follows the British <strong>logical</strong> placement: a full stop, comma, question mark, or exclamation mark goes <strong>inside</strong> the closing quotation mark only if it belongs to the quoted matter. Otherwise it goes outside.</p>
+</div>
 <table>
 <thead>
 <tr>
@@ -3616,7 +3620,9 @@
 </li>
 </ul>
 <h3 id="31013-speech-over-several-paragraphs"><span class="sg-hnum">3.10.1.3</span> Speech over Several Paragraphs<a class="headerlink" href="#31013-speech-over-several-paragraphs" title="Anchor link to this section">¶</a></h3>
+<div class="admonition rule">
 <p>When one speaker’s words run over several paragraphs, <strong>open</strong> each paragraph with a quotation mark, but <strong>close</strong> only the last one. The missing closing marks tell the reader that the same person is still speaking.</p>
+</div>
 <blockquote>
 <p>“The first task is to clean the hall. Every volunteer should be here by six.</p>
 <p>“The second task is the kitchen. The cooks will need help from eight o’clock.</p>
@@ -3631,7 +3637,9 @@
 </ul>
 <p>Choose one treatment for direct thought and keep it throughout a book.</p>
 <h2 id="3102-dashes"><span class="sg-hnum">3.10.2</span> Dashes<a class="headerlink" href="#3102-dashes" title="Anchor link to this section">¶</a></h2>
+<div class="admonition rule">
 <p><abbr title="Swaminarayan Aksharpith">SAP</abbr> uses two dash characters as standard: the <strong>hyphen</strong> and the <strong>en dash</strong>. The <strong>spaced en dash</strong> is the <strong>preferred</strong> mark for parenthetical breaks. The <strong>em dash</strong> is permitted but not preferred: a book may use it for parenthetical breaks instead (closed up, without spaces), but keep <strong>one style consistently</strong> within a book – never mix the two.</p>
+</div>
 <p>Books ruled by American usage follow <a href="../american-english/">3.19 American-Ruled Books</a>.</p>
 <table>
 <thead>
@@ -3698,7 +3706,9 @@
 <p>The parenthetical break uses the preferred spaced en dash. A book that has chosen the em dash would close it up here instead – <em>the conference—held in Sarangpur on Magshar sud Padvo—drew devotees</em> – and use it the same way throughout.</p>
 </details>
 <h3 id="31021-interrupted-dialogue"><span class="sg-hnum">3.10.2.1</span> Interrupted Dialogue<a class="headerlink" href="#31021-interrupted-dialogue" title="Anchor link to this section">¶</a></h3>
+<div class="admonition rule">
 <p>Use a <strong>spaced en dash</strong> to mark speech sharply cut off – by another speaker, an action, or a sudden break:</p>
+</div>
 <ul>
 <li>“I was just wondering – ” / “Don’t ask,” he snapped.</li>
 <li>“I can’t believe it” – he paced the room – “not after all this.”</li>
@@ -3709,24 +3719,34 @@
 </ul>
 <p>This matches the <abbr title="British English">BrE</abbr> convention and the spaced-en-dash rule of <a href="#3102-dashes">3.10.2</a>. <abbr title="Chicago Manual of Style">CMS</abbr> uses an unspaced em dash here; a book that has chosen the em dash does the same.</p>
 <h3 id="31022-ranges-with-from-and-between"><span class="sg-hnum">3.10.2.2</span> Ranges with <em>from</em> and <em>between</em><a class="headerlink" href="#31022-ranges-with-from-and-between" title="Anchor link to this section">¶</a></h3>
+<div class="admonition rule">
 <p>Don’t combine <em>from</em> or <em>between</em> with a range dash – use the word pair or the dash, not both:</p>
+</div>
 <ul>
-<li>✅ <em>from 1990 to 2000</em> / ✅ <em>1990–2000</em> / ❌ <em>from 1990–2000</em></li>
-<li>✅ <em>between 1914 and 1918</em> / ✅ <em>1914–1918</em> / ❌ <em>between 1914–1918</em></li>
+<li class="sg-ex sg-ex--pair"><span class="sg-ex__half sg-ex__half--do"><span class="sg-mark sg-mark--do" role="img" aria-label="Right">✓</span> <em>from 1990 to 2000</em> / <span class="sg-mark sg-mark--do" role="img" aria-label="Right">✓</span> <em>1990–2000</em> /</span><span class="sg-ex__half sg-ex__half--dont"><span class="sg-mark sg-mark--dont" role="img" aria-label="Wrong">✗</span> <em>from 1990–2000</em></span></li>
+<li class="sg-ex sg-ex--pair"><span class="sg-ex__half sg-ex__half--do"><span class="sg-mark sg-mark--do" role="img" aria-label="Right">✓</span> <em>between 1914 and 1918</em> / <span class="sg-mark sg-mark--do" role="img" aria-label="Right">✓</span> <em>1914–1918</em> /</span><span class="sg-ex__half sg-ex__half--dont"><span class="sg-mark sg-mark--dont" role="img" aria-label="Wrong">✗</span> <em>between 1914–1918</em></span></li>
 </ul>
 <h3 id="31023-non-breaking-space-before-a-dash"><span class="sg-hnum">3.10.2.3</span> Non-Breaking Space Before a Dash<a class="headerlink" href="#31023-non-breaking-space-before-a-dash" title="Anchor link to this section">¶</a></h3>
+<div class="admonition rule">
 <p>A sentence-level spaced en dash takes a <strong>non-breaking space before it</strong> and an ordinary space after it, so that a line never begins with the dash. (InDesign: <em>Type › Insert White Space › Nonbreaking Space</em>.) Unspaced en dashes in ranges and compounds need no special space.</p>
+</div>
 <p>Leave alone any non-breaking space that was set <strong>deliberately</strong> to control a line break. Don’t strip such spaces during clean-up or by script.</p>
 <h3 id="31024-minus-sign"><span class="sg-hnum">3.10.2.4</span> Minus Sign<a class="headerlink" href="#31024-minus-sign" title="Anchor link to this section">¶</a></h3>
+<div class="admonition rule">
 <p>For a negative number or a subtraction, use the <strong>minus sign</strong> (<kbd>U+2212</kbd>: −), not a hyphen or an en dash: <em>−5 °C</em>, <em>12 − 4 = 8</em>.</p>
+</div>
 <h3 id="31025-use-dashes-sparingly"><span class="sg-hnum">3.10.2.5</span> Use Dashes Sparingly<a class="headerlink" href="#31025-use-dashes-sparingly" title="Anchor link to this section">¶</a></h3>
+<div class="admonition rule">
 <p>Too many dashes make prose read like notes. Use at most one pair of parenthetical dashes in a sentence. Where commas, parentheses, or a colon do the job, prefer them.</p>
+</div>
 <ul>
-<li>❌ The festival – the largest of the year – drew visitors from abroad – some from as far as Kenya.</li>
-<li>✅ The festival, the largest of the year, drew visitors from abroad – some from as far as Kenya.</li>
+<li class="sg-ex sg-ex--dont"><span class="sg-mark sg-mark--dont" role="img" aria-label="Wrong">✗</span> The festival – the largest of the year – drew visitors from abroad – some from as far as Kenya.</li>
+<li class="sg-ex sg-ex--do"><span class="sg-mark sg-mark--do" role="img" aria-label="Right">✓</span> The festival, the largest of the year, drew visitors from abroad – some from as far as Kenya.</li>
 </ul>
 <h2 id="3103-series-and-the-oxford-comma"><span class="sg-hnum">3.10.3</span> Series and the Oxford Comma<a class="headerlink" href="#3103-series-and-the-oxford-comma" title="Anchor link to this section">¶</a></h2>
+<div class="admonition rule">
 <p>Use the Oxford (serial) comma in lists of three or more:</p>
+</div>
 <blockquote>
 <p>The Vachanamrut, the Shikshapatri, and the Swamini Vato are foundational texts.</p>
 </blockquote>
@@ -3736,14 +3756,18 @@
 </blockquote>
 <p>The serial comma is not a comma before every <em>and</em>. Two items joined by <em>and</em> take no comma: <em>the Vachanamrut and the Shikshapatri</em>. See <a href="#3107-commas">3.10.7 Commas</a>.</p>
 <h2 id="3104-ellipses"><span class="sg-hnum">3.10.4</span> Ellipses<a class="headerlink" href="#3104-ellipses" title="Anchor link to this section">¶</a></h2>
+<div class="admonition rule">
 <p>A genuine ellipsis is a single character (<kbd>U+2026</kbd>: …), not three full stops with spaces. When indicating omitted text within a quotation, use a single ellipsis with a space on each side: <em>the discourse … turned to the nature of bhakti.</em></p>
+</div>
 <h2 id="3105-spacing"><span class="sg-hnum">3.10.5</span> Spacing<a class="headerlink" href="#3105-spacing" title="Anchor link to this section">¶</a></h2>
+<div class="admonition rule">
 <ul>
 <li><strong>One space</strong> after a period, comma, colon, semicolon – never two.</li>
 <li><strong>No space</strong> before a footnote superscript: <em>…the discourse.¹</em></li>
 <li><strong>One space on each side</strong> of an en dash used for a parenthetical break: <em>…the discourse – and the silence that followed.</em> The space before the dash is non-breaking (<a href="#31023-non-breaking-space-before-a-dash">3.10.2.3</a>). En dashes used for ranges or complex compounds remain unspaced – see <a href="#3102-dashes">3.10.2</a>.</li>
 <li><strong>Keep deliberate non-breaking spaces</strong> set to control a line break, and the non-breaking space after <em>V.S.</em> (<a href="../abbreviations/#3121-periods-truncations-vs-contractions">3.12.1</a>).</li>
 </ul>
+</div>
 <h2 id="3106-commas-with-such-as-and-like"><span class="sg-hnum">3.10.6</span> Commas with <em>such as</em> and <em>like</em><a class="headerlink" href="#3106-commas-with-such-as-and-like" title="Anchor link to this section">¶</a></h2>
 <h3 id="31061-restrictive-vs-nonrestrictive"><span class="sg-hnum">3.10.6.1</span> Restrictive vs. Nonrestrictive<a class="headerlink" href="#31061-restrictive-vs-nonrestrictive" title="Anchor link to this section">¶</a></h3>
 <p>Whether to use a comma before <em>such as</em> (or <em>like</em>) depends on whether the examples that follow are essential to the meaning of the sentence.</p>
@@ -3775,60 +3799,68 @@
 <p>In formal <abbr title="Swaminarayan Aksharpith">SAP</abbr> writing – including translations and devotional prose – prefer <strong><em>such as</em></strong> when listing actual examples drawn from the category. Use <em>like</em> only when comparison rather than inclusion is intended.</p>
 <p><strong>Before a clause, use <em>as</em>, <em>just as</em>, or <em>as if</em> – not <em>like</em>.</strong> <em>Like</em> stands before a noun or pronoun.</p>
 <ul>
-<li>✅ He served <strong>as</strong> his guru had taught him. / ❌ He served <strong>like</strong> his guru had taught him.</li>
-<li>✅ It looked <strong>as if</strong> it would rain. / ❌ It looked <strong>like</strong> it would rain.</li>
-<li>✅ He served <strong>like</strong> a true volunteer. <em>(like + noun)</em></li>
+<li class="sg-ex sg-ex--pair"><span class="sg-ex__half sg-ex__half--do"><span class="sg-mark sg-mark--do" role="img" aria-label="Right">✓</span> He served <strong>as</strong> his guru had taught him. /</span><span class="sg-ex__half sg-ex__half--dont"><span class="sg-mark sg-mark--dont" role="img" aria-label="Wrong">✗</span> He served <strong>like</strong> his guru had taught him.</span></li>
+<li class="sg-ex sg-ex--pair"><span class="sg-ex__half sg-ex__half--do"><span class="sg-mark sg-mark--do" role="img" aria-label="Right">✓</span> It looked <strong>as if</strong> it would rain. /</span><span class="sg-ex__half sg-ex__half--dont"><span class="sg-mark sg-mark--dont" role="img" aria-label="Wrong">✗</span> It looked <strong>like</strong> it would rain.</span></li>
+<li class="sg-ex sg-ex--do"><span class="sg-mark sg-mark--do" role="img" aria-label="Right">✓</span> He served <strong>like</strong> a true volunteer. <em>(like + noun)</em></li>
 </ul>
 <h3 id="31063-no-colon-after-such-as"><span class="sg-hnum">3.10.6.3</span> No Colon After <em>such as</em><a class="headerlink" href="#31063-no-colon-after-such-as" title="Anchor link to this section">¶</a></h3>
+<div class="admonition rule">
 <p>Don’t follow <em>such as</em> with a colon – the phrase itself signals that examples are coming:</p>
+</div>
 <ul>
-<li>❌ Several rituals are common, <strong>such as: puja, arti, and havan.</strong></li>
-<li>✅ Several rituals are common, <strong>such as puja, arti, and havan.</strong></li>
+<li class="sg-ex sg-ex--dont"><span class="sg-mark sg-mark--dont" role="img" aria-label="Wrong">✗</span> Several rituals are common, <strong>such as: puja, arti, and havan.</strong></li>
+<li class="sg-ex sg-ex--do"><span class="sg-mark sg-mark--do" role="img" aria-label="Right">✓</span> Several rituals are common, <strong>such as puja, arti, and havan.</strong></li>
 </ul>
 <p>A colon is appropriate after a complete clause that doesn’t already include <em>such as</em>: <em>Several rituals are common: puja, arti, and havan.</em></p>
 <h3 id="31064-how-many-examples"><span class="sg-hnum">3.10.6.4</span> How Many Examples<a class="headerlink" href="#31064-how-many-examples" title="Anchor link to this section">¶</a></h3>
+<div class="admonition rule">
 <p><em>such as</em> is best used to introduce <strong>one to three</strong> examples (occasionally four if all are single words). For longer lists, recast as a vertical list (see <a href="../lists/">3.13 Vertical Lists</a>) or as an “X include the following: …” sentence.</p>
+</div>
 <h3 id="31065-not-such-as-and-others"><span class="sg-hnum">3.10.6.5</span> Not <em>such as</em> … <em>and others</em><a class="headerlink" href="#31065-not-such-as-and-others" title="Anchor link to this section">¶</a></h3>
+<div class="admonition rule">
 <p>Use either <em>such as X, Y, and Z</em> or <em>X, Y, and others</em> – not both. <em>Such as</em> already signals that the list is not complete, so <em>and others</em> or <em>etc.</em> adds nothing.</p>
+</div>
 <ul>
-<li>✅ Several rituals are common, <strong>such as</strong> puja, arti, and havan.</li>
-<li>✅ Puja, arti, havan, <strong>and others</strong> are common.</li>
-<li>❌ Several rituals are common, <strong>such as</strong> puja, arti, havan, <strong>and others</strong>. / ❌ … <strong>such as</strong> puja, arti, havan, <strong>etc.</strong></li>
+<li class="sg-ex sg-ex--do"><span class="sg-mark sg-mark--do" role="img" aria-label="Right">✓</span> Several rituals are common, <strong>such as</strong> puja, arti, and havan.</li>
+<li class="sg-ex sg-ex--do"><span class="sg-mark sg-mark--do" role="img" aria-label="Right">✓</span> Puja, arti, havan, <strong>and others</strong> are common.</li>
+<li class="sg-ex sg-ex--dont"><span class="sg-mark sg-mark--dont" role="img" aria-label="Wrong">✗</span> Several rituals are common, <strong>such as</strong> puja, arti, havan, <strong>and others</strong>. / <span class="sg-mark sg-mark--dont" role="img" aria-label="Wrong">✗</span> … <strong>such as</strong> puja, arti, havan, <strong>etc.</strong></li>
 </ul>
 <h2 id="3107-commas"><span class="sg-hnum">3.10.7</span> Commas<a class="headerlink" href="#3107-commas" title="Anchor link to this section">¶</a></h2>
 <p>The serial comma is at <a href="#3103-series-and-the-oxford-comma">3.10.3</a>; commas with <em>such as</em> at <a href="#3106-commas-with-such-as-and-like">3.10.6</a>; commas with <em>i.e.</em>, <em>e.g.</em>, and <em>etc.</em> at <a href="../abbreviations/#3127-commas-with-ie-eg-and-etc">3.12.7</a>.</p>
 <h3 id="31071-core-rules"><span class="sg-hnum">3.10.7.1</span> Core Rules<a class="headerlink" href="#31071-core-rules" title="Anchor link to this section">¶</a></h3>
 <ul>
 <li><strong>No comma between a subject and its verb</strong>, however long the subject. A pair of commas around an inserted phrase is fine.<ul>
-<li>❌ The devotees who had travelled overnight from Surat, reached the mandir at dawn.</li>
-<li>✅ The devotees who had travelled overnight from Surat reached the mandir at dawn.</li>
-<li>✅ The devotees, tired from the journey, reached the mandir at dawn.</li>
+<li class="sg-ex sg-ex--dont"><span class="sg-mark sg-mark--dont" role="img" aria-label="Wrong">✗</span> The devotees who had travelled overnight from Surat, reached the mandir at dawn.</li>
+<li class="sg-ex sg-ex--do"><span class="sg-mark sg-mark--do" role="img" aria-label="Right">✓</span> The devotees who had travelled overnight from Surat reached the mandir at dawn.</li>
+<li class="sg-ex sg-ex--do"><span class="sg-mark sg-mark--do" role="img" aria-label="Right">✓</span> The devotees, tired from the journey, reached the mandir at dawn.</li>
 </ul>
 </li>
 <li><strong>No comma between two verbs that share one subject</strong>, unless it is needed for clarity. <strong>A comma between two clauses with different subjects</strong> joined by <em>and</em>, <em>but</em>, <em>or</em>, or <em>so</em>.<ul>
-<li>✅ She finished the translation and sent it to the editor.</li>
-<li>✅ She finished the translation, and the editor checked it the next day.</li>
+<li class="sg-ex sg-ex--do"><span class="sg-mark sg-mark--do" role="img" aria-label="Right">✓</span> She finished the translation and sent it to the editor.</li>
+<li class="sg-ex sg-ex--do"><span class="sg-mark sg-mark--do" role="img" aria-label="Right">✓</span> She finished the translation, and the editor checked it the next day.</li>
 </ul>
 </li>
 <li><strong>No comma splice.</strong> Two complete sentences are not joined by a comma alone. Use a full stop, a semicolon, or a conjunction.<ul>
-<li>❌ The assembly began at seven, the hall was already full.</li>
-<li>✅ The assembly began at seven; the hall was already full.</li>
+<li class="sg-ex sg-ex--dont"><span class="sg-mark sg-mark--dont" role="img" aria-label="Wrong">✗</span> The assembly began at seven, the hall was already full.</li>
+<li class="sg-ex sg-ex--do"><span class="sg-mark sg-mark--do" role="img" aria-label="Right">✓</span> The assembly began at seven; the hall was already full.</li>
 </ul>
 </li>
 <li><strong>Adjectives in a row.</strong> A comma separates adjectives only if <em>and</em> could stand between them.<ul>
-<li>✅ a long, difficult journey <em>(long and difficult)</em></li>
-<li>✅ a thick cotton cloth; an old stone mandir <em>(no comma – not “thick and cotton”)</em></li>
+<li class="sg-ex sg-ex--do"><span class="sg-mark sg-mark--do" role="img" aria-label="Right">✓</span> a long, difficult journey <em>(long and difficult)</em></li>
+<li class="sg-ex sg-ex--do"><span class="sg-mark sg-mark--do" role="img" aria-label="Right">✓</span> a thick cotton cloth; an old stone mandir <em>(no comma – not “thick and cotton”)</em></li>
 </ul>
 </li>
 <li><strong>No comma before a dash</strong>, and none in place of one.</li>
 <li><strong>No comma between <em>so</em> and <em>that</em></strong> (or in <em>it was only when … that</em>). A phrase inserted after <em>that</em> takes a comma on each side.<ul>
-<li>✅ The hall was so crowded that people stood outside.</li>
-<li>✅ It rained so heavily that, by evening, the roads were closed.</li>
+<li class="sg-ex sg-ex--do"><span class="sg-mark sg-mark--do" role="img" aria-label="Right">✓</span> The hall was so crowded that people stood outside.</li>
+<li class="sg-ex sg-ex--do"><span class="sg-mark sg-mark--do" role="img" aria-label="Right">✓</span> It rained so heavily that, by evening, the roads were closed.</li>
 </ul>
 </li>
 </ul>
 <h3 id="31072-after-an-opening-word-phrase-or-clause"><span class="sg-hnum">3.10.7.2</span> After an Opening Word, Phrase, or Clause<a class="headerlink" href="#31072-after-an-opening-word-phrase-or-clause" title="Anchor link to this section">¶</a></h3>
+<div class="admonition rule">
 <p>Put a comma after an opening phrase or clause:</p>
+</div>
 <ul>
 <li>After the assembly ended, the volunteers cleared the hall.</li>
 <li>If the train is late, then the programme will start at noon.</li>
@@ -3840,7 +3872,9 @@
 <li><strong>Opening <em>Thereupon</em>, <em>Thereafter</em>, and <em>Thus</em></strong> always take a comma: <em>Thereafter, the festival was held every year.</em> <em>Thus, the work was finished on time.</em> The one exception is a short lead-in to a displayed verse or quotation: <em>Thus the verse:</em></li>
 </ul>
 <h3 id="31073-words-of-address-and-asides"><span class="sg-hnum">3.10.7.3</span> Words of Address and Asides<a class="headerlink" href="#31073-words-of-address-and-asides" title="Anchor link to this section">¶</a></h3>
+<div class="admonition rule">
 <p>Set off a word of address with commas, including after <em>Yes</em> or <em>No</em> and before a closing <em>please</em>:</p>
+</div>
 <ul>
 <li>Yes, Swami, the books are ready.</li>
 <li>Could you sign here, please?</li>
@@ -3861,33 +3895,39 @@
 </ul>
 </li>
 <li><strong>An inserted phrase needs its comma on both sides.</strong><ul>
-<li>❌ The mandir, built in 1970 is the oldest in the city.</li>
-<li>✅ The mandir, built in 1970, is the oldest in the city.</li>
+<li class="sg-ex sg-ex--dont"><span class="sg-mark sg-mark--dont" role="img" aria-label="Wrong">✗</span> The mandir, built in 1970 is the oldest in the city.</li>
+<li class="sg-ex sg-ex--do"><span class="sg-mark sg-mark--do" role="img" aria-label="Right">✓</span> The mandir, built in 1970, is the oldest in the city.</li>
 </ul>
 </li>
 </ul>
 <p><strong>which / that.</strong> A non-defining clause takes <em>which</em>, never <em>that</em>: <em>The book, which he edited, sold well.</em> A defining clause may take <em>that</em> or <em>which</em> in British-ruled books: <em>The book that he edited</em> / <em>The book which he edited</em>. The strict split (<em>that</em> for defining, <em>which</em> for non-defining) applies to American-ruled books – see <a href="../american-english/">3.19 American-Ruled Books</a>.</p>
 <p>The same comma logic applies to <em>such as</em> – see <a href="#31061-restrictive-vs-nonrestrictive">3.10.6.1</a>.</p>
 <h3 id="31075-that-is"><span class="sg-hnum">3.10.7.5</span> <em>That Is</em><a class="headerlink" href="#31075-that-is" title="Anchor link to this section">¶</a></h3>
+<div class="admonition rule">
 <p>Spelled-out <em>that is</em> before an explanation takes a comma <strong>before and after</strong>:</p>
+</div>
 <ul>
 <li>The book has three parts, <strong>that is,</strong> the text, the translation, and the notes.</li>
 </ul>
 <p>The abbreviation <em>i.e.</em> takes a comma before it but <strong>none after</strong> – see <a href="../abbreviations/#3127-commas-with-ie-eg-and-etc">3.12.7</a>. The two forms differ on purpose; this is not an inconsistency.</p>
 <h2 id="3108-semicolons"><span class="sg-hnum">3.10.8</span> Semicolons<a class="headerlink" href="#3108-semicolons" title="Anchor link to this section">¶</a></h2>
 <p>A semicolon does two jobs in running prose:</p>
+<div class="admonition rule">
 <ul>
 <li><strong>It joins two complete clauses</strong> that are closely related: <em>The assembly began at seven; the hall was already full.</em></li>
 <li><strong>It separates items in a series that already contain commas:</strong> <em>The delegates came from Surat, Gujarat; Pune, Maharashtra; and Leicester, England.</em></li>
 </ul>
+</div>
 <p>It does not separate simple items (use commas), follow a fragment, or introduce an explanation or list (use a colon).</p>
 <ul>
-<li>❌ Three rituals are common; puja, arti, and havan.</li>
-<li>✅ Three rituals are common: puja, arti, and havan.</li>
+<li class="sg-ex sg-ex--dont"><span class="sg-mark sg-mark--dont" role="img" aria-label="Wrong">✗</span> Three rituals are common; puja, arti, and havan.</li>
+<li class="sg-ex sg-ex--do"><span class="sg-mark sg-mark--do" role="img" aria-label="Right">✓</span> Three rituals are common: puja, arti, and havan.</li>
 </ul>
 <p>For semicolons in vertical lists, see <a href="../lists/">3.13 Vertical Lists</a>.</p>
 <h2 id="3109-colons"><span class="sg-hnum">3.10.9</span> Colons<a class="headerlink" href="#3109-colons" title="Anchor link to this section">¶</a></h2>
+<div class="admonition rule">
 <p>A colon follows a <strong>complete clause</strong> and introduces:</p>
+</div>
 <ul>
 <li><strong>an explanation or expansion:</strong> <em>The decision was simple: the festival would go ahead.</em></li>
 <li><strong>a list:</strong> <em>Three rituals are common: puja, arti, and havan.</em></li>
@@ -3895,25 +3935,25 @@
 </ul>
 <p>Don’t put a colon between a verb or preposition and what follows it:</p>
 <ul>
-<li>❌ The festival includes: puja, arti, and havan.</li>
-<li>✅ The festival includes puja, arti, and havan.</li>
+<li class="sg-ex sg-ex--dont"><span class="sg-mark sg-mark--dont" role="img" aria-label="Wrong">✗</span> The festival includes: puja, arti, and havan.</li>
+<li class="sg-ex sg-ex--do"><span class="sg-mark sg-mark--do" role="img" aria-label="Right">✓</span> The festival includes puja, arti, and havan.</li>
 </ul>
 <p>See also <a href="#31063-no-colon-after-such-as">3.10.6.3 No Colon after <em>such as</em></a>.</p>
 <h2 id="31010-hyphens"><span class="sg-hnum">3.10.10</span> Hyphens<a class="headerlink" href="#31010-hyphens" title="Anchor link to this section">¶</a></h2>
 <ul>
 <li><strong>A compound modifier before its noun is hyphenated; after the noun, it is open.</strong><ul>
-<li>✅ a well-known scholar / ✅ the scholar was well known</li>
-<li>✅ a high-altitude valley / ✅ the valley lies at high altitude</li>
+<li class="sg-ex sg-ex--do"><span class="sg-mark sg-mark--do" role="img" aria-label="Right">✓</span> a well-known scholar / <span class="sg-mark sg-mark--do" role="img" aria-label="Right">✓</span> the scholar was well known</li>
+<li class="sg-ex sg-ex--do"><span class="sg-mark sg-mark--do" role="img" aria-label="Right">✓</span> a high-altitude valley / <span class="sg-mark sg-mark--do" role="img" aria-label="Right">✓</span> the valley lies at high altitude</li>
 </ul>
 </li>
 <li><strong>Never hyphenate after an <em>-ly</em> adverb.</strong><ul>
-<li>✅ a newly built mandir / ❌ a newly-built mandir</li>
-<li>✅ a carefully edited text / ❌ a carefully-edited text</li>
+<li class="sg-ex sg-ex--pair"><span class="sg-ex__half sg-ex__half--do"><span class="sg-mark sg-mark--do" role="img" aria-label="Right">✓</span> a newly built mandir /</span><span class="sg-ex__half sg-ex__half--dont"><span class="sg-mark sg-mark--dont" role="img" aria-label="Wrong">✗</span> a newly-built mandir</span></li>
+<li class="sg-ex sg-ex--pair"><span class="sg-ex__half sg-ex__half--do"><span class="sg-mark sg-mark--do" role="img" aria-label="Right">✓</span> a carefully edited text /</span><span class="sg-ex__half sg-ex__half--dont"><span class="sg-mark sg-mark--dont" role="img" aria-label="Wrong">✗</span> a carefully-edited text</span></li>
 </ul>
 </li>
 <li><strong>Adjectival ages are hyphenated throughout</strong>; the noun form is open.<ul>
-<li>✅ a 16-year-old student / ✅ the student is 16 years old</li>
-<li>✅ a 16-year-old / ❌ a 16 year old</li>
+<li class="sg-ex sg-ex--do"><span class="sg-mark sg-mark--do" role="img" aria-label="Right">✓</span> a 16-year-old student / <span class="sg-mark sg-mark--do" role="img" aria-label="Right">✓</span> the student is 16 years old</li>
+<li class="sg-ex sg-ex--pair"><span class="sg-ex__half sg-ex__half--do"><span class="sg-mark sg-mark--do" role="img" aria-label="Right">✓</span> a 16-year-old /</span><span class="sg-ex__half sg-ex__half--dont"><span class="sg-mark sg-mark--dont" role="img" aria-label="Wrong">✗</span> a 16 year old</span></li>
 </ul>
 </li>
 </ul>
@@ -3927,17 +3967,21 @@
 </ul>
 <p>Use an ellipsis, not brackets, to show words left out (<a href="#3104-ellipses">3.10.4</a>). Quoted matter itself is left as written; for checking quotations against the source, see <a href="../citations/#3151-when-to-cite">3.15.1 When to Cite</a>.</p>
 <h2 id="31012-question-marks-and-exclamation-marks"><span class="sg-hnum">3.10.12</span> Question Marks and Exclamation Marks<a class="headerlink" href="#31012-question-marks-and-exclamation-marks" title="Anchor link to this section">¶</a></h2>
+<div class="admonition rule">
 <ul>
 <li><strong>A direct question</strong> ends with a question mark: <em>“Is the hall ready?” she asked.</em></li>
 <li><strong>A reported (indirect) question</strong> ends with a full stop: <em>She asked whether the hall was ready.</em></li>
 <li><strong>A request or statement that contains an indirect question</strong> also ends with a full stop: <em>Please explain how the date was calculated.</em></li>
 <li><strong>Exclamation marks:</strong> use sparingly, mostly in speech. Never more than one, and never combined with a question mark (<code>?!</code>).</li>
 </ul>
+</div>
 <h2 id="31013-ampersands-and-slashes"><span class="sg-hnum">3.10.13</span> Ampersands and Slashes<a class="headerlink" href="#31013-ampersands-and-slashes" title="Anchor link to this section">¶</a></h2>
+<div class="admonition rule">
 <ul>
 <li><strong>Ampersand (&amp;):</strong> spell out <em>and</em> in prose. Keep <em>&amp;</em> only where it is part of an official name.</li>
 <li><strong>Slash (/):</strong> avoid in running prose. Recast <em>and/or</em> and <em>he/she</em>: <em>the volunteer or the coordinator, or both</em>; <em>each volunteer brought their own book</em>. Slashes are fine in tables, URLs, and fractions.</li>
 </ul>
+</div>
 <h2 id="31014-see-also"><span class="sg-hnum">3.10.14</span> See Also<a class="headerlink" href="#31014-see-also" title="Anchor link to this section">¶</a></h2>
 <ul>
 <li><a href="../quotation-marks/">3.9 Quotation Marks</a> – glosses, translations, and mottoes.</li>
@@ -3971,7 +4015,7 @@
     <span class="md-icon" title="Last update">
       <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M21 13.1c-.1 0-.3.1-.4.2l-1 1 2.1 2.1 1-1c.2-.2.2-.6 0-.8l-1.3-1.3c-.1-.1-.2-.2-.4-.2m-1.9 1.8-6.1 6V23h2.1l6.1-6.1zM12.5 7v5.2l4 2.4-1 1L11 13V7zM11 21.9c-5.1-.5-9-4.8-9-9.9C2 6.5 6.5 2 12 2c5.3 0 9.6 4.1 10 9.3-.3-.1-.6-.2-1-.2s-.7.1-1 .2C19.6 7.2 16.2 4 12 4c-4.4 0-8 3.6-8 8 0 4.1 3.1 7.5 7.1 7.9l-.1.2z"></path></svg>
     </span>
-    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-timeago" title="December 16, 2026 15:36:47 UTC"><span class="timeago" datetime="2026-12-16T15:36:47+00:00" locale="en"></span></span><span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-iso_date" title="December 16, 2026 15:36:47 UTC">2026-12-16</span>
+    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-timeago" title="December 16, 2026 17:58:37 UTC"><span class="timeago" datetime="2026-12-16T17:58:37+00:00" locale="en"></span></span><span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-iso_date" title="December 16, 2026 17:58:37 UTC">2026-12-16</span>
   </span>
 
     
