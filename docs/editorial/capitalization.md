@@ -1,23 +1,35 @@
 ﻿# 3.3 Capitalization
 
-*Last reviewed by the SAP DTP team: 2026-12-13.*
+*Last reviewed by the SAP DTP team: 13 December 2026.*
 
 Capitalization rules for SAP English publications.
 
 ## Quick Decision
 
-```mermaid
-flowchart TD
-    A[Term to capitalize?] --> B{Proper noun?<br/>name, place, festival,<br/>organization, text}
-    B -->|Yes| C[Capitalize]
-    B -->|No| D{Doctrinal designation?<br/>e.g. Brahmaswarup Sadhu}
-    D -->|Yes| E[See 3.5<br/>Doctrinal Titles]
-    D -->|No| F{Title or heading?}
-    F -->|Yes| G[Title Case –<br/>see 3.4]
-    F -->|No| H{Generic common noun?<br/>sadhu, mandir, scripture}
-    H -->|Yes| I[Lowercase]
-    H -->|No| J[Check exceptions:<br/>Earth, Yoga, Satsang,<br/>Sampradaya, terms of address]
-```
+Ask these in order, and stop at the first yes:
+
+| Question | If yes |
+|---|---|
+| Is it a proper noun – a name, place, festival, organization, or text? | Capitalize. |
+| Is it a doctrinal designation, such as *Brahmaswarup Sadhu*? | See [3.5 Doctrinal Titles](doctrinal-titles.md). |
+| Is it a title or heading? | Title case – see [3.4](title-case.md). |
+| Is it a generic common noun, such as *sadhu*, *mandir*, *scripture*? | Lowercase. |
+| None of these | Check the exceptions: Earth, Yoga, Satsang, Sampradaya, terms of address. |
+
+??? abstract "Show as a flowchart"
+
+    ```mermaid
+    flowchart TD
+        A[Term to capitalize?] --> B{Proper noun?<br/>name, place, festival,<br/>organization, text}
+        B -->|Yes| C[Capitalize]
+        B -->|No| D{Doctrinal designation?<br/>e.g. Brahmaswarup Sadhu}
+        D -->|Yes| E[See 3.5<br/>Doctrinal Titles]
+        D -->|No| F{Title or heading?}
+        F -->|Yes| G[Title Case –<br/>see 3.4]
+        F -->|No| H{Generic common noun?<br/>sadhu, mandir, scripture}
+        H -->|Yes| I[Lowercase]
+        H -->|No| J[Check exceptions:<br/>Earth, Yoga, Satsang,<br/>Sampradaya, terms of address]
+    ```
 
 Follow this for the common case. The rules below cover the full set of edge cases.
 

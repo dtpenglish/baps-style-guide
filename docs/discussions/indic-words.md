@@ -1,6 +1,6 @@
 ﻿# 10.5 Indic Words
 
-*Last reviewed by the SAP DTP team: 2026-12-13.*
+*Last reviewed by the SAP DTP team: 13 December 2026.*
 
 The team's decisions on plurals, currency, and units of measure; all three questions are resolved.
 

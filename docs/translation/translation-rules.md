@@ -1,6 +1,6 @@
 ﻿# 2.2 Translation Rules
 
-*Last reviewed by the SAP DTP team: 2026-12-13.*
+*Last reviewed by the SAP DTP team: 13 December 2026.*
 
 The rules below apply to all SAP English publications.
 

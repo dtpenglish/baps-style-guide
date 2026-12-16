@@ -1,6 +1,6 @@
 ﻿# 3.6 Italics
 
-*Last reviewed by the SAP DTP team: 2026-12-13.*
+*Last reviewed by the SAP DTP team: 13 December 2026.*
 
 How we set italics for non-English terms in SAP English publications.
 
@@ -8,16 +8,27 @@ For when to translate vs transliterate vs anglicize, see [Translation Rules](../
 
 ## Quick Decision
 
-```mermaid
-flowchart TD
-    A[Term to format] --> B{In the OED?}
-    B -->|Yes| C[Roman, no italic]
-    B -->|No| D{Personal name,<br/>place name,<br/>or festival?}
-    D -->|Yes| E[Roman, capitalized,<br/>no italic]
-    D -->|No| F{Tithi name?}
-    F -->|Yes| G[Roman, capitalized,<br/>no italic – exception]
-    F -->|No| H[Italic, lowercase]
-```
+Ask these in order, and stop at the first yes:
+
+| Question | If yes |
+|---|---|
+| Is it in the OED? | Roman, no italic. |
+| Is it a personal name, place name, or festival? | Roman, capitalized, no italic. |
+| Is it a tithi name? | Roman, capitalized, no italic – an exception. |
+| None of these | Italic, lowercase. |
+
+??? abstract "Show as a flowchart"
+
+    ```mermaid
+    flowchart TD
+        A[Term to format] --> B{In the OED?}
+        B -->|Yes| C[Roman, no italic]
+        B -->|No| D{Personal name,<br/>place name,<br/>or festival?}
+        D -->|Yes| E[Roman, capitalized,<br/>no italic]
+        D -->|No| F{Tithi name?}
+        F -->|Yes| G[Roman, capitalized,<br/>no italic – exception]
+        F -->|No| H[Italic, lowercase]
+    ```
 
 Follow this for the common case. The rules below cover edge cases (multiword phrases, titles of works, English emphasis, verses).
 

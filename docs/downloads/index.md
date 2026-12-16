@@ -1,6 +1,6 @@
 ﻿# Downloads
 
-*Last reviewed by the SAP DTP team: 2026-05-13.*
+*Last reviewed by the SAP DTP team: 13 May 2026.*
 
 Files for the BAPS DTP team – JSX scripts, InDesign templates, glossary downloads, and other working files. Click a link to download.
 

@@ -1,6 +1,6 @@
 ﻿# 3.1 Editorial
 
-*Last reviewed by the SAP DTP team: 2026-12-13.*
+*Last reviewed by the SAP DTP team: 13 December 2026.*
 
 Conventions for prose across BAPS publications – how we sound on the page, how we capitalize, how we punctuate, what we italicize, and how we form plurals.
 

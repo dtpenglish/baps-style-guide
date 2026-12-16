@@ -1,6 +1,6 @@
 ﻿# 10.4 Shastras
 
-*Last reviewed by the SAP DTP team: 2026-05-17.*
+*Last reviewed by the SAP DTP team: 17 May 2026.*
 
 Questions on naming, citing, and formatting our scriptural texts – all now decided.
 

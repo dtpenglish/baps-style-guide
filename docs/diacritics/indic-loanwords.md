@@ -1,6 +1,6 @@
 # 5.6 Indic Loanwords in the OED
 
-*Last reviewed by the SAP DTP team: 2026-12-15.*
+*Last reviewed by the SAP DTP team: 15 December 2026.*
 
 Words of Indian origin that are entries in the *Oxford English Dictionary* – 781 words, with their other spellings, meaning, source language, first recorded use in English, and SAP's treatment where it has been decided.
 

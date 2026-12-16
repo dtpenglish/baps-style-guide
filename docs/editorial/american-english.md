@@ -1,6 +1,6 @@
 # 3.19 American-Ruled Books
 
-*Last reviewed by the SAP DTP team: 2026-12-13.*
+*Last reviewed by the SAP DTP team: 13 December 2026.*
 
 Most SAP publications use British English (see [3.1.3 British vs American English](index.md#313-british-vs-american-english)). A book may instead be ruled American – usually when the author writes in American English for an American readership. This chapter lists **only the points where an American-ruled book departs from the British rules**. Everything not listed here applies unchanged, including the doctrinal, Indic-term, and shastra rules.
 

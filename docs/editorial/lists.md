@@ -1,6 +1,6 @@
 ﻿# 3.13 Vertical Lists
 
-*Last reviewed by the SAP DTP team: 2026-12-13.*
+*Last reviewed by the SAP DTP team: 13 December 2026.*
 
 Conventions for bulleted, numbered, and lettered lists in SAP English publications.
 

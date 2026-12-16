@@ -1,6 +1,6 @@
 ﻿# 10.2 Sanstha & Mandirs
 
-*Last reviewed by the SAP DTP team: 2026-12-13.*
+*Last reviewed by the SAP DTP team: 13 December 2026.*
 
 Questions on naming the Sanstha as a whole, and naming individual mandirs. Both are now decided.
 

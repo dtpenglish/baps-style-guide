@@ -1,6 +1,6 @@
 ﻿# 10.7 Base Style Manual
 
-*Last reviewed by the SAP DTP team: 2026-05-13.*
+*Last reviewed by the SAP DTP team: 13 May 2026.*
 
 !!! success "Resolved – 13 December 2026"
     SAP has adopted the **Chicago Manual of Style, 18th edition, with British spelling** as its base manual. See [3.1.4 Base Style Manual](../editorial/index.md#314-base-style-manual); every point where SAP differs from CMS is listed in [3.16 Departures from CMS](../editorial/departures-from-cms.md). The discussion below is kept as the record.

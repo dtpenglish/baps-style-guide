@@ -1,6 +1,6 @@
 ﻿# 3.2 Tone & Voice
 
-*Last reviewed by the SAP DTP team: 2026-12-13.*
+*Last reviewed by the SAP DTP team: 13 December 2026.*
 
 How SAP prose should sound: the principles behind every edit, sentence-level guidance, recurring usage choices, and the tone expected in each kind of publication. Grammar is covered in [3.17 Grammar & Usage](grammar-usage.md) and spelling in [3.18 Spelling](spelling.md).
 

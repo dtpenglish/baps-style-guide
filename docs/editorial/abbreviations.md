@@ -1,6 +1,6 @@
 ﻿# 3.12 Abbreviations and Acronyms
 
-*Last reviewed by the SAP DTP team: 2026-12-13.*
+*Last reviewed by the SAP DTP team: 13 December 2026.*
 
 When abbreviations take periods, when they don't, how plurals work, and the conventions for *i.e.* / *e.g.* / *etc.*
 

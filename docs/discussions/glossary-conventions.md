@@ -1,6 +1,6 @@
 # 10.8 Glossary Conventions
 
-*Last reviewed by the SAP DTP team: 2026-12-13.*
+*Last reviewed by the SAP DTP team: 13 December 2026.*
 
 Questions – all now decided – on how glossary entries are structured and set: the fields each record holds, cross-references, punctuation, headword styling, and a book's own back-matter glossary.
 

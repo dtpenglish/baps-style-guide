@@ -1,6 +1,6 @@
 # 3.18 Spelling
 
-*Last reviewed by the SAP DTP team: 2026-12-13.*
+*Last reviewed by the SAP DTP team: 13 December 2026.*
 
 SAP publications use British spelling with Oxford *-ize* – see [3.1.4 Base Style Manual](index.md#314-base-style-manual). This chapter sets out the forms. Spellings of Indic words are in [5.5 Spelling Variants](../diacritics/spelling-variants.md); books ruled American follow [3.19 American-Ruled Books](american-english.md).
 

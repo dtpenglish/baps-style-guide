@@ -1,6 +1,6 @@
 ﻿# 5.4 Glossary Reference
 
-*Last reviewed by the SAP DTP team: 2026-12-13.*
+*Last reviewed by the SAP DTP team: 13 December 2026.*
 
 The BAPS glossary is **AksharKosh**, an online database of the Sanskrit, Gujarati, and Hindi terms used across BAPS publications. For each term it records:
 

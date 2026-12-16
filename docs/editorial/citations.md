@@ -1,6 +1,6 @@
 # 3.15 Citations & References
 
-*Last reviewed by the SAP DTP team: 2026-12-13.*
+*Last reviewed by the SAP DTP team: 13 December 2026.*
 
 How to cite books, articles, websites, scriptures, and other sources in SAP English publications. SAP follows the **Chicago Manual of Style (CMS), Notes–Bibliography (NB) system** – the convention used in history, religion, and other humanities disciplines – adapted to British English, with **BAPS-specific departures for Hindu shastra citations** (see [3.15.7](#3157-hindu-shastra-citations)).
 

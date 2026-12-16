@@ -1,6 +1,6 @@
 ﻿# 11 Common Editorial Pitfalls
 
-*Last reviewed by the SAP DTP team: 2026-12-13.*
+*Last reviewed by the SAP DTP team: 13 December 2026.*
 
 A curated, evidence-based list of errors and patterns SAP editors **recurrently fix** in BAPS English manuscripts. This is **not** a general grammar guide – for SAP's own short grammar rules see [3.17 Grammar & Usage](../editorial/grammar-usage.md); for everything else see [Garner's Modern English Usage](https://www.oup.com/), [Fowler's Modern English Usage](https://global.oup.com/academic/), or the [Chicago Manual of Style ch. 5](https://www.chicagomanualofstyle.org/) for those questions. This page documents only the patterns specific to:
 

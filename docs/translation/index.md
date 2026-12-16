@@ -1,6 +1,6 @@
 ﻿# 2.1 Translation & Transliteration
 
-*Last reviewed by the SAP DTP team: 2026-12-13.*
+*Last reviewed by the SAP DTP team: 13 December 2026.*
 
 Rules for translating from Gujarati, Sanskrit, or Hindi into English – and for deciding what to translate, what to transliterate, and what to leave anglicized.
 

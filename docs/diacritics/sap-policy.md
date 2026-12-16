@@ -1,6 +1,6 @@
 ﻿# 5.2 SAP Diacritics Policy
 
-*Last reviewed by the SAP DTP team: 2026-12-13.*
+*Last reviewed by the SAP DTP team: 13 December 2026.*
 
 The diacritics policy for **publications for the general reader**.
 

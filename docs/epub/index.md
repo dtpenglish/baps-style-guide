@@ -1,6 +1,6 @@
 ﻿# 7.1 EPUB Accessibility
 
-*Last reviewed by the SAP DTP team: 2026-05-13.*
+*Last reviewed by the SAP DTP team: 13 May 2026.*
 
 Standards for producing accessible EPUBs from our InDesign source files. Accessibility is editorial, not technical: alt text is writing, reading order is structure, and both belong in the production conversation from the start.
 

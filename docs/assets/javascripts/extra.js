@@ -146,3 +146,128 @@
     init();
   }
 })();
+
+/* ---------------------------------------------------------------
+   'Go to section' box in the header, and 'Updated in 1.xx' marks.
+   Both read assets/sections.json, written at build time by
+   hooks/heading_numbers.py. Off on the print page, so neither
+   reaches the PDF.
+   --------------------------------------------------------------- */
+
+(function () {
+  if (document.getElementById("print-site-page") || /\/print_page\/?$/.test(location.pathname)) return;
+
+  var cfgEl = document.getElementById("__config");
+  var base = ".";
+  try { base = JSON.parse(cfgEl.textContent).base || "."; } catch (e) {}
+  var root = new URL(base.replace(/\/?$/, "/"), location.href);
+
+  var dataPromise = null;
+  function data() {
+    if (!dataPromise) {
+      dataPromise = fetch(new URL("assets/sections.json", root))
+        .then(function (r) { return r.ok ? r.json() : { sections: [], updated: {} }; })
+        .catch(function () { return { sections: [], updated: {} }; });
+    }
+    return dataPromise;
+  }
+
+  /* --- Go to section ------------------------------------------- */
+  function goto() {
+    var search = document.querySelector(".md-header__inner .md-search");
+    if (!search || document.querySelector(".sg-goto")) return;
+
+    var form = document.createElement("form");
+    form.className = "sg-goto";
+    form.setAttribute("role", "search");
+    form.innerHTML =
+      '<input type="text" inputmode="decimal" autocomplete="off" spellcheck="false" ' +
+      'list="sg-goto-list" placeholder="Go to 3.5.1" aria-label="Go to a section by its number" ' +
+      'title="Type a section number, such as 3.5.1.3, and press Enter">' +
+      '<datalist id="sg-goto-list"></datalist>';
+    search.parentNode.insertBefore(form, search);
+    var input = form.querySelector("input");
+    var list = form.querySelector("datalist");
+
+    var filled = false;
+    function fill() {
+      if (filled) return;
+      filled = true;
+      data().then(function (d) {
+        var frag = document.createDocumentFragment();
+        d.sections.forEach(function (s) {
+          var o = document.createElement("option");
+          o.value = s.n;
+          o.label = s.n + " " + s.t;
+          o.textContent = s.t;
+          frag.appendChild(o);
+        });
+        list.appendChild(frag);
+      });
+    }
+    input.addEventListener("focus", fill);
+
+    function fail(msg) {
+      input.value = "";
+      input.placeholder = msg;
+      form.classList.add("sg-goto--miss");
+      setTimeout(function () {
+        form.classList.remove("sg-goto--miss");
+        input.placeholder = "Go to 3.5.1";
+      }, 1800);
+    }
+
+    form.addEventListener("submit", function (e) {
+      e.preventDefault();
+      var m = input.value.match(/\d+(?:\.\d+)*/);
+      if (!m) return fail("Type a number");
+      data().then(function (d) {
+        var byNum = {};
+        d.sections.forEach(function (s) { byNum[s.n] = s; });
+        var n = m[0];
+        while (n && !byNum[n]) n = n.replace(/\.?\d+$/, "");   // fall back to the parent section
+        if (!n) return fail("No section " + m[0]);
+        location.href = new URL(byNum[n].u, root).href;
+      });
+    });
+
+    // '.' or Ctrl+G from anywhere (not while typing) focuses the box
+    document.addEventListener("keydown", function (e) {
+      var t = e.target;
+      if (t && (t.isContentEditable || /^(INPUT|TEXTAREA|SELECT)$/.test(t.tagName))) return;
+      if ((e.key === "g" && (e.ctrlKey || e.metaKey)) || (e.key === "." && !e.ctrlKey && !e.metaKey && !e.altKey)) {
+        e.preventDefault();
+        input.focus();
+      }
+    });
+  }
+
+  /* --- Updated in 1.xx ----------------------------------------- */
+  function marks() {
+    var article = document.querySelector("article.md-content__inner");
+    if (!article) return;
+    var page = decodeURI(location.pathname).slice(decodeURI(root.pathname).length).replace(/index\.html$/, "");
+    data().then(function (d) {
+      (d.updated[page] || []).forEach(function (u) {
+        var h = u.id ? document.getElementById(u.id) : article.querySelector("h1");
+        if (!h || h.querySelector(".sg-updated")) return;
+        var a = document.createElement("a");
+        a.className = "sg-updated";
+        a.href = new URL("changelog/#" + u.c, root).href;
+        a.textContent = "Updated in " + u.v;
+        var p = u.d.split("-");
+        var months = ["January","February","March","April","May","June","July","August","September","October","November","December"];
+        a.title = "Changed in version " + u.v + ", " + (+p[2]) + " " + months[+p[1] - 1] + " " + p[0] + " – see the changelog";
+        var link = h.querySelector(".headerlink");
+        h.insertBefore(a, link);
+      });
+    });
+  }
+
+  function init() { goto(); marks(); }
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", init);
+  } else {
+    init();
+  }
+})();

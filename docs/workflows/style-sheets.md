@@ -1,6 +1,6 @@
 # 9.5 Book Style Sheets
 
-*Last reviewed by the SAP DTP team: 2026-12-13.*
+*Last reviewed by the SAP DTP team: 13 December 2026.*
 
 How to record the editorial decisions that belong to one book, and how a book's sheet relates to this guide.
 

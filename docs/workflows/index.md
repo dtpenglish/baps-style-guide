@@ -1,6 +1,6 @@
 ﻿# 9.1 Workflows
 
-*Last reviewed by the SAP DTP team: 2026-12-13.*
+*Last reviewed by the SAP DTP team: 13 December 2026.*
 
 Production conventions that span across publications and tools – versioning, naming, and handoff patterns.
 

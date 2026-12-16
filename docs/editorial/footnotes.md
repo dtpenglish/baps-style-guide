@@ -1,6 +1,6 @@
 ﻿# 3.11 Footnotes
 
-*Last reviewed by the SAP DTP team: 2026-12-13.*
+*Last reviewed by the SAP DTP team: 13 December 2026.*
 
 Where to place the footnote superscript relative to surrounding punctuation, and how to handle the edge cases (quoted material, dashes).
 

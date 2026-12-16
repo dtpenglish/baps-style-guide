@@ -1,6 +1,6 @@
 # 3.17 Grammar & Usage
 
-*Last reviewed by the SAP DTP team: 2026-12-13.*
+*Last reviewed by the SAP DTP team: 13 December 2026.*
 
 Short grammar and usage rules that SAP editors apply in every manuscript. Where this chapter is silent, follow CMS (chapter 5), Garner's *Modern English Usage*, or Fowler. Patterns that recur in BAPS manuscripts – Indian-English usages, Gujarati-translation calques, and devotional-register problems – are collected separately in [11 Common Editorial Pitfalls](../pitfalls/index.md).
 

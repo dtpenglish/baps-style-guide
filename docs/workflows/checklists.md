@@ -1,6 +1,6 @@
 # 9.4 Editing & Prepress Checklists
 
-*Last reviewed by the SAP DTP team: 2026-12-13.*
+*Last reviewed by the SAP DTP team: 13 December 2026.*
 
 Two checklists for working through a publication: one for the **edited text**, one for the **laid-out pages** before they go to press or to EPUB. Each item links to the rule it checks. Tick the boxes as you go – the ticks are not saved, so for a paper copy use the [printable PDF](../downloads/files/sap-checklists.pdf).
 

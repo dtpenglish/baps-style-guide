@@ -1,6 +1,6 @@
 ﻿# 10.3 Gurus & Honorifics
 
-*Last reviewed by the SAP DTP team: 2026-12-13.*
+*Last reviewed by the SAP DTP team: 13 December 2026.*
 
 Questions on naming and addressing Bhagwan Swaminarayan, Aksharbrahma Gunatitanand Swami, the gurus of the BAPS *parampara*, and the sadhus, and points of [3.5 Doctrinal Titles & Reverential Capitalization](../editorial/doctrinal-titles.md) reviewed by the Editorial Team. Most were decided on 15 December 2026; each section says what was decided, where the rule now lives, and what is still open.
 

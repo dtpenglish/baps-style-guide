@@ -1,6 +1,6 @@
 ﻿# 9.3 File Naming
 
-*Last reviewed by the SAP DTP team: 2026-05-13.*
+*Last reviewed by the SAP DTP team: 13 May 2026.*
 
 How we name files, folders, and revisions across the DTP workflow.
 

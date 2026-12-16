@@ -343,7 +343,7 @@ def main():
     live_url = (site_url.group(1).rstrip("/") if site_url else "") + "/diacritics/indic-loanwords/"
     page = PAGE.format(
         live_url=live_url,
-        date=datetime.date.today().isoformat(),
+        date=f"{datetime.date.today().day} {datetime.date.today():%B %Y}",   # day month year (3.8.6)
         count=len(entries),
         rows="\n".join(row_html(e) for e in entries),
     )

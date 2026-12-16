@@ -1,6 +1,6 @@
 ﻿# 5.3 The Macron-Only Convention
 
-*Last reviewed by the SAP DTP team: 2026-05-13.*
+*Last reviewed by the SAP DTP team: 13 May 2026.*
 
 !!! info "Scope"
     The macron-only convention applies in **two contexts**:

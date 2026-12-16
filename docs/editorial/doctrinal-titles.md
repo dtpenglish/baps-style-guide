@@ -1,6 +1,6 @@
 ﻿# 3.5 Doctrinal Titles & Reverential Capitalization
 
-*Last reviewed by the SAP DTP team: 2026-12-13.*
+*Last reviewed by the SAP DTP team: 13 December 2026.*
 
 How to capitalize adjective + noun phrases in BAPS English publications, especially the doctrinally loaded combinations like **Brahmaswarup Sadhu**, **Akshar-Purushottam Darshan**, and **Pragat Brahmaswarup Mahant Swami Maharaj**.
 

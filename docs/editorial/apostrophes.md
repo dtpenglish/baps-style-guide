@@ -1,6 +1,6 @@
 ﻿# 3.14 Apostrophes and Possessives
 
-*Last reviewed by the SAP DTP team: 2026-05-13.*
+*Last reviewed by the SAP DTP team: 13 May 2026.*
 
 Forming the possessive of singular and plural nouns, plurals of letters and abbreviations, and the apostrophe-of-omission in years.
 

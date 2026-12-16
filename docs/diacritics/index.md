@@ -1,6 +1,6 @@
 ﻿# 5.1 Diacritics & Transliteration
 
-*Last reviewed by the SAP DTP team: 2026-12-13.*
+*Last reviewed by the SAP DTP team: 13 December 2026.*
 
 How we render Sanskrit, Gujarati, and Hindi terms in Roman script across BAPS publications.
 
@@ -14,21 +14,6 @@ How we render Sanskrit, Gujarati, and Hindi terms in Roman script across BAPS pu
 
 ## Quick Decision
 
-```mermaid
-flowchart TD
-    A[Where is the term appearing?] --> X{Brahmā – the deity<br/>of creation?}
-    X -->|Yes| Y[Keep the macron: Brahmā<br/>SAP Policy §5.2.3]
-    X -->|No| B{Personal name,<br/>place name, or<br/>title of a work?}
-    B -->|Yes| C[No diacritics<br/>SAP Policy §5.2.2]
-    B -->|No| D{Prose context?<br/>heading, body, caption,<br/>footnote, legend}
-    D -->|Yes| E[No diacritics<br/>SAP Policy]
-    D -->|No| F{Bhajan, shloka, pada,<br/>or scripture verse?}
-    F -->|Yes| G[Macron-only<br/>long a → ā]
-    F -->|No| H[Editorial reference?<br/>illustrating a term<br/>→ Macron-only]
-```
-
-The same decision as a table:
-
 | Context | Form | Source |
 |---|---|---|
 | *Brahmā*, the deity of creation, in prose and headings | Macron kept – distinguishes it from *Brahma* (Aksharbrahma) | SAP Policy §5.2.3 |
@@ -38,6 +23,21 @@ The same decision as a table:
 | Personal name, place name, title of a work | No diacritics, even in verses (only exception: *Brahmā*) | SAP Policy §5.2.2 |
 | Bhajan / *shloka* / *pada* / scripture-verse transliteration | Macron-only (BAPS in-house default); other systems by project decision | Macron-Only Convention |
 | Editorial reference on this site (when discussing a term) | Long *a* marked **ā** – when illustrating the form | Macron-Only Convention |
+
+??? abstract "Show as a flowchart"
+
+    ```mermaid
+    flowchart TD
+        A[Where is the term appearing?] --> X{Brahmā – the deity<br/>of creation?}
+        X -->|Yes| Y[Keep the macron: Brahmā<br/>SAP Policy §5.2.3]
+        X -->|No| B{Personal name,<br/>place name, or<br/>title of a work?}
+        B -->|Yes| C[No diacritics<br/>SAP Policy §5.2.2]
+        B -->|No| D{Prose context?<br/>heading, body, caption,<br/>footnote, legend}
+        D -->|Yes| E[No diacritics<br/>SAP Policy]
+        D -->|No| F{Bhajan, shloka, pada,<br/>or scripture verse?}
+        F -->|Yes| G[Macron-only<br/>long a → ā]
+        F -->|No| H[Editorial reference?<br/>illustrating a term<br/>→ Macron-only]
+    ```
 
 The detail lives on the two policy pages.
 

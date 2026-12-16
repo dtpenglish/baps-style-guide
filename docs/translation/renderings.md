@@ -1,6 +1,6 @@
 # 2.3 Preferred Renderings
 
-*Last reviewed by the SAP DTP team: 2026-12-13.*
+*Last reviewed by the SAP DTP team: 13 December 2026.*
 
 The preferred English for Gujarati terms that recur in translation, and the distinctions a translation must keep.
 

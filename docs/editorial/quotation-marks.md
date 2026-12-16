@@ -1,6 +1,6 @@
 ﻿# 3.9 Quotation Marks
 
-*Last reviewed by the SAP DTP team: 2026-12-13.*
+*Last reviewed by the SAP DTP team: 13 December 2026.*
 
 How to present an Indic term alongside its English translation.
 

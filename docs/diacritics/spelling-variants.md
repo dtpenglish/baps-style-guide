@@ -1,6 +1,6 @@
 # 5.5 Spelling Variants
 
-*Last reviewed by the SAP DTP team: 2026-12-13.*
+*Last reviewed by the SAP DTP team: 13 December 2026.*
 
 The accepted plain-Roman spellings of common Indic words and names, and the variants to avoid. A working guide, updated as decisions are made.
 

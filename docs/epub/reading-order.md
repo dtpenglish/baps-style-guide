@@ -1,6 +1,6 @@
 ﻿# 7.3 Reading Order
 
-*Last reviewed by the SAP DTP team: 2026-05-13.*
+*Last reviewed by the SAP DTP team: 13 May 2026.*
 
 Reading order is the sequence in which a screen reader narrates the content of a page. In a print book, the reader's eye establishes order through layout convention; in an EPUB, **we** have to declare it explicitly.
 

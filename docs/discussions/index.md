@@ -1,6 +1,6 @@
 ﻿# 10.1 Open Discussions
 
-*Last reviewed by the SAP DTP team: 2026-12-13.*
+*Last reviewed by the SAP DTP team: 13 December 2026.*
 
 A live record of conventions the team has not yet settled. Each page below preserves the open questions, with room for the team to record decisions as they're made. Every open point in the guide – here and in other chapters – is listed on one page at [Undecided Points](../undecided-points.md).
 

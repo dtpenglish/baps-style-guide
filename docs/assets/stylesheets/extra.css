@@ -32,6 +32,14 @@
   position: relative;
 }
 
+/* That position makes the theme's z-index on the tab bar take effect,
+   which lays the tabs over the search results. While search is open,
+   lift the search box and its results above the tabs. */
+[data-md-toggle="search"]:checked ~ .md-header .md-search {
+  position: relative;
+  z-index: 6;
+}
+
 .md-tabs__scroll-arrow {
   position: absolute;
   top: 0;
@@ -485,3 +493,46 @@
   font-variant-numeric: tabular-nums;
 }
 [data-md-color-scheme="slate"] .md-typeset .sg-hnum { color: var(--md-accent-fg-color); }
+
+/* ---------------------------------------------------------------
+   'Go to section' box in the header (extra.js)
+   --------------------------------------------------------------- */
+.sg-goto { margin: 0 0.4rem 0 0.8rem; flex-shrink: 0; }
+.sg-goto input {
+  width: 6.6rem;
+  height: 1.8rem;
+  padding: 0 0.6rem;
+  border: 0;
+  border-radius: 0.1rem;
+  font: inherit;
+  font-size: 0.75rem;
+  color: var(--md-primary-bg-color);
+  background: var(--md-default-fg-color--lightest);
+  background: rgba(0, 0, 0, 0.26);
+  transition: width 200ms, background 200ms;
+}
+.sg-goto input::placeholder { color: var(--md-primary-bg-color--light); }
+.sg-goto input:focus { outline: none; width: 9rem; background: rgba(0, 0, 0, 0.4); }
+.sg-goto--miss input::placeholder { color: #ffcc80; }
+.sg-goto input::-webkit-calendar-picker-indicator { display: none !important; }
+@media screen and (max-width: 59.984375em) { .sg-goto { display: none; } }
+
+/* ---------------------------------------------------------------
+   'Updated in 1.xx' mark beside a recently changed heading (extra.js)
+   --------------------------------------------------------------- */
+.md-typeset .sg-updated {
+  display: inline-block;
+  margin-left: 0.6em;
+  padding: 0.1em 0.55em;
+  border-radius: 1em;
+  vertical-align: 0.2em;
+  font-size: 0.55rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  line-height: 1.5;
+  white-space: nowrap;
+  color: #4a3800;
+  background: #ffe082;
+}
+.md-typeset .sg-updated:hover { color: #000; background: var(--md-accent-fg-color); }
+@media print { .sg-goto, .md-typeset .sg-updated { display: none !important; } }

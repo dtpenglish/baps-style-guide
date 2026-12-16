@@ -1,6 +1,6 @@
 ﻿# 4 Tithis
 
-*Last reviewed by the SAP DTP team: 2026-12-13.*
+*Last reviewed by the SAP DTP team: 13 December 2026.*
 
 How to write the names of the days of the lunar fortnight in BAPS English publications.
 

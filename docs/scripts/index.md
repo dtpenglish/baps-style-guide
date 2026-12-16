@@ -1,6 +1,6 @@
 ﻿# 8.1 Scripts & Tools
 
-*Last reviewed by the SAP DTP team: 2026-05-13.*
+*Last reviewed by the SAP DTP team: 13 May 2026.*
 
 Reference for the JSX scripts and automation tools used by the BAPS DTP team.
 

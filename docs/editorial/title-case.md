@@ -1,6 +1,6 @@
 ﻿# 3.4 Title Case in Detail
 
-*Last reviewed by the SAP DTP team: 2026-12-13.*
+*Last reviewed by the SAP DTP team: 13 December 2026.*
 
 The basic rule for titles of works, and how titles are set in prose, lives at [3.3.1.3](capitalization.md#3313-titles-of-works). The sections below cover the specific cases that recur in book titles, chapter labels, subheadings, captions, and the headings on this site.
 

@@ -1,6 +1,6 @@
 ﻿# 6.2 Paragraph Styles
 
-*Last reviewed by the SAP DTP team: 2026-05-13.*
+*Last reviewed by the SAP DTP team: 13 May 2026.*
 
 !!! info "Draft page"
     Document the paragraph-style hierarchies used in our standard publication templates. Add screenshots from the Paragraph Styles panel where helpful.

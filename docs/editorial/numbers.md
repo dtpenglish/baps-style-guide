@@ -1,6 +1,6 @@
 ﻿# 3.8 Numbers
 
-*Last reviewed by the SAP DTP team: 2026-12-13.*
+*Last reviewed by the SAP DTP team: 13 December 2026.*
 
 When to spell out numbers in words and when to use numerals; how to write dates, units of measure, and currency.
 

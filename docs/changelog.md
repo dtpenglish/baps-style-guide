@@ -5,6 +5,21 @@ The format follows [Keep a Changelog](https://keepachangelog.com/). Versions are
 
 ---
 
+## [1.38] – 2026-12-16
+
+### Added
+- **Go to a section by its number.** A box in the header, beside Search: type a number such as *3.5.1.3* and press Enter. It suggests section titles as you type; a number that does not exist goes to its parent section. Press <kbd>.</kbd> anywhere to jump to the box.
+- **'Updated in 1.xx' marks.** Sections changed in the last five versions carry a small label beside their heading, linked to the changelog entry.
+
+### Changed
+- **Quick Decision as a table.** [3.3](editorial/capitalization.md) and [3.6](editorial/italics.md) open with a short table of questions to ask in order; on these and on [5.1](diacritics/index.md), the flowchart is in a fold-out below the table.
+- **Review dates in day-month-year form** (*13 December 2026*), the date style of 3.8.6. The rule itself is unchanged.
+
+### Fixed
+- **Search results no longer hidden behind the header tabs** when the search box is open.
+
+---
+
 ## [1.37] – 2026-12-16
 
 ### Changed

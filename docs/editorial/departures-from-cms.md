@@ -1,6 +1,6 @@
 # 3.16 Departures from CMS
 
-*Last reviewed by the SAP DTP team: 2026-12-13.*
+*Last reviewed by the SAP DTP team: 13 December 2026.*
 
 SAP's base manual is the *Chicago Manual of Style* (CMS) with British spelling – see [3.1.4 Base Style Manual](index.md#314-base-style-manual). Where this guide is silent, follow CMS. This chapter sets out, side by side, every point where SAP deliberately does something different, and links to the chapter that holds the full rule.
 
