@@ -5,7 +5,9 @@
 When abbreviations take periods, when they don't, how plurals work, and the conventions for *i.e.* / *e.g.* / *etc.*
 
 ## 3.12.1 Periods – Truncations vs. Contractions
-The general principle: a period marks something **omitted at the end** of a word; no period when only **interior letters** are dropped.
+!!! rule ""
+
+    The general principle: a period marks something **omitted at the end** of a word; no period when only **interior letters** are dropped.
 
 | Type | Period? | Examples |
 |---|---|---|
@@ -34,17 +36,23 @@ The general principle: a period marks something **omitted at the end** of a word
 - **Initialisms** are spelled out letter by letter: *BAPS* (B-A-P-S), *BBC*, *MEP*, *USA*, *CMS*, *PDF*. No full stops between letters.
 
 ## 3.12.3 Capitalization by Length
-- **Five letters or fewer** – uppercased throughout: *BAPS*, *NASA*, *NATO*, *AIDS*, *COVID*, *EPUB*.
-- **Six letters or more** – usually initial capital plus lowercase: *Unesco*, *Unicef*, *Interpol*, *Benelux*.
-- Exceptions follow the entity's own convention – some longer acronyms (e.g. *UNESCO*) are styled all-caps by the organization itself; follow the established form.
+!!! rule ""
+
+    - **Five letters or fewer** – uppercased throughout: *BAPS*, *NASA*, *NATO*, *AIDS*, *COVID*, *EPUB*.
+    - **Six letters or more** – usually initial capital plus lowercase: *Unesco*, *Unicef*, *Interpol*, *Benelux*.
+    - Exceptions follow the entity's own convention – some longer acronyms (e.g. *UNESCO*) are styled all-caps by the organization itself; follow the established form.
 
 ## 3.12.4 Articles Before Acronyms and Initialisms
-- **Initialisms** generally take *the*: *the BBC*, *the EU*, *the UK*, *the WHO*.
-- **Acronyms** generally do not: *NATO meets in Brussels*, *NASA launched*.
-- Company, university, and institution names follow the entity's own convention: *ICI*, *IBM*, *UCL*, *BAPS publishes* (no *the*, even though BAPS is an initialism).
+!!! rule ""
+
+    - **Initialisms** generally take *the*: *the BBC*, *the EU*, *the UK*, *the WHO*.
+    - **Acronyms** generally do not: *NATO meets in Brussels*, *NASA launched*.
+    - Company, university, and institution names follow the entity's own convention: *ICI*, *IBM*, *UCL*, *BAPS publishes* (no *the*, even though BAPS is an initialism).
 
 ## 3.12.5 First Mention – Spell Out, Then Abbreviate
-On first appearance in a document, write out the full term followed by the abbreviation in parentheses:
+!!! rule ""
+
+    On first appearance in a document, write out the full term followed by the abbreviation in parentheses:
 
 > The Emissions Trading Scheme (ETS) should enable us to meet our targets.
 
@@ -53,7 +61,9 @@ Subsequent mentions use the abbreviation alone. In long documents, repeat the sp
 If an abbreviation appears only once or twice in a piece, dispense with it – use the full form throughout. Well-known abbreviations (*BAPS*, *EU*, *UN*, *USA*) need not be spelled out on first use.
 
 ## 3.12.6 Plurals of Abbreviations
-Add a lowercase *s* – **no apostrophe**:
+!!! rule ""
+
+    Add a lowercase *s* – **no apostrophe**:
 
 - *MEPs*, *NGOs*, *PCs*, *CDs*
 - *1920s*, *747s*
@@ -63,7 +73,9 @@ Apostrophe-*s* is reserved for the possessive: *MEPs' salaries*, *the BBC's cove
 For abbreviations ending in *S*, the plural can take a final *s* (*SOSs*) or be left to stand for both singular and plural where unambiguous (*PES* = "public employment service(s)"). Use the full plural term when ambiguity threatens.
 
 ## 3.12.7 Commas with *i.e.*, *e.g.*, and *etc.*
-*i.e.* and *e.g.* take a comma **before** them in running text but **no comma after**. This is the BrE convention (Oxford, Hart's, *The Economist*); SAP follows it. The trailing comma is the standard CMS-US form and is not used here.
+!!! rule ""
+
+    *i.e.* and *e.g.* take a comma **before** them in running text but **no comma after**. This is the BrE convention (Oxford, Hart's, *The Economist*); SAP follows it. The trailing comma is the standard CMS-US form and is not used here.
 
 - ✅ The soul experiences three states, **i.e. waking, dreaming, and deep sleep.**
 - ✅ Several rituals are common, **e.g. puja, arti, and havan.**

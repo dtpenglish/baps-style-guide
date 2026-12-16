@@ -46,7 +46,9 @@ The test is the length of the preposition: count its letters. A preposition that
     | **Bhagwan Swaminarayan** | ✅ | Proper noun (last word block) – always capitalized. |
 
 ## 3.4.2 Hyphenated Words in Titles
-Capitalize **both parts** of a hyphenated compound – and every part of a longer one:
+!!! rule ""
+
+    Capitalize **both parts** of a hyphenated compound – and every part of a longer one:
 
 - *Atma-Realization*, *God-Realized Devotees*, *Self-Discipline and Spiritual Growth*
 - *Award-Winning Publications*, *A Life-Changing Experience*
@@ -68,7 +70,9 @@ The one exception: an article, a coordinating conjunction, or a preposition of f
 A compound written solid, without a hyphen, is one word and takes one capital: *Nonviolent Resistance*, *Lifelong Devotion*.
 
 ## 3.4.3 First Word After a Colon
-Capitalize the first word after a colon when what follows is itself a complete clause (and the surrounding form is title case):
+!!! rule ""
+
+    Capitalize the first word after a colon when what follows is itself a complete clause (and the surrounding form is title case):
 
 > *Feminine Poetry: Ten Women Writers from Around the World*
 
@@ -101,20 +105,24 @@ The same words stay lowercase when used in their ordinary prepositional sense:
 - *Master Class Notes*
 
 ## 3.4.5 Sentence Case vs. Title Case – When to Use Which
-- **Title case** – capitalize all principal words per the rules above – for headings and subheadings on this site and in all publications, book titles, chapter titles, magazine and newspaper titles. This is the default everywhere except definitions and photograph captions.
-- **Sentence case** – first word and proper nouns only – for **definitions** in glossaries and term-and-meaning tables (see [3.3.2.16](capitalization.md#33216-definitions-use-sentence-case-not-title-case)) and for **photograph captions** (see [3.4.7](#347-photograph-captions)).
+!!! rule ""
+
+    - **Title case** – capitalize all principal words per the rules above – for headings and subheadings on this site and in all publications, book titles, chapter titles, magazine and newspaper titles. This is the default everywhere except definitions and photograph captions.
+    - **Sentence case** – first word and proper nouns only – for **definitions** in glossaries and term-and-meaning tables (see [3.3.2.16](capitalization.md#33216-definitions-use-sentence-case-not-title-case)) and for **photograph captions** (see [3.4.7](#347-photograph-captions)).
 
 A glossary entry illustrates the distinction: the term itself uses title case (*Param Ekantik Sant*), while its definition uses sentence case (*Ideal sadhu of God, referring to the Satpurush.*).
 
 ## 3.4.6 Subheadings
 These rules apply to subheadings in all publications – books, magazines, digital publications, and this site.
 
-- **Short.** Generally fewer than seven words.
-- **Substantive.** Say what the section is about. Avoid empty fragments (*Some Thoughts*, *More*) and labels that tell the reader nothing.
-- **Not a repeat of the title.** A subheading moves the piece forward; it doesn't restate the chapter or article title.
-- **Parallel.** Subheadings at the same level share the same grammatical form – all noun phrases, or all questions, or all imperatives – and the same capitalization (title case, [3.4.1](#341-what-to-capitalize-what-to-lowercase)).
-- **No full stop** at the end. A subheading that is a question keeps its question mark.
-- **Show the progression.** Read in order, the subheadings should outline the piece.
+!!! rule ""
+
+    - **Short.** Generally fewer than seven words.
+    - **Substantive.** Say what the section is about. Avoid empty fragments (*Some Thoughts*, *More*) and labels that tell the reader nothing.
+    - **Not a repeat of the title.** A subheading moves the piece forward; it doesn't restate the chapter or article title.
+    - **Parallel.** Subheadings at the same level share the same grammatical form – all noun phrases, or all questions, or all imperatives – and the same capitalization (title case, [3.4.1](#341-what-to-capitalize-what-to-lowercase)).
+    - **No full stop** at the end. A subheading that is a question keeps its question mark.
+    - **Show the progression.** Read in order, the subheadings should outline the piece.
 
 ??? example "Show me – a set of subheadings for an article on Bhagwan Swaminarayan's travels"
 
@@ -133,10 +141,12 @@ These rules apply to subheadings in all publications – books, magazines, digit
     - *Bhagwan Swaminarayan's Travels*
 
 ## 3.4.7 Photograph Captions
-- **Sentence case.** Capitalize the first word and proper nouns only.
-- **Full stop only after a full sentence.** A short identifying phrase takes no full stop; a caption that is a complete sentence ends with one.
-- **Parallel within a publication.** Captions in one publication follow one pattern – the same order of information (who, what, where, when) and the same treatment of dates and places.
-- **Same rules as the text.** Captions follow the publication's rules for italics ([3.6](italics.md)), diacritics ([5.2](../diacritics/sap-policy.md)), and shastra titles ([3.15.7](citations.md#3157-hindu-shastra-citations)).
+!!! rule ""
+
+    - **Sentence case.** Capitalize the first word and proper nouns only.
+    - **Full stop only after a full sentence.** A short identifying phrase takes no full stop; a caption that is a complete sentence ends with one.
+    - **Parallel within a publication.** Captions in one publication follow one pattern – the same order of information (who, what, where, when) and the same treatment of dates and places.
+    - **Same rules as the text.** Captions follow the publication's rules for italics ([3.6](italics.md)), diacritics ([5.2](../diacritics/sap-policy.md)), and shastra titles ([3.15.7](citations.md#3157-hindu-shastra-citations)).
 
 > ✅ Mahant Swami Maharaj in Paris
 

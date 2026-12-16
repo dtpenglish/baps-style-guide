@@ -17,7 +17,9 @@ SAP publications use British spelling with Oxford *-ize* – see [3.1.4 Base Sty
 | *World Health Organisation*? | No – *World Health Organization*: names keep their own spelling. |
 
 ## 3.18.1 Oxford *-ize*
-Use *-ize* and *-ization* where the ending is the Greek-derived suffix. This is Oxford British spelling, not a switch to American English.
+!!! rule ""
+
+    Use *-ize* and *-ization* where the ending is the Greek-derived suffix. This is Oxford British spelling, not a switch to American English.
 
 | Use | Not |
 |---|---|
@@ -33,7 +35,9 @@ Use *-ize* and *-ization* where the ending is the Greek-derived suffix. This is 
 The same applies to the inflected forms: *-ized*, *-izing*.
 
 ## 3.18.2 Words That Keep *-ise*
-Where *-ise* is not the suffix – it is part of the word's root – it stays. Never replace *-ise* globally. The common words are:
+!!! rule ""
+
+    Where *-ise* is not the suffix – it is part of the word's root – it stays. Never replace *-ise* globally. The common words are:
 
 *advertise, advise, arise, comprise, compromise, devise, disguise, exercise, otherwise, praise, promise, revise, supervise, surprise, televise, wise*
 
@@ -74,7 +78,9 @@ The **-yse** verbs keep their British *-yse*: ***analyse***, ***paralyse***.
 ***Lowercase*** is one word, as noun, verb, and adjective – the form used throughout this guide.
 
 ## 3.18.4 Noun and Verb Pairs
-British English spells the noun with *c* and the verb with *s*.
+!!! rule ""
+
+    British English spells the noun with *c* and the verb with *s*.
 
 | Noun | Verb | Example |
 |---|---|---|
@@ -85,7 +91,9 @@ British English spells the noun with *c* and the verb with *s*.
 | prophecy | prophesy | *the prophecy came true*; *he prophesied it* |
 
 ## 3.18.5 Past Forms: *Learnt*, *Burnt*, *Dreamt*, *Spelt*
-Use the British *-t* form for the past tense and past participle:
+!!! rule ""
+
+    Use the British *-t* form for the past tense and past participle:
 
 - *learnt* – *She learnt the kirtan by heart.*
 - *burnt* – *The lamp had burnt all night.*
@@ -95,7 +103,9 @@ Use the British *-t* form for the past tense and past participle:
 ***Learned*** stays as the adjective, pronounced in two syllables: *a learned Brahmin*, *a learned scholar*.
 
 ## 3.18.6 Exception: Official Spellings
-Proper names, exact quotations, cited titles, trademarks, and software terms keep their own spelling, even where it differs from this chapter.
+!!! rule ""
+
+    Proper names, exact quotations, cited titles, trademarks, and software terms keep their own spelling, even where it differs from this chapter.
 
 - ✅ *World Health Organization*; *International Labour Organization*; *Lincoln Center*
 - ✅ *a computer program* (the computing term), but *a festival programme*

@@ -5,9 +5,11 @@
 Most SAP publications use British English (see [3.1.3 British vs American English](index.md#313-british-vs-american-english)). A book may instead be ruled American – usually when the author writes in American English for an American readership. This chapter lists **only the points where an American-ruled book departs from the British rules**. Everything not listed here applies unchanged, including the doctrinal, Indic-term, and shastra rules.
 
 ## 3.19.1 When a Book Is Ruled American
-- **The ruling is made per book.** Record it in the book's style sheet – see [9.5 Book Style Sheets](../workflows/style-sheets.md). Before editing, confirm that the book is ruled American and read its style sheet.
-- **Dictionary.** *Merriam-Webster*, first-listed spelling.
-- **Spelling, punctuation, and format change – vocabulary does not.** British words such as *petrol*, *biscuit*, and *queue* are the author's word choice, not spelling. Leave them unless the book's style sheet says otherwise.
+!!! rule ""
+
+    - **The ruling is made per book.** Record it in the book's style sheet – see [9.5 Book Style Sheets](../workflows/style-sheets.md). Before editing, confirm that the book is ruled American and read its style sheet.
+    - **Dictionary.** *Merriam-Webster*, first-listed spelling.
+    - **Spelling, punctuation, and format change – vocabulary does not.** British words such as *petrol*, *biscuit*, and *queue* are the author's word choice, not spelling. Leave them unless the book's style sheet says otherwise.
 
 ## 3.19.2 Departures from the British Rules
 Each table gives the British rule (the default) beside the American one, with a link to the chapter that holds the British rule.

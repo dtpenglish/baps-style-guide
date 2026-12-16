@@ -44,13 +44,17 @@ Common errors to avoid (Indian-English, Gujarati-translation calques, devotional
 ## 3.1.3 British vs American English
 As SAP is a publishing house based in India, the majority of print publications use **British English**, though work submitted by authors from America is often published using American English. This British–American distinction is usually limited to spelling, punctuation and format conventions, because the subtle nuances of the many other grammatical differences between BrE and AmE are not always apparent to our untrained authors and editors.
 
-British English is the default. A book ruled American follows the departures listed in [3.19 American-Ruled Books](american-english.md); every other rule in this guide applies to it unchanged.
+!!! rule ""
+
+    British English is the default. A book ruled American follows the departures listed in [3.19 American-Ruled Books](american-english.md); every other rule in this guide applies to it unchanged.
 
 !!! note "Scope"
     This section covers English editorial style. Gujarati and Hindi editorial conventions follow the practices of our respective language teams; cross-language rules (transliteration, diacritics, term selection) are documented in [Diacritics & Transliteration](../diacritics/index.md) and [Translation & Transliteration](../translation/index.md).
 
 ## 3.1.4 Base Style Manual
-SAP follows the ***Chicago Manual of Style*, 18th edition** (CMS), with **British spelling** (Oxford *-ize*: *organize*, *recognize*; but *analyse*, and *-ise* in *advise*, *exercise*, *comprise*, *devise*, *supervise*, *surprise*).
+!!! rule ""
+
+    SAP follows the ***Chicago Manual of Style*, 18th edition** (CMS), with **British spelling** (Oxford *-ize*: *organize*, *recognize*; but *analyse*, and *-ise* in *advise*, *exercise*, *comprise*, *devise*, *supervise*, *surprise*).
 
 The spelling rules, with word lists, are in [3.18 Spelling](spelling.md).
 

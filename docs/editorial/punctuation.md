@@ -7,10 +7,12 @@ General typographic conventions for SAP English publications. Footnotes, abbrevi
 ## 3.10.1 Quotation Marks
 SAP uses **typographers' (curly) quotes** throughout – single and double – and reserves the two marks for distinct purposes.
 
-- **Single quotes – primary mark.** Use `‘ ’` for highlighting a word or phrase: a term in a special or technical sense, a motto presented as a phrase, the gloss of an Indic term, the title of a short work, a quoted excerpt of authoritative text.
-- **Double quotes – speech only.** Use `“ ”` for direct speech and dialogue: someone quoted as saying or shouting something.
-- **Nested.** Inside double-quoted speech, use single quotes; inside single-quoted highlights, use double – invert the marks at each level.
-- Always use **typographers' (curly) quotes**: `‘ ’` and `“ ”`. Straight quotes (`'` `"`) are typewriter relics; reserve them for code samples and form-field examples.
+!!! rule ""
+
+    - **Single quotes – primary mark.** Use `‘ ’` for highlighting a word or phrase: a term in a special or technical sense, a motto presented as a phrase, the gloss of an Indic term, the title of a short work, a quoted excerpt of authoritative text.
+    - **Double quotes – speech only.** Use `“ ”` for direct speech and dialogue: someone quoted as saying or shouting something.
+    - **Nested.** Inside double-quoted speech, use single quotes; inside single-quoted highlights, use double – invert the marks at each level.
+    - Always use **typographers' (curly) quotes**: `‘ ’` and `“ ”`. Straight quotes (`'` `"`) are typewriter relics; reserve them for code samples and form-field examples.
 
 When typing in source files, plain straight `'` and `"` are auto-converted to the curly forms when the site renders, so authors don't need to enter the Unicode characters by hand. Where you genuinely need to show a *literal* straight quote – e.g. when documenting a code sample – wrap it in backticks so the auto-conversion skips it. The marks shown in code-style above (`‘ ’`, `“ ”`) use the same trick – backticks tell the renderer to leave them exactly as typed.
 
@@ -28,7 +30,9 @@ For quotation marks specifically around translations of Indic terms, see [3.9 Qu
     The rule of thumb: single quotes are the **primary mark** for highlighting (terms, glosses, mottoes, scare quotes). Double quotes are **reserved for direct speech**.
 
 ### 3.10.1.1 Punctuation at a Closing Quotation Mark
-SAP follows the British **logical** placement: a full stop, comma, question mark, or exclamation mark goes **inside** the closing quotation mark only if it belongs to the quoted matter. Otherwise it goes outside.
+!!! rule ""
+
+    SAP follows the British **logical** placement: a full stop, comma, question mark, or exclamation mark goes **inside** the closing quotation mark only if it belongs to the quoted matter. Otherwise it goes outside.
 
 | Case | Placement | Example |
 |---|---|---|
@@ -54,7 +58,9 @@ Never add a second full stop after a closing quotation mark that already has one
     - “*Agal*, *agal*,” he called out. “Go forward, go forward.”
 
 ### 3.10.1.3 Speech over Several Paragraphs
-When one speaker's words run over several paragraphs, **open** each paragraph with a quotation mark, but **close** only the last one. The missing closing marks tell the reader that the same person is still speaking.
+!!! rule ""
+
+    When one speaker's words run over several paragraphs, **open** each paragraph with a quotation mark, but **close** only the last one. The missing closing marks tell the reader that the same person is still speaking.
 
 > “The first task is to clean the hall. Every volunteer should be here by six.
 >
@@ -72,7 +78,9 @@ Quotation marks for thought are **not always required** – it depends on the wo
 Choose one treatment for direct thought and keep it throughout a book.
 
 ## 3.10.2 Dashes
-SAP uses two dash characters as standard: the **hyphen** and the **en dash**. The **spaced en dash** is the **preferred** mark for parenthetical breaks. The **em dash** is permitted but not preferred: a book may use it for parenthetical breaks instead (closed up, without spaces), but keep **one style consistently** within a book – never mix the two.
+!!! rule ""
+
+    SAP uses two dash characters as standard: the **hyphen** and the **en dash**. The **spaced en dash** is the **preferred** mark for parenthetical breaks. The **em dash** is permitted but not preferred: a book may use it for parenthetical breaks instead (closed up, without spaces), but keep **one style consistently** within a book – never mix the two.
 
 Books ruled by American usage follow [3.19 American-Ruled Books](american-english.md).
 
@@ -102,7 +110,9 @@ For hyphens in compound words, see [3.10.10 Hyphens](#31010-hyphens). For compou
     The parenthetical break uses the preferred spaced en dash. A book that has chosen the em dash would close it up here instead – *the conference—held in Sarangpur on Magshar sud Padvo—drew devotees* – and use it the same way throughout.
 
 ### 3.10.2.1 Interrupted Dialogue
-Use a **spaced en dash** to mark speech sharply cut off – by another speaker, an action, or a sudden break:
+!!! rule ""
+
+    Use a **spaced en dash** to mark speech sharply cut off – by another speaker, an action, or a sudden break:
 
 - “I was just wondering – ” / “Don't ask,” he snapped.
 - “I can't believe it” – he paced the room – “not after all this.”
@@ -114,27 +124,37 @@ For speech that **trails off** or falters rather than being cut off, use an **el
 This matches the BrE convention and the spaced-en-dash rule of [3.10.2](#3102-dashes). CMS uses an unspaced em dash here; a book that has chosen the em dash does the same.
 
 ### 3.10.2.2 Ranges with *from* and *between*
-Don't combine *from* or *between* with a range dash – use the word pair or the dash, not both:
+!!! rule ""
+
+    Don't combine *from* or *between* with a range dash – use the word pair or the dash, not both:
 
 - ✅ *from 1990 to 2000* / ✅ *1990–2000* / ❌ *from 1990–2000*
 - ✅ *between 1914 and 1918* / ✅ *1914–1918* / ❌ *between 1914–1918*
 
 ### 3.10.2.3 Non-Breaking Space Before a Dash
-A sentence-level spaced en dash takes a **non-breaking space before it** and an ordinary space after it, so that a line never begins with the dash. (InDesign: *Type › Insert White Space › Nonbreaking Space*.) Unspaced en dashes in ranges and compounds need no special space.
+!!! rule ""
+
+    A sentence-level spaced en dash takes a **non-breaking space before it** and an ordinary space after it, so that a line never begins with the dash. (InDesign: *Type › Insert White Space › Nonbreaking Space*.) Unspaced en dashes in ranges and compounds need no special space.
 
 Leave alone any non-breaking space that was set **deliberately** to control a line break. Don't strip such spaces during clean-up or by script.
 
 ### 3.10.2.4 Minus Sign
-For a negative number or a subtraction, use the **minus sign** (<kbd>U+2212</kbd>: −), not a hyphen or an en dash: *−5 °C*, *12 − 4 = 8*.
+!!! rule ""
+
+    For a negative number or a subtraction, use the **minus sign** (<kbd>U+2212</kbd>: −), not a hyphen or an en dash: *−5 °C*, *12 − 4 = 8*.
 
 ### 3.10.2.5 Use Dashes Sparingly
-Too many dashes make prose read like notes. Use at most one pair of parenthetical dashes in a sentence. Where commas, parentheses, or a colon do the job, prefer them.
+!!! rule ""
+
+    Too many dashes make prose read like notes. Use at most one pair of parenthetical dashes in a sentence. Where commas, parentheses, or a colon do the job, prefer them.
 
 - ❌ The festival – the largest of the year – drew visitors from abroad – some from as far as Kenya.
 - ✅ The festival, the largest of the year, drew visitors from abroad – some from as far as Kenya.
 
 ## 3.10.3 Series and the Oxford Comma
-Use the Oxford (serial) comma in lists of three or more:
+!!! rule ""
+
+    Use the Oxford (serial) comma in lists of three or more:
 
 > The Vachanamrut, the Shikshapatri, and the Swamini Vato are foundational texts.
 
@@ -145,13 +165,17 @@ Not:
 The serial comma is not a comma before every *and*. Two items joined by *and* take no comma: *the Vachanamrut and the Shikshapatri*. See [3.10.7 Commas](#3107-commas).
 
 ## 3.10.4 Ellipses
-A genuine ellipsis is a single character (<kbd>U+2026</kbd>: …), not three full stops with spaces. When indicating omitted text within a quotation, use a single ellipsis with a space on each side: *the discourse … turned to the nature of bhakti.*
+!!! rule ""
+
+    A genuine ellipsis is a single character (<kbd>U+2026</kbd>: …), not three full stops with spaces. When indicating omitted text within a quotation, use a single ellipsis with a space on each side: *the discourse … turned to the nature of bhakti.*
 
 ## 3.10.5 Spacing
-- **One space** after a period, comma, colon, semicolon – never two.
-- **No space** before a footnote superscript: *…the discourse.¹*
-- **One space on each side** of an en dash used for a parenthetical break: *…the discourse – and the silence that followed.* The space before the dash is non-breaking ([3.10.2.3](#31023-non-breaking-space-before-a-dash)). En dashes used for ranges or complex compounds remain unspaced – see [3.10.2](#3102-dashes).
-- **Keep deliberate non-breaking spaces** set to control a line break, and the non-breaking space after *V.S.* ([3.12.1](abbreviations.md#3121-periods-truncations-vs-contractions)).
+!!! rule ""
+
+    - **One space** after a period, comma, colon, semicolon – never two.
+    - **No space** before a footnote superscript: *…the discourse.¹*
+    - **One space on each side** of an en dash used for a parenthetical break: *…the discourse – and the silence that followed.* The space before the dash is non-breaking ([3.10.2.3](#31023-non-breaking-space-before-a-dash)). En dashes used for ranges or complex compounds remain unspaced – see [3.10.2](#3102-dashes).
+    - **Keep deliberate non-breaking spaces** set to control a line break, and the non-breaking space after *V.S.* ([3.12.1](abbreviations.md#3121-periods-truncations-vs-contractions)).
 
 ## 3.10.6 Commas with *such as* and *like*
 
@@ -195,7 +219,9 @@ In formal SAP writing – including translations and devotional prose – prefer
 - ✅ He served **like** a true volunteer. *(like + noun)*
 
 ### 3.10.6.3 No Colon After *such as*
-Don't follow *such as* with a colon – the phrase itself signals that examples are coming:
+!!! rule ""
+
+    Don't follow *such as* with a colon – the phrase itself signals that examples are coming:
 
 - ❌ Several rituals are common, **such as: puja, arti, and havan.**
 - ✅ Several rituals are common, **such as puja, arti, and havan.**
@@ -203,10 +229,14 @@ Don't follow *such as* with a colon – the phrase itself signals that examples 
 A colon is appropriate after a complete clause that doesn't already include *such as*: *Several rituals are common: puja, arti, and havan.*
 
 ### 3.10.6.4 How Many Examples
-*such as* is best used to introduce **one to three** examples (occasionally four if all are single words). For longer lists, recast as a vertical list (see [3.13 Vertical Lists](lists.md)) or as an "X include the following: …" sentence.
+!!! rule ""
+
+    *such as* is best used to introduce **one to three** examples (occasionally four if all are single words). For longer lists, recast as a vertical list (see [3.13 Vertical Lists](lists.md)) or as an "X include the following: …" sentence.
 
 ### 3.10.6.5 Not *such as* … *and others*
-Use either *such as X, Y, and Z* or *X, Y, and others* – not both. *Such as* already signals that the list is not complete, so *and others* or *etc.* adds nothing.
+!!! rule ""
+
+    Use either *such as X, Y, and Z* or *X, Y, and others* – not both. *Such as* already signals that the list is not complete, so *and others* or *etc.* adds nothing.
 
 - ✅ Several rituals are common, **such as** puja, arti, and havan.
 - ✅ Puja, arti, havan, **and others** are common.
@@ -235,7 +265,9 @@ The serial comma is at [3.10.3](#3103-series-and-the-oxford-comma); commas with 
     - ✅ It rained so heavily that, by evening, the roads were closed.
 
 ### 3.10.7.2 After an Opening Word, Phrase, or Clause
-Put a comma after an opening phrase or clause:
+!!! rule ""
+
+    Put a comma after an opening phrase or clause:
 
 - After the assembly ended, the volunteers cleared the hall.
 - If the train is late, then the programme will start at noon.
@@ -247,7 +279,9 @@ Two exceptions and one fixed rule:
 - **Opening *Thereupon*, *Thereafter*, and *Thus*** always take a comma: *Thereafter, the festival was held every year.* *Thus, the work was finished on time.* The one exception is a short lead-in to a displayed verse or quotation: *Thus the verse:*
 
 ### 3.10.7.3 Words of Address and Asides
-Set off a word of address with commas, including after *Yes* or *No* and before a closing *please*:
+!!! rule ""
+
+    Set off a word of address with commas, including after *Yes* or *No* and before a closing *please*:
 
 - Yes, Swami, the books are ready.
 - Could you sign here, please?
@@ -271,7 +305,9 @@ Set off asides such as *of course*, *however*, and *in fact* with a comma on eac
 The same comma logic applies to *such as* – see [3.10.6.1](#31061-restrictive-vs-nonrestrictive).
 
 ### 3.10.7.5 *That Is*
-Spelled-out *that is* before an explanation takes a comma **before and after**:
+!!! rule ""
+
+    Spelled-out *that is* before an explanation takes a comma **before and after**:
 
 - The book has three parts, **that is,** the text, the translation, and the notes.
 
@@ -280,8 +316,10 @@ The abbreviation *i.e.* takes a comma before it but **none after** – see [3.12
 ## 3.10.8 Semicolons
 A semicolon does two jobs in running prose:
 
-- **It joins two complete clauses** that are closely related: *The assembly began at seven; the hall was already full.*
-- **It separates items in a series that already contain commas:** *The delegates came from Surat, Gujarat; Pune, Maharashtra; and Leicester, England.*
+!!! rule ""
+
+    - **It joins two complete clauses** that are closely related: *The assembly began at seven; the hall was already full.*
+    - **It separates items in a series that already contain commas:** *The delegates came from Surat, Gujarat; Pune, Maharashtra; and Leicester, England.*
 
 It does not separate simple items (use commas), follow a fragment, or introduce an explanation or list (use a colon).
 
@@ -291,7 +329,9 @@ It does not separate simple items (use commas), follow a fragment, or introduce 
 For semicolons in vertical lists, see [3.13 Vertical Lists](lists.md).
 
 ## 3.10.9 Colons
-A colon follows a **complete clause** and introduces:
+!!! rule ""
+
+    A colon follows a **complete clause** and introduces:
 
 - **an explanation or expansion:** *The decision was simple: the festival would go ahead.*
 - **a list:** *Three rituals are common: puja, arti, and havan.*
@@ -328,14 +368,18 @@ Whether the age is written in numerals or words follows [3.8 Numbers](numbers.md
 Use an ellipsis, not brackets, to show words left out ([3.10.4](#3104-ellipses)). Quoted matter itself is left as written; for checking quotations against the source, see [3.15.1 When to Cite](citations.md#3151-when-to-cite).
 
 ## 3.10.12 Question Marks and Exclamation Marks
-- **A direct question** ends with a question mark: *“Is the hall ready?” she asked.*
-- **A reported (indirect) question** ends with a full stop: *She asked whether the hall was ready.*
-- **A request or statement that contains an indirect question** also ends with a full stop: *Please explain how the date was calculated.*
-- **Exclamation marks:** use sparingly, mostly in speech. Never more than one, and never combined with a question mark (`?!`).
+!!! rule ""
+
+    - **A direct question** ends with a question mark: *“Is the hall ready?” she asked.*
+    - **A reported (indirect) question** ends with a full stop: *She asked whether the hall was ready.*
+    - **A request or statement that contains an indirect question** also ends with a full stop: *Please explain how the date was calculated.*
+    - **Exclamation marks:** use sparingly, mostly in speech. Never more than one, and never combined with a question mark (`?!`).
 
 ## 3.10.13 Ampersands and Slashes
-- **Ampersand (&):** spell out *and* in prose. Keep *&* only where it is part of an official name.
-- **Slash (/):** avoid in running prose. Recast *and/or* and *he/she*: *the volunteer or the coordinator, or both*; *each volunteer brought their own book*. Slashes are fine in tables, URLs, and fractions.
+!!! rule ""
+
+    - **Ampersand (&):** spell out *and* in prose. Keep *&* only where it is part of an official name.
+    - **Slash (/):** avoid in running prose. Recast *and/or* and *he/she*: *the volunteer or the coordinator, or both*; *each volunteer brought their own book*. Slashes are fine in tables, URLs, and fractions.
 
 ## 3.10.14 See Also
 - [3.9 Quotation Marks](quotation-marks.md) – glosses, translations, and mottoes.

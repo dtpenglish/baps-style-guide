@@ -5,7 +5,9 @@
 Where to place the footnote superscript relative to surrounding punctuation, and how to handle the edge cases (quoted material, dashes).
 
 ## 3.11.1 Placement
-Footnote numbers go **after** almost all punctuation – periods, commas, colons, semicolons, and closing quotation marks – at the end of the clause or sentence. The only exception is a **dash**: the number goes immediately **before** it. This applies to the spaced en dash (the preferred dash – see [3.10.2 Dashes](punctuation.md#3102-dashes)) and equally to an em dash where a book uses one.
+!!! rule ""
+
+    Footnote numbers go **after** almost all punctuation – periods, commas, colons, semicolons, and closing quotation marks – at the end of the clause or sentence. The only exception is a **dash**: the number goes immediately **before** it. This applies to the spaced en dash (the preferred dash – see [3.10.2 Dashes](punctuation.md#3102-dashes)) and equally to an em dash where a book uses one.
 
 Place a number **mid-sentence**, directly after a word or phrase, only when:
 
@@ -34,7 +36,9 @@ There is **no space** before a footnote superscript. See [3.10.5 Spacing](punctu
     - **⁵** – explains the term *bahyadrashti*, which ends the sentence. Goes **after** the closing quote and the period; the note itself names the term.
 
 ## 3.11.2 Footnote Numbers with Colons, Semicolons, and Other Punctuation
-The rule in [3.11.1](#3111-placement) applies to **every** punctuation mark – period, comma, semicolon, colon, question mark, exclamation mark, closing quotation mark, closing parenthesis. The number follows the mark:
+!!! rule ""
+
+    The rule in [3.11.1](#3111-placement) applies to **every** punctuation mark – period, comma, semicolon, colon, question mark, exclamation mark, closing quotation mark, closing parenthesis. The number follows the mark:
 
 - The evidence is inconclusive,¹ the researcher admitted.
 - The study claimed that 'results were reproducible';² later attempts failed.
@@ -52,7 +56,9 @@ In a book that uses the em dash, the number likewise goes immediately before it:
 (Some older British style guides recommended placing the cue *before* colons and semicolons on the rationale that they're "soft" punctuation. This convention is no longer the consensus and is not used here.)
 
 ## 3.11.3 Footnote Numbers with Quoted Material
-These are the mid-sentence cases of [3.11.1](#3111-placement). When the footnote refers specifically to **quoted material** within a sentence, the superscript goes immediately after the closing quotation mark:
+!!! rule ""
+
+    These are the mid-sentence cases of [3.11.1](#3111-placement). When the footnote refers specifically to **quoted material** within a sentence, the superscript goes immediately after the closing quotation mark:
 
 - According to Wilson, the policy was 'fundamentally flawed'² in its approach to regulation.
 

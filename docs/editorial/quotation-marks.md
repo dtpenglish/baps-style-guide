@@ -8,7 +8,9 @@ For the general SAP rule (single quotes as the primary mark for highlighting; do
 
 ## 3.9.1 The Four Cases
 ### 3.9.1.1 Simple Apposition – No Quotation Marks
-When the Indic term and the translation are juxtaposed using **commas, the word *or*, dashes, parentheses, or brackets**, do **not** use quotation marks around the translation. The translation is in roman script.
+!!! rule ""
+
+    When the Indic term and the translation are juxtaposed using **commas, the word *or*, dashes, parentheses, or brackets**, do **not** use quotation marks around the translation. The translation is in roman script.
 
 - He immediately offered *dandvats* – prostrations.
 - A bowl of *mamra*, or puffed rice, topped with peanuts.
@@ -16,12 +18,16 @@ When the Indic term and the translation are juxtaposed using **commas, the word 
 Square brackets have a separate use: a word or gloss that the writer or translator **inserts into a quotation** goes in square brackets, never parentheses – see [3.10.11 Parentheses and Square Brackets](punctuation.md#31011-parentheses-and-square-brackets).
 
 ### 3.9.1.2 Translation Clarified – Single Quotes Around the Translation
-With phrases such as *which means*, *translated as*, or *literally*, the translation is highlighting the gloss – set it in **single quotes** and roman:
+!!! rule ""
+
+    With phrases such as *which means*, *translated as*, or *literally*, the translation is highlighting the gloss – set it in **single quotes** and roman:
 
 > The Gujarati phrase is *Bhagwan bhaji leva*, meaning 'worship God'.
 
 ### 3.9.1.3 Quoted Speech – Double Quotes
-When someone is actually speaking – dialogue, calling out, blessing – use double quotes for the speech, with single quotes for any nested gloss:
+!!! rule ""
+
+    When someone is actually speaking – dialogue, calling out, blessing – use double quotes for the speech, with single quotes for any nested gloss:
 
 - He warned me: "*Jaldi*! Quickly!"
 - We said, "*Kaka, kem chho*? – Uncle, how are you?"
@@ -34,7 +40,9 @@ When someone is actually speaking – dialogue, calling out, blessing – use do
 In the last two examples, the *meaning* / *gloss* portion (set off by *meaning*, or implicit) takes single quotes – it's a highlight of the translation, not someone speaking the English version.
 
 ### 3.9.1.4 Mottoes and Slogans Presented as Phrases – Single Quotes
-When a motto or slogan is being presented as a phrase (rather than spoken in dialogue), enclose it in **single quotes**. The Indic phrase is in italics; the translation is in roman.
+!!! rule ""
+
+    When a motto or slogan is being presented as a phrase (rather than spoken in dialogue), enclose it in **single quotes**. The Indic phrase is in italics; the translation is in roman.
 
 - The BAPS motto '*Samp tya jamp* – Peace where there is unity' captures the spirit of unity.
 - The unifying call '*Hayso*!' – 'let us pull together!' – punctuated the assembly.
@@ -42,7 +50,9 @@ When a motto or slogan is being presented as a phrase (rather than spoken in dia
 If the motto is being **spoken** by someone in narrative ("They shouted, *Hayso!*"), apply the speech rule in 3.9.1.3 and use double quotes around the spoken text.
 
 ### 3.9.1.5 Explanations – No Quotation Marks
-Explanations are presented **without** quotation marks:
+!!! rule ""
+
+    Explanations are presented **without** quotation marks:
 
 - *rotlo*, an unleavened bread made from a variety of grains…
 - An Indian drum called *dholak*…
@@ -66,7 +76,9 @@ Set the punctuation in roman, even when the word or phrase around it is italic.
 | Plain explanation of a term | None | Roman |
 
 ## 3.9.4 Terms Used in a Special Sense
-When a common English word is used in a particular, technical, or ironic sense for which the writer wants to flag the reader, use **single quotes on first use only**. In subsequent uses within the same publication, set the term in roman without quotation marks.
+!!! rule ""
+
+    When a common English word is used in a particular, technical, or ironic sense for which the writer wants to flag the reader, use **single quotes on first use only**. In subsequent uses within the same publication, set the term in roman without quotation marks.
 
 > The committee adopted what it called a 'soft launch' approach. The soft launch began on Magshar *sud* Padvo.
 

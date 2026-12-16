@@ -5,6 +5,14 @@ The format follows [Keep a Changelog](https://keepachangelog.com/). Versions are
 
 ---
 
+## [1.39] – 2026-12-16
+
+### Changed
+- **Rule boxes in Part 3.** In every Editorial chapter, the sentence or list that states a section's rule now sits in a shaded box, so the rule stands out from its explanation and examples. The wording is unchanged.
+- **Right and wrong examples.** Examples marked ✅ and ❌ now show as a green ✓ or red ✗ on a light tint, site-wide; a right and a wrong form on one line sit side by side.
+
+---
+
 ## [1.38] – 2026-12-16
 
 ### Added

@@ -45,7 +45,9 @@ Follow this for the common case. The rules below cover edge cases (multiword phr
 
 ## 3.6.1 The Rules
 ### 3.6.1.1 Indic Words and Phrases (Not Anglicized)
-Indic words and phrases that are **not anglicized** – i.e. not found in the OED – are **italicized** in:
+!!! rule ""
+
+    Indic words and phrases that are **not anglicized** – i.e. not found in the OED – are **italicized** in:
 
 - the main text
 - photo captions and other legends
@@ -56,7 +58,9 @@ These italicized words can be collated to form a glossary at the end of the book
 > The aspirant performed *dandvats* before the *murti* of Bhagwan Swaminarayan.
 
 ### 3.6.1.2 Names and Capitalized Proper Nouns – Not Italicized
-The following are set in **roman alphabet with initial caps** – **do not italicize** them:
+!!! rule ""
+
+    The following are set in **roman alphabet with initial caps** – **do not italicize** them:
 
 - Personal names
 - Place names
@@ -73,7 +77,9 @@ The following are set in **roman alphabet with initial caps** – **do not itali
     Tithi names (*Padvo*, *Bij*, *Ekadashi*, *Punam*…) would normally be italicized under the rule in 3.6.1.1, since they are not anglicized. They are an explicit exception: they function as **named days** (like *Tuesday* or *Diwali*), so they are set roman with caps. The fortnight designators ***sud*** and ***vad***, however, remain *italic, lowercase*. See [Tithis](../tithis/index.md) (Part 4).
 
 ### 3.6.1.3 Anglicized Terms – Not Italicized
-Indic terms that have become **anglicized** are in **roman, lowercase**.
+!!! rule ""
+
+    Indic terms that have become **anglicized** are in **roman, lowercase**.
 
 > The discourse drew from the Vedas and turned to the nature of dharma.
 
@@ -81,7 +87,9 @@ Indic terms that have become **anglicized** are in **roman, lowercase**.
     Italics may sometimes be used for unfamiliar words **or if the OED definition does not fully correlate to the intended meaning**. The [3.6.6 Indic Word List](#366-indic-word-list) records the treatment for each word, including OED words that SAP prefers to italicize. [5.6 Indic Loanwords in the OED](../diacritics/indic-loanwords.md) lists the Indian-origin words that are in the OED. Such words are included in that publication's glossary.
 
 ### 3.6.1.4 Titles, Short Stories, Poems, Art
-**Do not italicize** Indic words in:
+!!! rule ""
+
+    **Do not italicize** Indic words in:
 
 - Titles of works of art
 - Short stories
@@ -91,7 +99,9 @@ Indic terms that have become **anglicized** are in **roman, lowercase**.
     Hindu shastra titles (Vachanamrut, Shikshapatri, Swamini Vato, Bhagavad Gita, Mahabharat, Ramayan, Upanishads, etc.) are **roman, capitalized, not italicized** – a BAPS-specific departure from CMS, which would italicize them as titles of works. The full rule, with citation formats and the recognized list of shastras, is at [3.15.7 Hindu Shastra Citations](citations.md#3157-hindu-shastra-citations).
 
 ### 3.6.1.5 Multiword Sanskrit and Indic Phrases
-If any essential part of a multiword phrase is non-naturalized, the usual form is to italicize the **entire** phrase as a single unit. The phrase names one concept, practice, or technical expression, and the typography shows that unity.
+!!! rule ""
+
+    If any essential part of a multiword phrase is non-naturalized, the usual form is to italicize the **entire** phrase as a single unit. The phrase names one concept, practice, or technical expression, and the typography shows that unity.
 
 - ✅ *murti puja*
 - ✅ *ekantik dharma*
@@ -116,7 +126,9 @@ Never set the non-anglicized element in roman while italicizing the anglicized o
 Phrases used as **formal names** or doctrinal designations are capitalized and roman (Akshar-Purushottam Darshan, Gunatit Guru Parampara, and Ekantik Dharma where it is used as a formal name). They follow [3.5 Doctrinal Titles & Reverential Capitalization](doctrinal-titles.md#3511-rule-1-proper-nouns-and-formal-doctrinal-titles-capitalize-everything).
 
 ## 3.6.2 Punctuation Adjacent to Italicized Phrases
-The default rule: punctuation appears in the same font as the **surrounding text**, not the italicized word or phrase. So a comma, period, question mark, or other mark following an italicized word in roman prose stays roman.
+!!! rule ""
+
+    The default rule: punctuation appears in the same font as the **surrounding text**, not the italicized word or phrase. So a comma, period, question mark, or other mark following an italicized word in roman prose stays roman.
 
 - *kem chho*? – the question mark stays roman.
 - *Bhagwan bhaji leva*. – the period stays roman.
@@ -137,7 +149,9 @@ If an italicized title's terminal punctuation conflicts with the surrounding sen
 Quotation marks adjacent to italicized words stay roman – they belong to the surrounding sentence, not the word inside.
 
 ## 3.6.3 Italics for English Emphasis
-Italics may be used to emphasize a word or short phrase in English prose – but **sparingly**. Overuse drains the device of any effect.
+!!! rule ""
+
+    Italics may be used to emphasize a word or short phrase in English prose – but **sparingly**. Overuse drains the device of any effect.
 
 > The point is not *what* he said, but *how* he said it.
 
@@ -146,10 +160,12 @@ Reserve emphasis-italics for genuine contrast or stress that the sentence rhythm
 ## 3.6.4 Shlokas, Padas, and Other Quoted Verses
 When quoting a transliterated Sanskrit, Gujarati, or Hindi verse – a *shloka*, *pada*, *bhajan* line, or scripture quotation – alongside its English translation:
 
-- The **transliterated verse** is set in *italics*.
-- The **English translation** is set in roman.
-- Both follow English-language punctuation.
-- Diacritics in the verse text are **permitted** (and preferred where pronunciation matters). The **BAPS in-house default** is the [Macron-Only Convention](../diacritics/macron-convention.md) – long *a* marked with a macron, no other diacritics. A different system (full IAST, etc.) is a project-level decision; see [SAP Diacritics Policy](../diacritics/sap-policy.md). The **prose text** around the verse stays plain-Roman per [§5.2](../diacritics/sap-policy.md). For each transliterated term, the macron-only spelling is recorded in the [glossary's](../diacritics/glossary-reference.md) `diacriticSpelling` column.
+!!! rule ""
+
+    - The **transliterated verse** is set in *italics*.
+    - The **English translation** is set in roman.
+    - Both follow English-language punctuation.
+    - Diacritics in the verse text are **permitted** (and preferred where pronunciation matters). The **BAPS in-house default** is the [Macron-Only Convention](../diacritics/macron-convention.md) – long *a* marked with a macron, no other diacritics. A different system (full IAST, etc.) is a project-level decision; see [SAP Diacritics Policy](../diacritics/sap-policy.md). The **prose text** around the verse stays plain-Roman per [§5.2](../diacritics/sap-policy.md). For each transliterated term, the macron-only spelling is recorded in the [glossary's](../diacritics/glossary-reference.md) `diacriticSpelling` column.
 
 > *māgha-māsi sitā-pakṣe pratipadī…*
 > 

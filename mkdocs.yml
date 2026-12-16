@@ -315,4 +315,5 @@ extra_javascript:
 # ---------------------------------------------------------------
 hooks:
   - hooks/site_info.py
+  - hooks/examples.py          # ✅ / ❌ in examples -> round ✓ / ✗ marks
   - hooks/heading_numbers.py   # wraps each heading's section number in <span class="sg-hnum">

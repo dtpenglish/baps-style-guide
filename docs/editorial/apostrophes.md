@@ -5,7 +5,9 @@
 Forming the possessive of singular and plural nouns, plurals of letters and abbreviations, and the apostrophe-of-omission in years.
 
 ## 3.14.1 Possessive – Singular Nouns
-Form the possessive of a singular noun by adding **'s** – even when the noun ends in *s*, *x*, *z*, or another sibilant:
+!!! rule ""
+
+    Form the possessive of a singular noun by adding **'s** – even when the noun ends in *s*, *x*, *z*, or another sibilant:
 
 - Dickens**'s** novels
 - Hopkins**'s** poetry
@@ -39,7 +41,9 @@ This follows Chicago and Oxford convention. (AP style would use *Dickens'*, *Hop
   - people**'s** choice
 
 ## 3.14.3 Exceptions – Plural-Form Names and Uninflected Nouns
-**Place names and proper names that are plural in form** (ending in *s*) take only an apostrophe in the possessive:
+!!! rule ""
+
+    **Place names and proper names that are plural in form** (ending in *s*) take only an apostrophe in the possessive:
 
 - the United States**'** policy
 - Beverly Hills**'** tax hike
@@ -80,7 +84,9 @@ For organization names, follow the entity's own form on its official site or pub
 In Word and most editors with smart-quote autocorrect, the apostrophe at the start of *'75* is auto-formatted as an opening quote (*‘75*). Type the apostrophe twice and delete the first one to force a closing apostrophe.
 
 ## 3.14.7 What an Apostrophe Doesn't Do
-The apostrophe marks possession or contraction – never an ordinary plural:
+!!! rule ""
+
+    The apostrophe marks possession or contraction – never an ordinary plural:
 
 - ❌ apple**'s** for sale   ✅ apples for sale
 - ❌ tomato**'s**, banana**'s**   ✅ tomatoes, bananas

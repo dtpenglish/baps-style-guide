@@ -5,9 +5,11 @@
 When to spell out numbers in words and when to use numerals; how to write dates, units of measure, and currency.
 
 ## 3.8.1 The Rule
-- **Spell out** whole numbers from **one through ten** in narrative prose.
-- **Use numerals** from **11 onwards**, and always for measurements, statistics, ages, dates, percentages, currency, times of day, and consistency within technical contexts.
-- **Round numbers in speech** generally go in words, whatever their size: *“There must have been a hundred people in the sabha,” he said.*
+!!! rule ""
+
+    - **Spell out** whole numbers from **one through ten** in narrative prose.
+    - **Use numerals** from **11 onwards**, and always for measurements, statistics, ages, dates, percentages, currency, times of day, and consistency within technical contexts.
+    - **Round numbers in speech** generally go in words, whatever their size: *“There must have been a hundred people in the sabha,” he said.*
 
 This is the default. A book may choose a different threshold (for example, CMS's one to one hundred) or use numerals throughout, provided it applies that choice consistently from start to finish. Record the choice in the book's style sheet – see [9.5 Book Style Sheets](../workflows/style-sheets.md).
 
@@ -51,14 +53,18 @@ The default departs from CMS (which spells out one through one hundred) and alig
 
 ## 3.8.4 Edge Cases
 ### 3.8.4.1 Don't Start a Sentence with a Numeral
-Spell it out, or recast the sentence:
+!!! rule ""
+
+    Spell it out, or recast the sentence:
 
 - ❌ 213 footnotes appear in the Vachanamrut.
 - ✅ Two hundred and thirteen footnotes appear in the Vachanamrut.
 - ✅ The Vachanamrut contains 213 footnotes.
 
 ### 3.8.4.2 Mixing Words and Numerals in One Passage
-Choose one form per category and stay consistent within a passage. If a passage discusses several quantities of the same kind, use **numerals throughout** – even for quantities below 11:
+!!! rule ""
+
+    Choose one form per category and stay consistent within a passage. If a passage discusses several quantities of the same kind, use **numerals throughout** – even for quantities below 11:
 
 > Of the 213 footnotes, 47 cite the Shikshapatri, 31 cite the Vachanamrut, and 8 cite the Swamini Vato.
 
@@ -77,10 +83,14 @@ Choose one form per category and stay consistent within a passage. If a passage 
 - **Ranges:** numerals – *2.5–3 m*.
 
 ### 3.8.4.5 V.S. (Vikram Samvat) Years
-Always numerals, with a non-breaking space after *V.S.*: *V.S. 2080*, *V.S. 1781*. For the full Hindu-calendar date, see [3.8.6.3](#3863-hindu-calendar-dates).
+!!! rule ""
+
+    Always numerals, with a non-breaking space after *V.S.*: *V.S. 2080*, *V.S. 1781*. For the full Hindu-calendar date, see [3.8.6.3](#3863-hindu-calendar-dates).
 
 ### 3.8.4.6 Digit Grouping: Lakh and Crore
-Use **international digit grouping** – commas every three digits – and *million* / *billion* for large round numbers:
+!!! rule ""
+
+    Use **international digit grouping** – commas every three digits – and *million* / *billion* for large round numbers:
 
 - ✅ 100,000    ❌ 1,00,000
 - ✅ 10 million    ❌ 1 crore
@@ -92,14 +102,18 @@ Keep *lakh* and *crore* only in **India-specific books** written for Indian read
 The hyphen is the only dash that appears in compound modifiers with numbers. For en dashes – unspaced for ranges and complex compounds, spaced for parenthetical breaks – see [Punctuation §3.10.2 Dashes](punctuation.md#3102-dashes).
 
 ### 3.8.5.1 Hyphenate Compound Numerals (21–99) When Written Out
-Cardinal and ordinal compound numerals from twenty-one through ninety-nine are hyphenated when written out:
+!!! rule ""
+
+    Cardinal and ordinal compound numerals from twenty-one through ninety-nine are hyphenated when written out:
 
 - **twenty-nine** members
 - the **forty-third** anniversary
 - her **ninety-fifth** birthday
 
 ### 3.8.5.2 Hyphenate Compound Adjectives with Number + Noun
-When a number plus a noun forms a compound adjective before another noun, hyphenate them:
+!!! rule ""
+
+    When a number plus a noun forms a compound adjective before another noun, hyphenate them:
 
 | Pattern | Example |
 |---|---|
@@ -112,7 +126,9 @@ When a number plus a noun forms a compound adjective before another noun, hyphen
 When the number applies in standalone (non-modifier) usage, no hyphen: *the entrance was two metres wide*; *the project cost \$4 million*.
 
 ### 3.8.5.3 No Hyphen Before Symbols or Unit Abbreviations
-A hyphen never appears between a numeral and a symbol or a unit abbreviation (metric or imperial), even in adjectival use:
+!!! rule ""
+
+    A hyphen never appears between a numeral and a symbol or a unit abbreviation (metric or imperial), even in adjectival use:
 
 - ✅ a 100 °C thermometer    ❌ a 100-°C thermometer
 - ✅ a 30% increase    ❌ a 30-% increase
@@ -123,7 +139,9 @@ A hyphen never appears between a numeral and a symbol or a unit abbreviation (me
 - ✅ a 5 lb bag    ❌ a 5-lb bag
 
 ### 3.8.5.4 Use Singular Form in Compound Modifiers
-When a **spelled-out** unit appears in a compound adjective, use the **singular** form even for multiple units:
+!!! rule ""
+
+    When a **spelled-out** unit appears in a compound adjective, use the **singular** form even for multiple units:
 
 - a **10-foot** tree (not *10-feet*)
 - a **5-pound** bag
@@ -144,7 +162,9 @@ Standalone usage takes the plural: *He climbed 10 feet. The bag weighs 5 pounds.
 This is the same rule as [3.8.5.3](#3853-no-hyphen-before-symbols-or-unit-abbreviations) – extended here to all unit abbreviations, both metric and imperial.
 
 ### 3.8.5.5 No Hyphen with a Possessive Noun
-A possessive noun preceded by a number takes no hyphen:
+!!! rule ""
+
+    A possessive noun preceded by a number takes no hyphen:
 
 - *one week's pay*
 - *40 hours' work*
@@ -152,7 +172,9 @@ A possessive noun preceded by a number takes no hyphen:
 - *10 months' leave*
 
 ### 3.8.5.6 Space Between Number and Unit
-Insert a space between the numeral and a unit symbol or abbreviation:
+!!! rule ""
+
+    Insert a space between the numeral and a unit symbol or abbreviation:
 
 - 5 km, 200 g, 32 °C, 100 ml, 12 ft
 
@@ -175,7 +197,9 @@ A compound modifier with a spelled-out compound number (*two hundred and fifty*,
 
 ## 3.8.6 Dates
 ### 3.8.6.1 Day, Month, Year
-Write Gregorian dates as **day month year**, with the month in full: no ordinal suffixes, no leading zeros, and no commas.
+!!! rule ""
+
+    Write Gregorian dates as **day month year**, with the month in full: no ordinal suffixes, no leading zeros, and no commas.
 
 - ✅ 3 April 1781
 - ✅ The mandir was inaugurated on 7 December 2024.
@@ -186,7 +210,9 @@ Write Gregorian dates as **day month year**, with the month in full: no ordinal 
 A day and month without a year follow the same order: *on 15 August*.
 
 ### 3.8.6.2 Date Ranges
-Use an **unspaced en dash** ([3.10.2](punctuation.md#3102-dashes)), and give **years in full** in running text:
+!!! rule ""
+
+    Use an **unspaced en dash** ([3.10.2](punctuation.md#3102-dashes)), and give **years in full** in running text:
 
 | Range | Example |
 |---|---|
@@ -198,7 +224,9 @@ Use an **unspaced en dash** ([3.10.2](punctuation.md#3102-dashes)), and give **y
 With *from* or *between*, use words, not the dash: *from 1819 to 1829*; *between 1819 and 1829* – see [3.10.2.2](punctuation.md#31022-ranges-with-from-and-between).
 
 ### 3.8.6.3 Hindu-Calendar Dates
-A date in the Hindu calendar takes the form **month – *sud* or *vad* – tithi, V.S. year**, with the Gregorian equivalent, where given, in **parentheses**:
+!!! rule ""
+
+    A date in the Hindu calendar takes the form **month – *sud* or *vad* – tithi, V.S. year**, with the Gregorian equivalent, where given, in **parentheses**:
 
 > The shilanyas was performed on Magshar *sud* Padvo, V.S.&nbsp;2080 (28 November 2023).
 
@@ -210,7 +238,9 @@ A date in the Hindu calendar takes the form **month – *sud* or *vad* – tithi
 Common variant spellings of months and tithis are listed at [4.6.3](../tithis/index.md#463-variant-spellings).
 
 ### 3.8.6.4 Eras: BCE and CE
-Write *BCE* and *CE* **after the year**, in **small capitals**, with **no periods**:
+!!! rule ""
+
+    Write *BCE* and *CE* **after the year**, in **small capitals**, with **no periods**:
 
 - 57–56 <span style="font-variant: small-caps;">bce</span>
 - 1819 <span style="font-variant: small-caps;">ce</span>
@@ -218,7 +248,9 @@ Write *BCE* and *CE* **after the year**, in **small capitals**, with **no period
 Full capitals (*BCE*, *CE*) are also acceptable, provided a publication uses one form throughout.
 
 ## 3.8.7 Indian and Metric Units
-Indian units (*gau*, maund, *vigho*) and metric units may **both** be used. Two conditions:
+!!! rule ""
+
+    Indian units (*gau*, maund, *vigho*) and metric units may **both** be used. Two conditions:
 
 - **Accurate calculations.** Any conversion, total, or equivalent must be checked. Regional units vary in size, so take an equivalent from a reliable source rather than a rule of thumb.
 - **Consistent usage.** Within a publication, measure the same kind of quantity in the same unit; don't switch between units without reason. If an equivalent is given, give it the same way each time, in parentheses after the original unit.
@@ -226,7 +258,9 @@ Indian units (*gau*, maund, *vigho*) and metric units may **both** be used. Two 
 Indian units are written out in full, never abbreviated, so they follow the general rule ([3.8.1](#381-the-rule)): *one gau*, *a maund of grain*. Italic or roman follows [3.6 Italics](italics.md); explain the unit in the glossary. Metric units take numerals and the usual abbreviations: *12 km*, *20 kg*.
 
 ## 3.8.8 Currency
-Amounts of money take numerals ([3.8.3](#383-use-numerals)). The form of the currency is the book's choice:
+!!! rule ""
+
+    Amounts of money take numerals ([3.8.3](#383-use-numerals)). The form of the currency is the book's choice:
 
 - **Rupees.** *Rupees* (capitalized), *rupees* (lowercase), or the symbol ₹ are all acceptable: *500 Rupees*, *500 rupees*, *₹500*.
 - **Historical coins** (*ral*, *dokdo*). Any singular and plural form in current use is acceptable – for example *dokdo*, *dokda*, *dokdos*. Italic or roman follows [3.6 Italics](italics.md); explain the coin in the glossary.

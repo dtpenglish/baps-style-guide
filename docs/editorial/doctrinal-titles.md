@@ -8,7 +8,9 @@ This page resolves the recurring question: **when does the adjective get capital
 
 ## 3.5.1 The Four Rules
 ### 3.5.1.1 Rule 1 – Proper Nouns and Formal Doctrinal Titles → Capitalize Everything
-When the phrase refers to a **specific, doctrinally defined entity** or an **officially recognized title**, the entire fixed phrase behaves as a proper noun. Capitalize every principal word – including adjectives.
+!!! rule ""
+
+    When the phrase refers to a **specific, doctrinally defined entity** or an **officially recognized title**, the entire fixed phrase behaves as a proper noun. Capitalize every principal word – including adjectives.
 
 Examples – formal titles and named entities:
 
@@ -37,7 +39,9 @@ The adjective is part of a fixed title, not a descriptor – so it carries the c
 Choose one lowercase form for a publication and keep to it. The italic treatment is set out at [3.6.1.5 Multiword Sanskrit and Indic Phrases](italics.md#3615-multiword-sanskrit-and-indic-phrases).
 
 ### 3.5.1.2 Rule 2 – Generic Descriptions of Qualities or States → All Lowercase
-When the phrase refers to a **quality**, a **state of being**, or a **doctrinal concept used descriptively or academically**, both the adjective and the noun are lowercase.
+!!! rule ""
+
+    When the phrase refers to a **quality**, a **state of being**, or a **doctrinal concept used descriptively or academically**, both the adjective and the noun are lowercase.
 
 Examples:
 
@@ -61,7 +65,9 @@ The use of the indefinite article *a* / *an* is a strong signal: *a satpurush* i
 This supports the noun test; it does not replace it. An adjective before the noun can still be descriptive (a *gunatit* state), so apply the noun test first.
 
 ### 3.5.1.3 Rule 3 – Adjective + Reverential Noun → Capitalize the Adjective Only in an Approved Designation
-When a **reverential noun** refers to the manifest Satpurush (the living Gunatit Guru), **capitalize the noun and set it roman**. An adjective before it does **not** take a capital from the noun. Capitalize the adjective only where the phrase is an **approved designation**; a descriptive adjective stays lowercase.
+!!! rule ""
+
+    When a **reverential noun** refers to the manifest Satpurush (the living Gunatit Guru), **capitalize the noun and set it roman**. An adjective before it does **not** take a capital from the noun. Capitalize the adjective only where the phrase is an **approved designation**; a descriptive adjective stays lowercase.
 
 The reverential nouns are *Sadhu*, *Guru*, *Satpurush*, *Sant*, and *Bhakta* where it refers to the Satpurush.
 
@@ -103,7 +109,9 @@ To distinguish Rule 3 from Rule 2: the noun is the test. If the noun is a **reve
 **Model paragraphs.** Example sentences and model paragraphs written to Rule 3 will be added to this chapter. They quote the Vachanamrut and other shastras – Swamini Vato, Shikshapatri, Satsang Diksha, and others.
 
 ### 3.5.1.4 Rule 4 – Named, Identifiable Persons → Capitalize Everything
-When the Satpurush is mentioned **by name**, capitalize every component including the adjectives, exactly as in Rule 1.
+!!! rule ""
+
+    When the Satpurush is mentioned **by name**, capitalize every component including the adjectives, exactly as in Rule 1.
 
 Examples:
 
@@ -115,7 +123,9 @@ Examples:
 These are proper titles of specific individuals. *Pragat Brahmaswarup* is the prefix used for the present guru during his lifetime. *Brahmaswarup* before a guru's name is optional – see [2.2.5.4 The Brahmaswarup Gurus](../translation/translation-rules.md#2254-the-brahmaswarup-gurus).
 
 ### 3.5.1.5 *Swami* as a Substitute for a Specific Name
-When ***Swami*** is used to refer back to a **specific, previously identified individual** (e.g. Shukanand Swami in a passage already introducing him), it functions as a shortened proper name and is **capitalized, roman**:
+!!! rule ""
+
+    When ***Swami*** is used to refer back to a **specific, previously identified individual** (e.g. Shukanand Swami in a passage already introducing him), it functions as a shortened proper name and is **capitalized, roman**:
 
 > Bhagwan Swaminarayan asked **Swami** to initiate Dungar by giving *vartman*. Dungar gazed up at **Swami** constantly.
 
@@ -125,7 +135,9 @@ Lowercase ***swami*** in generic plural or descriptive usage:
 - a *swami* arrived from Vartal
 
 ### 3.5.1.6 Descriptive Phrases for the Sadhu – Lowercase
-Phrases like ***the God-realized sadhu***, ***the true sadhu***, ***a holy sadhu***, ***an enlightened sadhu*** are **descriptive**, not formal doctrinal titles. Set them in **roman, lowercase**:
+!!! rule ""
+
+    Phrases like ***the God-realized sadhu***, ***the true sadhu***, ***a holy sadhu***, ***an enlightened sadhu*** are **descriptive**, not formal doctrinal titles. Set them in **roman, lowercase**:
 
 > Swamishri spoke extensively about the concept of the God-realized sadhu as the gateway to liberation.
 > Bhagatji was indeed the enlightened sadhu that Yagnapurushdasji had described.

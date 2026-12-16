@@ -36,7 +36,9 @@ Two working rules follow from these aims:
 A small set of idiomatic choices that recur in our prose. Redundant prepositions carried over from Indian English (*discuss about*, *return back*) are listed in [11.2.9](../pitfalls/index.md#1129-pleonastic-prepositions-discuss-about-return-back-reach-at-mention-about-order-for).
 
 ### 3.2.3.1 *at* vs. *in* with Place Names
-Use ***at*** for towns or smaller specific locations in narrative prose:
+!!! rule ""
+
+    Use ***at*** for towns or smaller specific locations in narrative prose:
 
 - ✅ in the house **at** Jhinjhavadar
 - ✅ bathe in the sea **at** Mangrol
@@ -45,14 +47,18 @@ Use ***at*** for towns or smaller specific locations in narrative prose:
 ***in*** is correct for larger regions or country-level scope: *in Gujarat*, *in India*.
 
 ### 3.2.3.2 *detachment from*, not *detachment towards*
-The English collocation is *detachment **from***:
+!!! rule ""
+
+    The English collocation is *detachment **from***:
 
 > When we realize the perishable nature of our own body, our relatives, and all objects of sense gratification, we easily develop **detachment from** them.
 
 *Detachment towards* is not idiomatic English.
 
 ### 3.2.3.3 Prepositions and Verb Patterns
-Use the English construction, not one carried over from Gujarati or Indian English.
+!!! rule ""
+
+    Use the English construction, not one carried over from Gujarati or Indian English.
 
 | Use | Not |
 |---|---|
@@ -100,10 +106,12 @@ When you expand a contraction in a negative question, move *not* after the subje
 For the apostrophe in contractions, see [3.14 Apostrophes & Possessives](apostrophes.md).
 
 ## 3.2.5 Transitions
-- **Use a linking word only where the logical relation is real.** *However* and *but* mark a real contrast; *therefore*, *thus*, and *so* a real consequence; *moreover* and *also* a real addition; *thereafter* a real sequence. Where the relation is weaker, use *and* or nothing.
-- **Do not add or swap linking words mechanically.** In translated scripture especially, keep the connective the logic of the original requires; do not replace one with another for variety.
-- ***In actual fact* is not used.** Use *in fact*, *yet*, or *in reality*, or nothing, as the logic requires.
-- **Avoid *And* at the start of a sentence as far as possible.** Join the sentence to the one before, or drop *And*.
+!!! rule ""
+
+    - **Use a linking word only where the logical relation is real.** *However* and *but* mark a real contrast; *therefore*, *thus*, and *so* a real consequence; *moreover* and *also* a real addition; *thereafter* a real sequence. Where the relation is weaker, use *and* or nothing.
+    - **Do not add or swap linking words mechanically.** In translated scripture especially, keep the connective the logic of the original requires; do not replace one with another for variety.
+    - ***In actual fact* is not used.** Use *in fact*, *yet*, or *in reality*, or nothing, as the logic requires.
+    - **Avoid *And* at the start of a sentence as far as possible.** Join the sentence to the one before, or drop *And*.
 
 ??? example "Show me – transitions"
 
@@ -122,10 +130,12 @@ For the apostrophe in contractions, see [3.14 Apostrophes & Possessives](apostro
 For commas after opening words such as *Thus* and *Thereafter*, see [3.10 Punctuation](punctuation.md).
 
 ## 3.2.6 Claims and Superlatives
-- **No unsupported superlatives.** *Unprecedented*, *first ever*, *largest in the world*, and *historic* stand only where a reliable source supports them. Otherwise describe what happened.
-- **Keep fact and interpretation apart.** State the event; mark an opinion or interpretation as such.
-- **Do not imply cause without evidence.** *After the camp, attendance rose* is a fact; *The camp raised attendance* is a claim that needs support.
-- **Verify the facts behind every claim** – dates, names, attendance figures, and records. See [9.4 Editing & Prepress Checklists](../workflows/checklists.md).
+!!! rule ""
+
+    - **No unsupported superlatives.** *Unprecedented*, *first ever*, *largest in the world*, and *historic* stand only where a reliable source supports them. Otherwise describe what happened.
+    - **Keep fact and interpretation apart.** State the event; mark an opinion or interpretation as such.
+    - **Do not imply cause without evidence.** *After the camp, attendance rose* is a fact; *The camp raised attendance* is a claim that needs support.
+    - **Verify the facts behind every claim** – dates, names, attendance figures, and records. See [9.4 Editing & Prepress Checklists](../workflows/checklists.md).
 
 ??? example "Show me – claims"
 
@@ -134,7 +144,9 @@ For commas after opening words such as *Thus* and *Thereafter*, see [3.10 Punctu
     ✅ *The festival drew 50,000 visitors over three days.*
 
 ## 3.2.7 Passages to Refer to the Publisher
-Some passages are not for the editor to settle alone. Refer them to the publisher; they are reviewed by the Editorial Team before publication:
+!!! rule ""
+
+    Some passages are not for the editor to settle alone. Refer them to the publisher; they are reviewed by the Editorial Team before publication:
 
 - statements about other faiths, communities, or beliefs;
 - medical or health claims; and
@@ -152,53 +164,67 @@ In every publication:
 - **Direct discourse of God and the gurus.** The words of Bhagwan Swaminarayan, Aksharbrahma Gunatitanand Swami, and the gurus are set like any other speech: double quotation marks ([3.10 Punctuation](punctuation.md)) and lowercase pronouns ([3.3 Capitalization](capitalization.md)). They take no further distinct treatment – no display setting or italics to set them apart.
 
 ### 3.2.8.1 Brochures and Reports
-- Be concise.
-- Use statistics that can be verified.
-- Group services and activities into clear categories.
-- Keep factual claims proportionate – see [3.2.6](#326-claims-and-superlatives).
-- Keep promotional language to a minimum. For over-formal business phrasing, see [11.2.14](../pitfalls/index.md#11214-over-formal-business-english-the-same-the-undersigned-please-find-attached-herewith).
+!!! rule ""
+
+    - Be concise.
+    - Use statistics that can be verified.
+    - Group services and activities into clear categories.
+    - Keep factual claims proportionate – see [3.2.6](#326-claims-and-superlatives).
+    - Keep promotional language to a minimum. For over-formal business phrasing, see [11.2.14](../pitfalls/index.md#11214-over-formal-business-english-the-same-the-undersigned-please-find-attached-herewith).
 
 ### 3.2.8.2 Academic Works
-- Define key terms on first use.
-- Give precise references, following [3.15 Citations & References](citations.md).
-- Make sources transparent: the reader can trace every quotation and claim.
-- Use scholarly transliteration and diacritics only where the publication follows a strict academic system – see [5.2 SAP Diacritics Policy](../diacritics/sap-policy.md).
+!!! rule ""
+
+    - Define key terms on first use.
+    - Give precise references, following [3.15 Citations & References](citations.md).
+    - Make sources transparent: the reader can trace every quotation and claim.
+    - Use scholarly transliteration and diacritics only where the publication follows a strict academic system – see [5.2 SAP Diacritics Policy](../diacritics/sap-policy.md).
 
 ### 3.2.8.3 Youth Writing
-- Define the topic early.
-- Develop the argument in a logical sequence.
-- Use relevant examples and verified research.
-- When telling a scriptural story, show how it serves the main point.
-- Avoid sentence fragments, abrupt transitions, and superficial science analogies.
-- End with a practical message.
-- Avoid abbreviated shastra forms – see [3.15.7 Hindu Shastra Citations](citations.md#3157-hindu-shastra-citations).
+!!! rule ""
+
+    - Define the topic early.
+    - Develop the argument in a logical sequence.
+    - Use relevant examples and verified research.
+    - When telling a scriptural story, show how it serves the main point.
+    - Avoid sentence fragments, abrupt transitions, and superficial science analogies.
+    - End with a practical message.
+    - Avoid abbreviated shastra forms – see [3.15.7 Hindu Shastra Citations](citations.md#3157-hindu-shastra-citations).
 
 ### 3.2.8.4 Scripture
-- Keep fidelity to the source – see [2.2 Translation Rules](../translation/translation-rules.md).
-- Use dignified language and precise theology.
-- Keep lists explicit, and the sequence and logic accurate.
-- Keep interpretive additions to a minimum.
-- Document notes and terminology.
+!!! rule ""
+
+    - Keep fidelity to the source – see [2.2 Translation Rules](../translation/translation-rules.md).
+    - Use dignified language and precise theology.
+    - Keep lists explicit, and the sequence and logic accurate.
+    - Keep interpretive additions to a minimum.
+    - Document notes and terminology.
 
 ### 3.2.8.5 Biography and Devotional Works
-- Write a respectful, engaging narrative.
-- Keep the chronology accurate.
-- Let dialogue sound natural.
-- Draw a clear line between documented events and interpretation – see [3.2.6](#326-claims-and-superlatives).
+!!! rule ""
+
+    - Write a respectful, engaging narrative.
+    - Keep the chronology accurate.
+    - Let dialogue sound natural.
+    - Draw a clear line between documented events and interpretation – see [3.2.6](#326-claims-and-superlatives).
 
 ### 3.2.8.6 Youth Magazines
-- Write accessible but substantial prose, in full sentences.
-- Use meaningful subheadings.
-- Develop each piece logically.
-- Use relatable examples.
-- Weave in the spiritual application.
-- Contractions in narration ([3.2.4](#324-contractions)) and singular *they* ([3.17.7](grammar-usage.md#3177-singular-they)) may be used more freely in youth and informal titles. Record the choice in the book's style sheet ([9.5](../workflows/style-sheets.md)).
+!!! rule ""
+
+    - Write accessible but substantial prose, in full sentences.
+    - Use meaningful subheadings.
+    - Develop each piece logically.
+    - Use relatable examples.
+    - Weave in the spiritual application.
+    - Contractions in narration ([3.2.4](#324-contractions)) and singular *they* ([3.17.7](grammar-usage.md#3177-singular-they)) may be used more freely in youth and informal titles. Record the choice in the book's style sheet ([9.5](../workflows/style-sheets.md)).
 
 ### 3.2.8.7 Children's Books
-- Use age-appropriate words and concrete explanations.
-- Write shorter sentences, but complete ones.
-- Tell engaging narratives.
-- Simplify theology accurately, and have it checked by a qualified reviewer.
+!!! rule ""
+
+    - Use age-appropriate words and concrete explanations.
+    - Write shorter sentences, but complete ones.
+    - Tell engaging narratives.
+    - Simplify theology accurately, and have it checked by a qualified reviewer.
 
 ## 3.2.9 See Also
 - [3.3 Capitalization](capitalization.md) – reverential capitalization, terms of address, and lowercase divine pronouns.

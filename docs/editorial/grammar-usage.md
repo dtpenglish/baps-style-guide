@@ -15,21 +15,27 @@ Short grammar and usage rules that SAP editors apply in every manuscript. Where 
 | *each other* or *one another*? | *each other* for two; *one another* for more than two. |
 
 ## 3.17.1 Possessive Before a Gerund
-A noun or pronoun before a verbal noun (a gerund) takes the possessive. If the possessive sounds awkward, recast.
+!!! rule ""
+
+    A noun or pronoun before a verbal noun (a gerund) takes the possessive. If the possessive sounds awkward, recast.
 
 - ✅ *We were surprised by **his** leaving early.*
 - ❌ *We were surprised by **him** leaving early.*
 - ✅ *The **sadhu's** arriving on foot moved the villagers.* – or, recast: *The villagers were moved that the sadhu had arrived on foot.*
 
 ## 3.17.2 Dangling Openers
-An opening phrase must describe the subject that follows it.
+!!! rule ""
+
+    An opening phrase must describe the subject that follows it.
 
 - ❌ *Arriving at the mandir, the doors were already closed.* (The doors did not arrive.)
 - ✅ *Arriving at the mandir, we found the doors already closed.*
 - ✅ *When we arrived at the mandir, the doors were already closed.*
 
 ## 3.17.3 Sentence Fragments
-A sentence opening with *Because* needs a main clause. Join it to the sentence before, or drop *Because*. The same applies to fragments opening with *Which*, *Until*, or *And then* that have no subject and verb of their own.
+!!! rule ""
+
+    A sentence opening with *Because* needs a main clause. Join it to the sentence before, or drop *Because*. The same applies to fragments opening with *Which*, *Until*, or *And then* that have no subject and verb of their own.
 
 - ❌ *The pilgrims waited at the station. Because the road was flooded.*
 - ✅ *The pilgrims waited at the station, because the road was flooded.*
@@ -43,16 +49,20 @@ A sentence opening with *Because* needs a main clause. Join it to the sentence b
 For complete sentences in general, see [3.2.2 Writing Clear Sentences](tone-and-voice.md#322-writing-clear-sentences).
 
 ## 3.17.4 Sequence of Tenses
-- **An earlier past takes *had*.** *By the time we arrived, the assembly **had** begun.*
-- **A past condition takes *had* with *would have*.** *If he **had left** earlier, he **would have reached** Gadhada by nightfall.* Not *If he would have left …*
-- **After a past main verb, use *might*, not *may*.** *He said he **might** come.*
-- **Reported speech shifts back.** *She said, “I am tired.”* → *She said she **was** tired.*
-- **A general truth stays in the present.** *He taught that honesty **is** the foundation of character.*
-- **No stray present tense in past narrative.** Keep a past-tense account in the past.
-- **In past narrative, *ago* becomes *earlier*.** *He recalled that he had visited the mandir ten years **earlier**.* For *years back*, see [11.2.12](../pitfalls/index.md#11212-years-back-days-back-years-ago).
+!!! rule ""
+
+    - **An earlier past takes *had*.** *By the time we arrived, the assembly **had** begun.*
+    - **A past condition takes *had* with *would have*.** *If he **had left** earlier, he **would have reached** Gadhada by nightfall.* Not *If he would have left …*
+    - **After a past main verb, use *might*, not *may*.** *He said he **might** come.*
+    - **Reported speech shifts back.** *She said, “I am tired.”* → *She said she **was** tired.*
+    - **A general truth stays in the present.** *He taught that honesty **is** the foundation of character.*
+    - **No stray present tense in past narrative.** Keep a past-tense account in the past.
+    - **In past narrative, *ago* becomes *earlier*.** *He recalled that he had visited the mandir ten years **earlier**.* For *years back*, see [11.2.12](../pitfalls/index.md#11212-years-back-days-back-years-ago).
 
 ## 3.17.5 The Subjunctive
-Use the subjunctive after *lest* and in an unreal condition with *if … were*.
+!!! rule ""
+
+    Use the subjunctive after *lest* and in an unreal condition with *if … were*.
 
 - ✅ *He kept his distance from praise, lest he **become** proud.*
 - ❌ *lest he becomes proud*
@@ -62,7 +72,9 @@ Use the subjunctive after *lest* and in an unreal condition with *if … were*.
 Where the condition is real, not imagined, the ordinary past stays: *If he **was** at the assembly, he will have heard the announcement.*
 
 ## 3.17.6 Subject–Verb Agreement
-The verb agrees with its subject – not with the nearest noun.
+!!! rule ""
+
+    The verb agrees with its subject – not with the nearest noun.
 
 - **Across a long subject.** *The list of names **is** on the notice board.* Not *are*.
 - ***Each*, *every*, *either*, *neither* are singular.** *Each of the devotees **has** faith.* *Neither of the two **declines**.*
@@ -90,20 +102,26 @@ For American-ruled books, see [3.19 American-Ruled Books](american-english.md).
 
 ## 3.17.8 Usage Points
 ### 3.17.8.1 *Each Other* and *One Another*
-*Each other* for two; *one another* for more than two.
+!!! rule ""
+
+    *Each other* for two; *one another* for more than two.
 
 - ✅ *The two brothers helped **each other**.*
 - ✅ *The devotees in the assembly greeted **one another**.*
 
 ### 3.17.8.2 *The Former* and *the Latter*
-*The former* and *the latter* refer to one of **two** things only. For three or more, use *the first* and *the last*, or repeat the noun.
+!!! rule ""
+
+    *The former* and *the latter* refer to one of **two** things only. For three or more, use *the first* and *the last*, or repeat the noun.
 
 - ✅ *He visited Gadhada and Sarangpur; **the latter** was his last stop.*
 - ❌ *He visited Gadhada, Sarangpur, and Bochasan; **the latter** was his last stop.*
 - ✅ *… Bochasan was his last stop.*
 
 ### 3.17.8.3 *Is When* in Definitions
-Do not build a definition on *is when* (or *is where*). Write *X is …*, or *X is for a person to …*.
+!!! rule ""
+
+    Do not build a definition on *is when* (or *is where*). Write *X is …*, or *X is for a person to …*.
 
 - ❌ *Detachment is when one has no attachment to objects.*
 - ✅ *Detachment is freedom from attachment to objects.*

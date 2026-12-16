@@ -536,3 +536,71 @@
 }
 .md-typeset .sg-updated:hover { color: #000; background: var(--md-accent-fg-color); }
 @media print { .sg-goto, .md-typeset .sg-updated { display: none !important; } }
+
+/* ---------------------------------------------------------------
+   Right and wrong examples: ✅ / ❌ in the Markdown become round
+   ✓ / ✗ marks (hooks/examples.py). A list item that starts with one
+   gets a light tint; an item holding both stays untinted.
+   --------------------------------------------------------------- */
+.md-typeset .sg-mark {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 1.25em;
+  height: 1.25em;
+  margin-right: 0.4em;
+  border-radius: 50%;
+  vertical-align: -0.15em;
+  font-size: 0.85em;
+  font-weight: 700;
+  line-height: 1;
+  color: #fff;
+  user-select: none;
+}
+.md-typeset .sg-mark--do   { background: #2e7d32; }
+.md-typeset .sg-mark--dont { background: #c62828; }
+.md-typeset li.sg-ex + li.sg-ex { margin-top: 0.15em; }
+[dir] .md-typeset ul > li.sg-ex { list-style: none; margin-left: 0.2em; }
+.md-typeset li.sg-ex--do,
+.md-typeset li.sg-ex--dont {
+  padding: 0.15em 0.55em;
+  border-radius: 0.2rem;
+}
+.md-typeset li.sg-ex--do   { background: rgba(46, 125, 50, 0.08); }
+.md-typeset li.sg-ex--dont { background: rgba(198, 40, 40, 0.07); }
+[data-md-color-scheme="slate"] .md-typeset li.sg-ex--do   { background: rgba(102, 187, 106, 0.12); }
+[data-md-color-scheme="slate"] .md-typeset li.sg-ex--dont { background: rgba(239, 83, 80, 0.12); }
+
+/* ---------------------------------------------------------------
+   Rule box: !!! rule "" around a section's rule sentence. No title,
+   body-size text, the brand colour on the left.
+   --------------------------------------------------------------- */
+.md-typeset .admonition.rule {
+  font-size: inherit;
+  border: 0;
+  border-left: 0.25rem solid var(--md-primary-fg-color);
+  border-radius: 0.2rem;
+  background: rgba(63, 81, 181, 0.06);
+  box-shadow: none;
+  padding: 0.1rem 1rem;
+}
+[data-md-color-scheme="slate"] .md-typeset .admonition.rule {
+  border-left-color: var(--md-accent-fg-color);
+  background: rgba(255, 193, 7, 0.07);
+}
+.md-typeset .admonition.rule > :first-child { margin-top: 0.6em; }
+.md-typeset .admonition.rule > :last-child  { margin-bottom: 0.6em; }
+/* A right/wrong pair on one line: two tinted halves side by side */
+.md-typeset li.sg-ex--pair {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.4rem;
+}
+.md-typeset .sg-ex__half { padding: 0.15em 0.55em; border-radius: 0.2rem; }
+.md-typeset .sg-ex__half--do   { background: rgba(46, 125, 50, 0.08); }
+.md-typeset .sg-ex__half--dont { background: rgba(198, 40, 40, 0.07); }
+[data-md-color-scheme="slate"] .md-typeset .sg-ex__half--do   { background: rgba(102, 187, 106, 0.12); }
+[data-md-color-scheme="slate"] .md-typeset .sg-ex__half--dont { background: rgba(239, 83, 80, 0.12); }
+@media screen and (max-width: 44.9375em) {
+  .md-typeset li.sg-ex--pair { grid-template-columns: 1fr; gap: 0.15rem; }
+}

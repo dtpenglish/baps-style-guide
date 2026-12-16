@@ -32,7 +32,9 @@ The place of publication is left out, as CMS 18 recommends. Give the publisher a
     Note the two BAPS-specific conventions on shastra citations: (a) shastra titles (Vachanamrut, Bhagavad Gita) are **roman, not italicized**; (b) **no punctuation** between title and reference (*Gadhada I 1*, not *Gadhada I.1*). See [3.15.7](#3157-hindu-shastra-citations).
 
 ## 3.15.1 When to Cite
-Cite any source you draw on, not just direct quotations.
+!!! rule ""
+
+    Cite any source you draw on, not just direct quotations.
 
 | Type | Definition | Cite? |
 |---|---|---|
@@ -44,11 +46,13 @@ Cite any source you draw on, not just direct quotations.
 When in doubt, cite.
 
 ### 3.15.1.1 Quoting Accurately
-- **Verify every quotation** against the edition you cite. Copy it from that edition, not from memory or a secondary source.
-- **Anything you add goes in square brackets** – a word supplied by the writer or translator, a name that explains a pronoun or epithet, or a clarifying gloss: *Do not yield to unmanliness, O Partha [Arjun].* Never add words without brackets.
-- **Mark omissions** with an ellipsis – see [3.10.4 Ellipses](punctuation.md#3104-ellipses).
-- **Leave quoted matter as written.** Quoted speech, letters, and poems keep their own spelling, punctuation, and grammar. Correct only plain typing errors. Do not modernize the wording or change its meaning.
-- **Keep quotation, translation, and paraphrase distinct.** A translation is cited as a translation ([3.15.7.12](#315712-translation-note)); a paraphrase takes no quotation marks.
+!!! rule ""
+
+    - **Verify every quotation** against the edition you cite. Copy it from that edition, not from memory or a secondary source.
+    - **Anything you add goes in square brackets** – a word supplied by the writer or translator, a name that explains a pronoun or epithet, or a clarifying gloss: *Do not yield to unmanliness, O Partha [Arjun].* Never add words without brackets.
+    - **Mark omissions** with an ellipsis – see [3.10.4 Ellipses](punctuation.md#3104-ellipses).
+    - **Leave quoted matter as written.** Quoted speech, letters, and poems keep their own spelling, punctuation, and grammar. Correct only plain typing errors. Do not modernize the wording or change its meaning.
+    - **Keep quotation, translation, and paraphrase distinct.** A translation is cited as a translation ([3.15.7.12](#315712-translation-note)); a paraphrase takes no quotation marks.
 
 ## 3.15.2 The Three Parts of a CMS Citation
 A CMS citation has three coordinated components, all of which must agree:
@@ -58,20 +62,26 @@ A CMS citation has three coordinated components, all of which must agree:
 3. **Entry in the Bibliography** at the end of the publication.
 
 ### 3.15.2.1 In-Text Superscripts
-- Numbers run consecutively from **1** throughout a chapter (or, in shorter pieces, throughout the whole text).
-- Each superscript follows the clause or sentence it references.
-- For placement relative to surrounding punctuation (period, comma, semicolon, colon, dash, quotation mark), see [3.11 Footnotes](footnotes.md).
+!!! rule ""
+
+    - Numbers run consecutively from **1** throughout a chapter (or, in shorter pieces, throughout the whole text).
+    - Each superscript follows the clause or sentence it references.
+    - For placement relative to surrounding punctuation (period, comma, semicolon, colon, dash, quotation mark), see [3.11 Footnotes](footnotes.md).
 
 ### 3.15.2.2 Footnote Conventions
-- **First citation of a source:** full citation (author, title, publication details, page).
-- **Subsequent citations:** shortened form – author's last name + 1–4 keywords from the title + page (e.g. *Harris, Broadway Theatre, 30.*). See [3.15.8](#3158-ibid-and-shortened-form-citations).
-- **Format:** indented first line; un-indented continuation; full numeral (not superscript) followed by a period.
+!!! rule ""
+
+    - **First citation of a source:** full citation (author, title, publication details, page).
+    - **Subsequent citations:** shortened form – author's last name + 1–4 keywords from the title + page (e.g. *Harris, Broadway Theatre, 30.*). See [3.15.8](#3158-ibid-and-shortened-form-citations).
+    - **Format:** indented first line; un-indented continuation; full numeral (not superscript) followed by a period.
 
 ### 3.15.2.3 Bibliography Conventions
-- One entry per source.
-- Alphabetized by the author's last name.
-- **Hanging indent** – first line flush left; subsequent lines indented.
-- Headed *Bibliography* or *Works Cited* on its own page at the end of the publication.
+!!! rule ""
+
+    - One entry per source.
+    - Alphabetized by the author's last name.
+    - **Hanging indent** – first line flush left; subsequent lines indented.
+    - Headed *Bibliography* or *Works Cited* on its own page at the end of the publication.
 
 ## 3.15.3 Books
 
@@ -109,7 +119,9 @@ A CMS citation has three coordinated components, all of which must agree:
 > Smith, John, Mary Jones, Robert Brown, and Sarah Davis. *Title of Book*. Publisher, Year.
 
 ### 3.15.3.4 Edited Book / Anthology
-Use *ed.* (one editor) or *eds* (more than one) after the editor name(s).
+!!! rule ""
+
+    Use *ed.* (one editor) or *eds* (more than one) after the editor name(s).
 
 **Footnote format:**
 
@@ -131,7 +143,9 @@ Use *ed.* (one editor) or *eds* (more than one) after the editor name(s).
 The comma and the period fall **outside** the closing quotation mark, because they belong to the citation, not to the title. A question mark or exclamation mark that is part of the title stays inside: *‘Who Is a Sadhu?’, in …*
 
 ### 3.15.3.6 Translated Book
-Include the translator after the title.
+!!! rule ""
+
+    Include the translator after the title.
 
 **Footnote format:**
 
@@ -233,7 +247,9 @@ For recorded discourses that have been formally published, treat as an audio or 
 **Footnote format:** *Firstname Lastname, Title (Publisher, Year), format, runtime, URL [if online].*
 
 ### 3.15.6.6 Personal Communication
-Personal communications (interviews, letters, emails) are cited in **footnotes only**, not in the bibliography.
+!!! rule ""
+
+    Personal communications (interviews, letters, emails) are cited in **footnotes only**, not in the bibliography.
 
 > 17. Sadhu Swayamprakashdas, email message to author, 13 May 2026.
 
@@ -245,13 +261,17 @@ Personal communications (interviews, letters, emails) are cited in **footnotes o
 ## 3.15.7 Hindu Shastra Citations
 SAP uses a citation convention for Hindu shastras that **differs from standard CMS NB style** in two specific ways:
 
-- **Shastra titles are roman, capitalized, not italicized** (CMS would italicize them as titles of works).
-- **No punctuation between the title and the reference numbers** – *Bhagavad Gita 2.47*, not *Bhagavad Gita, 2.47* or *Bhagavad Gita: 2.47*.
+!!! rule ""
+
+    - **Shastra titles are roman, capitalized, not italicized** (CMS would italicize them as titles of works).
+    - **No punctuation between the title and the reference numbers** – *Bhagavad Gita 2.47*, not *Bhagavad Gita, 2.47* or *Bhagavad Gita: 2.47*.
 
 The convention balances **academic clarity, scriptural authenticity, devotional sensitivity**, and **readability for a general or youth audience**. It applies in prose, captions, footnotes, and bibliography entries throughout SAP publications.
 
 ### 3.15.7.1 Recognized Shastras (Established English Forms)
-Use the established English transliteration of each title – without diacritical marks unless the publication follows a strict academic system (see [5.2 SAP Diacritics Policy](../diacritics/sap-policy.md)). Capitalize as proper nouns; do not italicize.
+!!! rule ""
+
+    Use the established English transliteration of each title – without diacritical marks unless the publication follows a strict academic system (see [5.2 SAP Diacritics Policy](../diacritics/sap-policy.md)). Capitalize as proper nouns; do not italicize.
 
 **BAPS shastras:**
 
@@ -435,7 +455,9 @@ Chapter number first, then verse number, separated by a period.
 **Abbreviation (academic or citation-heavy contexts only):** BG 4.7. Define on first use.
 
 ### 3.15.7.7 Upanishads
-Use the recognized textual divisions of each Upanishad. Subdivision schemes vary – follow the standard for each.
+!!! rule ""
+
+    Use the recognized textual divisions of each Upanishad. Subdivision schemes vary – follow the standard for each.
 
 **Examples:**
 
@@ -446,7 +468,9 @@ Use the recognized textual divisions of each Upanishad. Subdivision schemes vary
 - Brihadaranyaka Upanishad 1.3.28
 
 ### 3.15.7.8 Other Hindu Shastras
-Apply the same pattern – established English title followed by the recognized textual division:
+!!! rule ""
+
+    Apply the same pattern – established English title followed by the recognized textual division:
 
 - **Mahabharat** – Mahabharat Shanti Parva 12.45 (parva + chapter); in-text references often drop the parva when context is clear.
 - **Ramayan** – Ramayan 2.10.5 (kanda.sarga.verse).
@@ -459,7 +483,9 @@ Abbreviated forms (Vach. Gadh. I 1, BG 4.7) **aid scanning** in academic or cita
 - youth-oriented publications,
 - magazines, biographies, and pastoral material.
 
-Full forms are preferred for **clarity and reverence**. When abbreviations are used, **define them once** on first appearance, and apply consistently throughout the publication.
+!!! rule ""
+
+    Full forms are preferred for **clarity and reverence**. When abbreviations are used, **define them once** on first appearance, and apply consistently throughout the publication.
 
 ### 3.15.7.10 Quoting Shastras
 
@@ -525,7 +551,9 @@ For the typographic treatment of transliterated verse text within a block (itali
 > – Bhagavad Gita 2.71
 
 ### 3.15.7.12 Translation Note
-When citing a published English translation of a Gujarati or Sanskrit shastra, indicate the translator in the **footnote** form (the in-text shastra citation stays the same):
+!!! rule ""
+
+    When citing a published English translation of a Gujarati or Sanskrit shastra, indicate the translator in the **footnote** form (the in-text shastra citation stays the same):
 
 > *In-text:* Vachanamrut Gadhada I 1
 > *Footnote:* 22. Bhagwan Swaminarayan, Vachanamrut, trans. Sadhu Swayamprakashdas (Swaminarayan Aksharpith, 2014), Gadhada I 1.
@@ -538,7 +566,9 @@ For **unpublished** or internal Sanstha recordings (private discourses, archive 
 ## 3.15.8 *Ibid.* and Shortened-Form Citations
 
 ### 3.15.8.1 *Ibid.* (Immediate Repeat)
-When the next footnote cites the **same source** as the immediately preceding one, use *Ibid.* (italicized, with period) + page:
+!!! rule ""
+
+    When the next footnote cites the **same source** as the immediately preceding one, use *Ibid.* (italicized, with period) + page:
 
 > 1. Andrew Harris, *Broadway Theatre* (Routledge, 1994), 30.
 > 2. *Ibid.*, 32.
@@ -547,14 +577,18 @@ When the next footnote cites the **same source** as the immediately preceding on
 Use *Ibid.* alone (no page) when the page is also the same.
 
 ### 3.15.8.2 Shortened Form (Non-Immediate Repeat)
-When citing a source again after intervening notes from other sources, use the **shortened form**: author's last name + 1–4 keywords from the title + page:
+!!! rule ""
+
+    When citing a source again after intervening notes from other sources, use the **shortened form**: author's last name + 1–4 keywords from the title + page:
 
 > 1. Andrew Harris, *Broadway Theatre* (Routledge, 1994), 30.
 > 2. ...some other source...
 > 3. Harris, *Broadway Theatre*, 45.
 
 ### 3.15.8.3 *Op. cit.* and *Loc. cit.*
-**Don't use these.** CMS deprecated *op. cit.* and *loc. cit.* – use the shortened form ([3.15.8.2](#31582-shortened-form-non-immediate-repeat)) instead.
+!!! rule ""
+
+    **Don't use these.** CMS deprecated *op. cit.* and *loc. cit.* – use the shortened form ([3.15.8.2](#31582-shortened-form-non-immediate-repeat)) instead.
 
 ## 3.15.9 Common Pitfalls
 

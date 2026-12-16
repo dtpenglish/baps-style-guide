@@ -6,7 +6,9 @@ How to form the plural of an Indic word in SAP English publications. The plural 
 
 ## 3.7.1 The Rules
 ### 3.7.1.1 Plurals of Transliterated Indic Words
-An English ***s*** may be added to an italic Indic word to form its plural. The *s* takes the same format as the word it is attached to – italic word, italic *s*:
+!!! rule ""
+
+    An English ***s*** may be added to an italic Indic word to form its plural. The *s* takes the same format as the word it is attached to – italic word, italic *s*:
 
 - *rotlo* → *rotlos*
 - *murti* → *murtis*
@@ -29,20 +31,26 @@ For **anglicized** words (in the OED), the word and its *s* are roman. Follow th
 The agreed plural of each common word is given in the [3.6.6 Indic Word List](italics.md#366-indic-word-list).
 
 ### 3.7.1.2 No Double Plurals
-Where the Gujarati plural form is used, do not add an English *s* to it. The word is already plural.
+!!! rule ""
+
+    Where the Gujarati plural form is used, do not add an English *s* to it. The word is already plural.
 
 - ✅ *rotla*
 - ✅ *rotlos*
 - ❌ *rotlas*
 
 ### 3.7.1.3 Words That Are Their Own Plural in Gujarati
-Some Gujarati words have the same form in the singular and the plural – *dandvat*, *pradakshina*, *pranam*. In English, add an italic *s* in plural use:
+!!! rule ""
+
+    Some Gujarati words have the same form in the singular and the plural – *dandvat*, *pradakshina*, *pranam*. In English, add an italic *s* in plural use:
 
 - He offered five *dandvats*.
 - The devotees performed seven *pradakshinas*.
 
 ### 3.7.1.4 Words Ending in -s, -sh, -ch, -x, or -z
-An Indic word ending in *-s*, *-sh*, *-ch*, *-x*, or *-z* takes ***-es*** in the plural, as English words do (*bushes*, *churches*). The ending follows the format of the word: italic word, italic *-es*.
+!!! rule ""
+
+    An Indic word ending in *-s*, *-sh*, *-ch*, *-x*, or *-z* takes ***-es*** in the plural, as English words do (*bushes*, *churches*). The ending follows the format of the word: italic word, italic *-es*.
 
 - ✅ *desh* → *deshes*
 - ✅ *dosh* → *doshes*
