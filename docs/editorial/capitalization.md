@@ -244,7 +244,7 @@ Common terms of respect – *sir*, *ma'am*, *miss* – stay lowercase even in di
 - the Middle Ages, the Renaissance, the Reformation
 - the Jazz Age, the Roaring Twenties
 - the Vedic Period, the Maurya Era
-- the Hindu *yugas* – *Satya-yug*, *Treta-yug*, *Dvapar-yug*, *Kali-yug* – capitalized as proper-noun cosmic ages
+- the Hindu *yugas* – Satya-yug, Treta-yug, Dvapar-yug, Kali-yug – capitalized and roman, as named cosmic ages
 
 **Lowercase** when the description is generic or merely descriptive:
 
@@ -337,7 +337,6 @@ Use the full or the short name as the context requires.
 ## 3.3.3 Open Questions
 The capitalization of several specific terms is still under team discussion. The full list lives in [Open Discussions](../discussions/index.md). Highlights:
 
-- **The yugas** – the spellings *Satya-yug*, *Treta-yug*, *Dvapar-yug*, *Kali-yug* are agreed; whether the names are set italic (as in [3.3.2.14](#33214-ages-and-time-periods)) or roman is undecided.
 - **Honorifics** – *Bhagwan* / *bhagwan*; *Shri* / *shri*. See [Gurus & Honorifics](../discussions/gurus-and-honorifics.md).
 
 ## 3.3.4 See Also

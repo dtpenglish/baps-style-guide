@@ -98,12 +98,9 @@ English adjectives (*true*, *manifest*, *God-realized*) are descriptive, so they
 
 To distinguish Rule 3 from Rule 2: the noun is the test. If the noun is a **reverential noun for the manifest Satpurush**, apply Rule 3 – capitalize the noun, and the adjective only in an approved designation. If the noun is an **abstract or generic concept** (state, devotion, understanding, lifestyle), apply Rule 2 – lowercase both.
 
-**Plurals.** For the gurus of the lineage as a group, make the approved designation plural and keep both capitals: *the Gunatit Gurus*. A number does not change the form: *the five Gunatit Gurus* – check any such count against the source. Generic plurals stay lowercase under Rule 2: *ekantik* sadhus, *gunatit* devotees.
+**Plurals.** For the gurus of the lineage as a group, make the approved designation plural and keep both capitals: *the Gunatit Gurus*. A number does not change the form: *the five Gunatit Gurus* – check any such count against the source. Generic plurals stay lowercase under Rule 2: *ekantik* sadhus, *gunatit* devotees. With *Brahmaswarup*, both adjectives are capitalized, as a fixed title: *the Brahmaswarup Gunatit Gurus* – not ‘*brahmaswarup* Gunatit gurus’.
 
 **Model paragraphs.** Example sentences and model paragraphs written to Rule 3 will be added to this chapter. They quote the Vachanamrut and other shastras – Swamini Vato, Shikshapatri, Satsang Diksha, and others.
-
-!!! note "Still open"
-    Whether ‘*brahmaswarup* Gunatit gurus’ – an italic lowercase adjective before the plural designation – is acceptable. See [10.3.4 The Brahmaswarup Gurus](../discussions/gurus-and-honorifics.md#1034-the-brahmaswarup-gurus).
 
 ### 3.5.1.4 Rule 4 – Named, Identifiable Persons → Capitalize Everything
 When the Satpurush is mentioned **by name**, capitalize every component including the adjectives, exactly as in Rule 1.
@@ -173,6 +170,7 @@ Ask these questions in order, and stop at the first **yes**:
 | Brahmaswarup Sadhu (approved designation) | Cap | Cap | Roman | 3 |
 | Gunatit Guru (approved designation) | Cap | Cap | Roman | 3 |
 | the Gunatit Gurus (the gurus of the lineage as a group) | Cap | Cap | Roman | 3 |
+| the Brahmaswarup Gunatit Gurus | Cap | Cap | Roman | 3 |
 | Ekantik Bhakta (approved designation – the Satpurush) | Cap | Cap | Roman | 3 |
 | *ekantik bhakta* (general sense) | italic lowercase | italic lowercase | Italic | 2 |
 | *param ekantik* Sadhu (descriptive – the Satpurush) | italic lowercase | Cap | Italic + roman | 3 |

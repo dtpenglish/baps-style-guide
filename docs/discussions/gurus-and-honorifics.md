@@ -88,7 +88,7 @@ Proposal for discussion:
 
     **Resolved:** the plural designation is *the Gunatit Gurus* (Option A) – the approved designation made plural, both words capitalized. A number does not change the form (*the five Gunatit Gurus*; check any count against the source). Generic plurals stay lowercase (*ekantik* sadhus, *gunatit* devotees). See [3.5.1.3 Rule 3](../editorial/doctrinal-titles.md#3513-rule-3-adjective-reverential-noun-capitalize-the-adjective-only-in-an-approved-designation).
 
-    **Open:** whether ‘*brahmaswarup* Gunatit gurus’ is acceptable.
+    **Resolved:** with *Brahmaswarup*, both adjectives are capitalized, as a fixed title: *the Brahmaswarup Gunatit Gurus*, not ‘*brahmaswarup* Gunatit gurus’ (Option B, 16 December 2026). See [3.5.1.3 Rule 3](../editorial/doctrinal-titles.md#3513-rule-3-adjective-reverential-noun-capitalize-the-adjective-only-in-an-approved-designation).
 
 Standard form in current use:
 

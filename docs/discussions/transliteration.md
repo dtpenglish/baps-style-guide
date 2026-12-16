@@ -28,6 +28,8 @@ How to render conjunct consonants:
 - *kta*
 - …
 
+**Resolved:** in prose, the author's choice (*ksha* or *ksh*; *pta*; *kta*), one form per book. Diacritic forms (*kṣa*) are used only in transliterated verse. See [5.5.2](../diacritics/spelling-variants.md#552-accepted-spellings).
+
 ## 10.6.4 Single-Letter Choices
 Resolved items are marked; their spellings are listed at [5.5 Spelling Variants](../diacritics/spelling-variants.md).
 
@@ -41,14 +43,18 @@ Resolved items are marked; their spellings are listed at [5.5 Spelling Variants]
 - **ઋ**: *ru* or *ri*? (*Rushabhdev* / *Rishabhdev*; *rushi* / *rishi*; *Krushna* / *Krishna*.)
     - *Proposal:* *ru* (*Rushabhdev*, *hruday*, *mrutyulok*, as in *Vachanamrut* and *Prakruti*), except established names such as *Krishna*. Words accepted as OED loanwords keep the OED spelling.
     - **Resolved:** as proposed – *ru* (*Rushabhdev*, *hruday*, *mrutyulok*), except established names and OED loanwords (Krishna, *rishi*).
-- **ળ**: *l* (not *d*)? **Open.**
-- **ઈ / ઇ**: *i* or *y*? **Open.**
+- **ળ**: *l* (not *d*)?
+    - **Resolved:** *l*, not *d*.
+- **ઈ / ઇ**: *i* or *y*?
+    - **Resolved:** either, at the author's choice; one form per book.
 - **Dental vs. retroflex *t* / *d* (Sanskrit / Hindi material)**: South-Indian transliteration distinguishes *t* (retroflex ट) from *th* (dental त), and *d* (retroflex ड) from *dh* (dental द) – so *Lata* would be लटा and *Latha* लता. North-Indian / Hunterian transliteration (which SAP currently follows) uses *t* and *d* for both, accepting the dental/retroflex ambiguity in romanization. Mostly relevant in Sanskrit and Hindi sources; less so for Gujarati base material. Names like *Mata*, *Pita*, *Vidya*, *Bhagvat* – no *th* / *dh* in the SAP convention.
 
 ## 10.6.5 Initial Long Vowels
 - Initial **ā**: *a* or *aa*? Same with *oo* / *ee*.
   - *arti* / *aarti*
   - *agna* / *aagnaa*
+
+**Resolved:** a single letter – *arti*, *agna*, not *aarti*, *aagnaa*. See [5.5.2](../diacritics/spelling-variants.md#552-accepted-spellings).
 
 ## 10.6.6 The "Stray *a*" in Mid-Word and Word-Final Position
 A long-running question: do we keep the inherent *a* of the Devanagari/Gujarati script, drop it, or split the difference? Examples:
@@ -80,7 +86,7 @@ A long-running question: do we keep the inherent *a* of the Devanagari/Gujarati 
 
 **Resolved:** generally, drop the final *a*, but some legacy spellings keep it – so the proposal is guidance, not an absolute rule. *Dev* and *deva* are both acceptable (keep one per book). The agreed spellings are at [5.5.2](../diacritics/spelling-variants.md#552-accepted-spellings).
 
-**Open:** should a word keep one standard spelling across all its inflected forms (*jiva* in every form)?
+**Resolved – inflected forms:** a word keeps one spelling in all its forms – *jiva*, *jivas*, *jiva*'s. See [5.5.2](../diacritics/spelling-variants.md#552-accepted-spellings).
 
 ## 10.6.7 Visarga and Anusvara
 - **Visarga**: *‑h* or *‑h + vowel*?
@@ -96,7 +102,7 @@ A long-running question: do we keep the inherent *a* of the Devanagari/Gujarati 
 
 **Resolved – anusvara:** *n* or *m* are both acceptable, according to the Gujarati pronunciation and the author's preference (*hinsa* / *himsa*); keep one form per book. *Ahimsa*, the OED spelling, is the agreed form of that word ([5.5.2](../diacritics/spelling-variants.md#552-accepted-spellings)).
 
-**Open – visarga:** *‑h* or *‑h + vowel*? No proposal yet.
+**Resolved – visarga:** *-h* (*namah*) or *-h* + vowel (*namaha*), at the author's choice; one form per book. See [5.5.2](../diacritics/spelling-variants.md#552-accepted-spellings).
 
 ## 10.6.8 Avagraha
 > avagrah(a): indicate with an apostrophe – '
@@ -117,7 +123,7 @@ Hyphenate, leave open as separate words, or close up?
 
 *Proposal:* hyphenate compounds unless the established form is one word (*satya-yug*); split names into separate words (*Shriji Maharaj*, *Dada Khachar*).
 
-**Resolved:** compounds are usually hyphenated, to aid the reader; names are written as separate words, as proposed. The agreed form is *Satya-yug*, with a capital *S* ([5.5.2](../diacritics/spelling-variants.md#552-accepted-spellings)).
+**Resolved:** compounds are usually hyphenated, to aid the reader; names are written as separate words, as proposed. The agreed form is Satya-yug, with a capital *S* ([5.5.2](../diacritics/spelling-variants.md#552-accepted-spellings)).
 
 ## 10.6.10 When to Split a Gujarati Compound
 - mahapuja

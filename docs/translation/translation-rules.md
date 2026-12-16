@@ -91,7 +91,7 @@ In a translation, keep the form the source text uses: where the Gujarati names h
 
 *Pragat Brahmaswarup* is the prefix used for the present guru during his lifetime: *Pragat Brahmaswarup Mahant Swami Maharaj*.
 
-The gurus of the lineage as a group are *the Gunatit Gurus* – see [3.5.1.3 Rule 3](../editorial/doctrinal-titles.md#3513-rule-3-adjective-reverential-noun-capitalize-the-adjective-only-in-an-approved-designation). Whether ‘*brahmaswarup* Gunatit gurus’ is acceptable is open – see [10.3.4](../discussions/gurus-and-honorifics.md#1034-the-brahmaswarup-gurus).
+The gurus of the lineage as a group are *the Gunatit Gurus* – see [3.5.1.3 Rule 3](../editorial/doctrinal-titles.md#3513-rule-3-adjective-reverential-noun-capitalize-the-adjective-only-in-an-approved-designation). With *Brahmaswarup*, both adjectives are capitalized: *the Brahmaswarup Gunatit Gurus*.
 
 ### 2.2.5.5 Mahant Swami Maharaj
 Both forms of each pair are acceptable:

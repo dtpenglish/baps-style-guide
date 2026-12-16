@@ -5,6 +5,14 @@ The format follows [Keep a Changelog](https://keepachangelog.com/). Versions are
 
 ---
 
+## [1.35] – 2026-12-16
+
+### Changed
+- **Editorial Team decisions, third round.** The last seven open points are decided, and [Undecided Points](undecided-points.md) is empty. Where a form is the author's choice, keep one form in the book and record it in its style sheet ([9.5.1](workflows/style-sheets.md)).
+  - **Doctrine ([3.5.1.3](editorial/doctrinal-titles.md#3513-rule-3-adjective-reverential-noun-capitalize-the-adjective-only-in-an-approved-designation)):** with *Brahmaswarup*, both adjectives are capitalized, as a fixed title – *the Brahmaswarup Gunatit Gurus*, not ‘*brahmaswarup* Gunatit gurus’.
+  - **Spelling ([5.5.2](diacritics/spelling-variants.md#552-accepted-spellings)):** ળ is written *l*, not *d*; a long vowel at the start of a word is a single letter (*arti*, not *aarti*); a word keeps one spelling in all its forms (*jiva*, *jivas*). Conjunct consonants (*ksha* or *ksh*), ઈ / ઇ (*i* or *y*), and the visarga (*namah* or *namaha*) are the author's choice.
+  - **The yugas ([3.3.2.14](editorial/capitalization.md#33214-ages-and-time-periods)):** roman and capitalized, as named ages – Satya-yug, Treta-yug, Dvapar-yug, Kali-yug.
+
 ## [1.34] – 2026-12-15
 
 ### Changed

@@ -90,6 +90,7 @@ For full-text search, press <kbd>/</kbd> or use the search bar (top right).
 - **Compound modifiers – number + noun** → [3.8.5.2](editorial/numbers.md#3852-hyphenate-compound-adjectives-with-number-noun)
 - **Compound numbers – hyphenation (twenty-one through ninety-nine)** → [3.8.5.1](editorial/numbers.md#3851-hyphenate-compound-numerals-2199-when-written-out)
 - **Concepts (romanization, anglicization, translation, transliteration)** → [1](concepts/index.md)
+- **Conjunct consonants (*ksha* or *ksh*, *pta*, *kta* – author's choice)** → [5.5.2](diacritics/spelling-variants.md#552-accepted-spellings)
 - **Contemplate upon** → [3.2.3.3](editorial/tone-and-voice.md#3233-prepositions-and-verb-patterns)
 - **Contractions** → [3.2.4](editorial/tone-and-voice.md#324-contractions)
 - ***Cousin-sister* / *cousin-brother* (avoid)** → [11.2.4](pitfalls/index.md#1124-cousin-sister-cousin-brother)
@@ -191,6 +192,8 @@ For full-text search, press <kbd>/</kbd> or use the search bar (top right).
 - **Indic word list (roman or italic)** → [3.6.6](editorial/italics.md#366-indic-word-list)
 - **Indic words (discussion)** → [10.5](discussions/indic-words.md)
 - **Indirect questions** → [3.10.12](editorial/punctuation.md#31012-question-marks-and-exclamation-marks)
+- **Inflected forms – one spelling (*jiva*, *jivas*)** → [5.5.2](diacritics/spelling-variants.md#552-accepted-spellings)
+- **Initial long vowels (*arti*, not *aarti*)** → [5.5.2](diacritics/spelling-variants.md#552-accepted-spellings)
 - **Initialisms (BAPS, BBC, MEP)** → [3.12.2](editorial/abbreviations.md#3122-acronyms-vs-initialisms)
 - **Initials, personal name (*T.S. Eliot*)** → [3.12.1](editorial/abbreviations.md#3121-periods-truncations-vs-contractions)
 - **Intensifiers – overuse of *very*, *especially*, *particularly*** → [11.3.3](pitfalls/index.md#1133-overuse-of-very-especially-particularly)
@@ -212,6 +215,7 @@ For full-text search, press <kbd>/</kbd> or use the search bar (top right).
 - ***Kothari*, *mahant*, and other position titles** → [3.3.2.9](editorial/capitalization.md#3329-titles-of-office)
 
 ## L
+- **ળ – written *l*, not *d*; ઈ / ઇ – *i* or *y*** → [5.5.2](diacritics/spelling-variants.md#552-accepted-spellings)
 - **Lakh and crore** → [3.8.4.6](editorial/numbers.md#3846-digit-grouping-lakh-and-crore)
 - **Latin abbreviations (*V.S.*, *e.g.*, *i.e.*, *etc.*, *a.m.*, *p.m.*)** → [3.12.1](editorial/abbreviations.md#3121-periods-truncations-vs-contractions)
 - ***Learnt* / *learned* (*burnt*, *dreamt*, *spelt*)** → [3.18.5](editorial/spelling.md#3185-past-forms-learnt-burnt-dreamt-spelt)
@@ -283,7 +287,7 @@ For full-text search, press <kbd>/</kbd> or use the search bar (top right).
 - **Place of publication (omitted in citations)** → [3.15.9](editorial/citations.md#3159-common-pitfalls)
 - **Places – lowercase *the* (*the Netherlands*)** → [3.3.2.1](editorial/capitalization.md#3321-always-capitalized)
 - **Pleonastic prepositions (*discuss about*, *return back*, *order for*, etc.)** → [11.2.9](pitfalls/index.md#1129-pleonastic-prepositions-discuss-about-return-back-reach-at-mention-about-order-for)
-- **Plural designations (*the Gunatit Gurus*)** → [3.5.1.3](editorial/doctrinal-titles.md#3513-rule-3-adjective-reverential-noun-capitalize-the-adjective-only-in-an-approved-designation)
+- **Plural designations (*the Gunatit Gurus*, *the Brahmaswarup Gunatit Gurus*)** → [3.5.1.3](editorial/doctrinal-titles.md#3513-rule-3-adjective-reverential-noun-capitalize-the-adjective-only-in-an-approved-designation)
 - **Plurals – abbreviations** → [3.12.6](editorial/abbreviations.md#3126-plurals-of-abbreviations)
 - **Plurals – Indic words** → [3.7](editorial/plurals.md)
 - **Plurals – *rotla* / *rotlos*, *diva* / *divos*, *sants* / *santo*** → [3.7.2](editorial/plurals.md#372-decision-summary)
@@ -411,6 +415,7 @@ For full-text search, press <kbd>/</kbd> or use the search bar (top right).
 - **Versioning rules (file outputs)** → [9.2](workflows/versioning.md)
 - **Versions – compare before release** → [9.2.1](workflows/versioning.md#921-the-rule)
 - **Vertical lists** → [3.13](editorial/lists.md)
+- **Visarga (*namah* / *namaha* – author's choice)** → [5.5.2](diacritics/spelling-variants.md#552-accepted-spellings)
 - **V.S. (Vikram Samvat) years** → [3.8.4.5](editorial/numbers.md#3845-vs-vikram-samvat-years)
 
 ## W
@@ -426,7 +431,7 @@ For full-text search, press <kbd>/</kbd> or use the search bar (top right).
 - **Yoga / yogic** → [3.3.2.7](editorial/capitalization.md#3327-yogic-vs-yoga)
 - **Youth titles – contractions** → [3.2.4](editorial/tone-and-voice.md#324-contractions)
 - **Youth titles – singular *they*** → [3.17.7](editorial/grammar-usage.md#3177-singular-they)
-- **Yugas (*Satya-yug*, *Treta-yug*, *Dvapar-yug*, *Kali-yug*)** → [3.3.2.14](editorial/capitalization.md#33214-ages-and-time-periods)
+- **Yugas (Satya-yug, Treta-yug, Dvapar-yug, Kali-yug – roman)** → [3.3.2.14](editorial/capitalization.md#33214-ages-and-time-periods)
 
 ---
 *This index is maintained by hand. If a rule is missing or has moved, send a note via [Feedback](feedback.md).*
