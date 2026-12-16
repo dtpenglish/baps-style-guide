@@ -5,6 +5,11 @@ The format follows [Keep a Changelog](https://keepachangelog.com/). Versions are
 
 ---
 
+## [1.36] – 2026-12-16
+
+### Changed
+- **Indic Word List ([3.6.6](editorial/italics.md#366-indic-word-list)), aligned with AksharKosh after the plurals review.** *pathshala*, not *patshala* (plural *pathshalas*); *dal*, *karma*, and *seva* take plurals – *dals*, *karmas*, *sevas*.
+
 ## [1.35] – 2026-12-16
 
 ### Changed

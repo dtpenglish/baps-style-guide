@@ -167,7 +167,7 @@ If the verse is unfamiliar to the readership, italicize the first appearance of 
 | Tithi (named lunar day) | Padvo, Ekadashi, Punam | No (exception – see [Tithis](../tithis/index.md)) |
 | **Hindu shastra title** | Vachanamrut, Shikshapatri, Bhagavad Gita | **No** (BAPS-specific – see [3.15.7](citations.md#3157-hindu-shastra-citations)) |
 | Fortnight designator | *sud*, *vad* | Yes (italic, lowercase) |
-| Other Indic term in prose | *dandvat*, *kothari*, *patshala* | Yes |
+| Other Indic term in prose | *dandvat*, *kothari*, *pathshala* | Yes |
 | Title of a poem/short story | 'Akshar Anubhuti' | No |
 
 This table answers ‘italicize this term?’ – not ‘how do I form its plural?’. Pluralization (Gujarati plural vs *-s* on the italic word vs OED form) is a separate decision; see [Plurals §3.7](plurals.md). For individual words, see the [3.6.6 Indic Word List](#366-indic-word-list).
@@ -187,14 +187,14 @@ The list gives the treatment of common Indic words in English prose: whether the
 | avatar | Yes | Roman | avatars | – |
 | bhakti | Yes | Roman | – | Roman by decision; italic in some earlier texts. |
 | chapati | Yes | Roman | chapatis | OED spelling; see [3.7](plurals.md). |
-| dal | Yes | Roman | – | – |
+| dal | Yes | Roman | dals | – |
 | dandvat | No | Italic | *dandvats* | – |
 | darshan | Yes | Roman | – | Roman by decision; italic in some earlier texts. |
 | divo | No | Italic | *diva* or *divos* | Gujarati plural or English *-s*, never both: see [3.7](plurals.md). |
 | dharma | Yes | Roman | – | Ekantik Dharma as a formal name: see [3.5.1.1](doctrinal-titles.md#3511-rule-1-proper-nouns-and-formal-doctrinal-titles-capitalize-everything). |
 | gavaksh | No | Italic | *gavakshas* | Singular *gavaksh* or *gavaksha*; keep one form in a book. |
 | guru | Yes | Roman | gurus | *Guru* for the Satpurush: see [3.5](doctrinal-titles.md). |
-| karma | Yes | Roman | – | – |
+| karma | Yes | Roman | karmas | – |
 | kalash | No | Italic | *kalashes* | Never *kalashs*: see [3.7.1.4](plurals.md#3714-words-ending-in-s-sh-ch-x-or-z). |
 | kothari | No | Italic | *kotharis* | Before a name, a capitalized title: *Kothari Jnaneshwardas Swami*; see [2.2.5.7](../translation/translation-rules.md#2257-sadhus) and [3.3.2.9](capitalization.md#3329-titles-of-office). |
 | mahant | Yes | Italic | *mahants* | Italic by decision, as *satsang* is. As *kothari*: before a name, a capitalized title; as a description, the *mahant* of Sarangpur Mandir. See [3.3.2.9](capitalization.md#3329-titles-of-office). |
@@ -204,7 +204,7 @@ The list gives the treatment of common Indic words in English prose: whether the
 | moksha | Yes | Italic | – | Italic by decision, as *satsang* is. |
 | murti | No | Italic | *murtis* | In phrases: see [3.6.1.5](#3615-multiword-sanskrit-and-indic-phrases). |
 | pandit | Yes | Roman | pandits | – |
-| patshala | No | Italic | *patshalas* | – |
+| pathshala | No | Italic | *pathshalas* | Not *patshala*. |
 | prasad | Yes | Roman | – | – |
 | puja | Yes | Roman | pujas | In phrases: see [3.6.1.5](#3615-multiword-sanskrit-and-indic-phrases). |
 | puri | Yes | Roman | puris | – |
@@ -215,7 +215,7 @@ The list gives the treatment of common Indic words in English prose: whether the
 | sant | Yes | Roman or italic | sants or *santo* | Either treatment, at the author's choice; keep one in a book and record it in its style sheet ([9.5](../workflows/style-sheets.md)). Plural: English *-s* or the Gujarati plural (italic), never both – see [3.7](plurals.md). |
 | satpurush | No | Italic | – | Generic sense. *The Satpurush*: capitalized, roman – see [3.5](doctrinal-titles.md). |
 | satsang | Yes | Italic | – | Generic sense. *Satsang* (the BAPS tradition): capitalized, roman – see [3.3.2.11](capitalization.md#33211-satsang-as-a-doctrinal-term). |
-| seva | Yes | Italic | – | Italic by decision, as *satsang* is. |
+| seva | Yes | Italic | *sevas* | Italic by decision, as *satsang* is. |
 | shastra | Yes | Roman | shastras | Shastra titles: see [3.15.7](citations.md#3157-hindu-shastra-citations). |
 | sud | No | Italic | – | Lowercase, always: see [4 Tithis](../tithis/index.md). |
 | swami | Yes | Italic | *swamis* | Generic sense. For a specific person: capitalized, roman – see [3.5.1.5](doctrinal-titles.md#3515-swami-as-a-substitute-for-a-specific-name). |

@@ -33,7 +33,7 @@ The dot-separated naming sorts cleanly in the Character Styles panel and groups 
 ## 6.3.3 Italic.Indic – the Workhorse Style
 The most-used character style in BAPS publications is the one that italicizes non-anglicized Indic terms in the body text. The rule that determines what gets italicized lives at [3.6 Italics](../editorial/italics.md); the character style is what applies it consistently.
 
-Apply `Italic.Indic` to non-OED Indic terms (*dandvat*, *kothari*, *patshala*) and the fortnight designators *sud* / *vad*. Don't apply it to anglicized Indic terms (*dharma*, *guru*, *yoga*) or to proper nouns (names, places, festivals, tithis).
+Apply `Italic.Indic` to non-OED Indic terms (*dandvat*, *kothari*, *pathshala*) and the fortnight designators *sud* / *vad*. Don't apply it to anglicized Indic terms (*dharma*, *guru*, *yoga*) or to proper nouns (names, places, festivals, tithis).
 
 ## 6.3.4 To Document for Our Publications
 - The full character-style hierarchy for each long-form publication template.
