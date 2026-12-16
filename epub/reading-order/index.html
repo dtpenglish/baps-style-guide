@@ -69,11 +69,11 @@
   
   <script>
     window.SG_SITE_INFO = {
-      version: "1.35",
+      version: "1.37",
       date: "16 December 2026",
       mode: "live",
-      sha: "d0ee51b6a5123af9a0dcb195484778a61f686a4e",
-      built: "16 Dec 2026, 05:34",
+      sha: "2ce6f1655fb50274ec8065404194673bfb8a08ee",
+      built: "16 Dec 2026, 15:07",
       repo: "dtpenglish/baps-style-guide",
       branch: "main",
       uncommitted: 0,
@@ -3250,12 +3250,12 @@
   
 
 
-<h1 id="73-reading-order">7.3 Reading Order<a class="headerlink" href="#73-reading-order" title="Anchor link to this section">¶</a></h1>
+<h1 id="73-reading-order"><span class="sg-hnum">7.3</span> Reading Order<a class="headerlink" href="#73-reading-order" title="Anchor link to this section">¶</a></h1>
 <p><em>Last reviewed by the <abbr title="Swaminarayan Aksharpith">SAP</abbr> <abbr title="Desktop Publishing">DTP</abbr> team: 2026-05-13.</em></p>
 <p>Reading order is the sequence in which a screen reader narrates the content of a page. In a print book, the reader’s eye establishes order through layout convention; in an <abbr title="Electronic Publication (the e-book file format)">EPUB</abbr>, <strong>we</strong> have to declare it explicitly.</p>
-<h2 id="731-the-articles-panel">7.3.1 The Articles Panel<a class="headerlink" href="#731-the-articles-panel" title="Anchor link to this section">¶</a></h2>
+<h2 id="731-the-articles-panel"><span class="sg-hnum">7.3.1</span> The Articles Panel<a class="headerlink" href="#731-the-articles-panel" title="Anchor link to this section">¶</a></h2>
 <p>InDesign’s <strong>Articles panel</strong> (Window → Articles) is where reading order is defined for <abbr title="Electronic Publication (the e-book file format)">EPUB</abbr> export. Every content element on every page should be a member of an article, in the order it should be read.</p>
-<h2 id="732-common-problems-we-encounter">7.3.2 Common Problems We Encounter<a class="headerlink" href="#732-common-problems-we-encounter" title="Anchor link to this section">¶</a></h2>
+<h2 id="732-common-problems-we-encounter"><span class="sg-hnum">7.3.2</span> Common Problems We Encounter<a class="headerlink" href="#732-common-problems-we-encounter" title="Anchor link to this section">¶</a></h2>
 <table>
 <thead>
 <tr>
@@ -3287,7 +3287,7 @@
 </tr>
 </tbody>
 </table>
-<h2 id="733-cleaning-the-articles-panel">7.3.3 Cleaning the Articles Panel<a class="headerlink" href="#733-cleaning-the-articles-panel" title="Anchor link to this section">¶</a></h2>
+<h2 id="733-cleaning-the-articles-panel"><span class="sg-hnum">7.3.3</span> Cleaning the Articles Panel<a class="headerlink" href="#733-cleaning-the-articles-panel" title="Anchor link to this section">¶</a></h2>
 <p>The standard cleanup pattern:</p>
 <ol>
 <li>Open Articles panel and the affected document.</li>
@@ -3297,10 +3297,10 @@
 <li>Verify the within-article order matches reading flow.</li>
 </ol>
 <p>This is tedious by hand. The <code>ArticleBuilder.jsx</code> script automates much of it – see <a href="../../scripts/">Scripts &amp; Tools</a>.</p>
-<h2 id="734-anchored-images">7.3.4 Anchored Images<a class="headerlink" href="#734-anchored-images" title="Anchor link to this section">¶</a></h2>
+<h2 id="734-anchored-images"><span class="sg-hnum">7.3.4</span> Anchored Images<a class="headerlink" href="#734-anchored-images" title="Anchor link to this section">¶</a></h2>
 <p>Anchored images (images anchored to a text frame) need special attention. Their position in the reading order is determined by the anchor location, not the visual position on the page. If an image visually appears at the bottom of a column but its anchor is mid-paragraph, it will be narrated mid-paragraph – usually disrupting the flow.</p>
 <p><code>ArticleBuilder.jsx</code> handles anchored images explicitly. From v4.39, it walks <code>page.allPageItems</code> (across all pages) to find anchored objects and inserts them into the article at sensible positions.</p>
-<h2 id="735-extendscript-notes">7.3.5 ExtendScript Notes<a class="headerlink" href="#735-extendscript-notes" title="Anchor link to this section">¶</a></h2>
+<h2 id="735-extendscript-notes"><span class="sg-hnum">7.3.5</span> ExtendScript Notes<a class="headerlink" href="#735-extendscript-notes" title="Anchor link to this section">¶</a></h2>
 <p>For team members writing or extending <abbr title="JavaScript-based InDesign script">JSX</abbr> scripts that touch reading order:</p>
 <ul>
 <li>Use <code>item.allPageItems</code>, not <code>item.pageItems</code>, to get typed objects (groups, images within groups, etc.).</li>
@@ -3308,7 +3308,7 @@
 <li>Use <code>story.changes.count()</code> (InDesign 2025 API) to detect track-changes entries.</li>
 </ul>
 <p>These quirks are documented in greater detail in the <a href="../../scripts/jsx-reference/">Scripts reference</a>.</p>
-<h2 id="736-verifying-reading-order">7.3.6 Verifying Reading Order<a class="headerlink" href="#736-verifying-reading-order" title="Anchor link to this section">¶</a></h2>
+<h2 id="736-verifying-reading-order"><span class="sg-hnum">7.3.6</span> Verifying Reading Order<a class="headerlink" href="#736-verifying-reading-order" title="Anchor link to this section">¶</a></h2>
 <p>Before <abbr title="Electronic Publication (the e-book file format)">EPUB</abbr> export:</p>
 <ol>
 <li><strong>Window → Articles</strong> – visually scan each article’s member list.</li>
@@ -3317,7 +3317,7 @@
 <li>Run DAISY Ace for an automated reading-order report.</li>
 </ol>
 <p>A few minutes of listening to the actual narration catches problems that visual scanning misses every time.</p>
-<h2 id="737-see-also">7.3.7 See Also<a class="headerlink" href="#737-see-also" title="Anchor link to this section">¶</a></h2>
+<h2 id="737-see-also"><span class="sg-hnum">7.3.7</span> See Also<a class="headerlink" href="#737-see-also" title="Anchor link to this section">¶</a></h2>
 <ul>
 <li><a href="../alt-text/">7.2 Alt Text Guidelines</a> – writing the text screen readers read out for images.</li>
 <li><a href="../../scripts/jsx-reference/#821-articlebuilderjsx">8.2.1 ArticleBuilder.jsx</a> – the script that builds the Articles panel.</li>

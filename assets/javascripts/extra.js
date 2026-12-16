@@ -95,3 +95,54 @@
     init();
   }
 })();
+
+/* ---------------------------------------------------------------
+   Sidebar: keep the highlighted section in view. As the reader
+   scrolls the page, the theme highlights the current section in the
+   left sidebar but does not scroll the sidebar to it when the page's
+   sections are listed there (toc.integrate). This scrolls the sidebar
+   so the highlighted entry stays visible – unless the pointer is over
+   the sidebar, so a reader browsing the list is not interrupted.
+   --------------------------------------------------------------- */
+
+(function () {
+  function init() {
+    var wrap = document.querySelector(".md-sidebar--primary .md-sidebar__scrollwrap");
+    var toc = wrap && wrap.querySelector(".md-nav--secondary");
+    if (!toc) return;
+
+    var hovering = false;
+    wrap.addEventListener("mouseenter", function () { hovering = true; });
+    wrap.addEventListener("mouseleave", function () { hovering = false; });
+
+    var pending = false;
+    function follow() {
+      pending = false;
+      if (hovering) return;
+      var links = toc.querySelectorAll(".md-nav__link--active");
+      var active = links[links.length - 1];   // the deepest highlighted entry
+      if (!active) {                             // top of the page: nothing highlighted yet
+        if (window.scrollY < 50) wrap.scrollTo({ top: 0, behavior: "smooth" });
+        return;
+      }
+      if (!active.offsetParent) return;          // hidden, e.g. section list folded
+      var box = wrap.getBoundingClientRect();
+      var r = active.getBoundingClientRect();
+      var top = box.top + box.height * 0.2;      // comfortable band: 20%–80% of the sidebar
+      var bottom = box.top + box.height * 0.8;
+      if (r.top >= top && r.bottom <= bottom) return;
+      var target = wrap.scrollTop + (r.top - box.top) - box.height * 0.35;
+      wrap.scrollTo({ top: Math.max(0, target), behavior: "smooth" });
+    }
+
+    new MutationObserver(function () {
+      if (!pending) { pending = true; requestAnimationFrame(follow); }
+    }).observe(toc, { subtree: true, attributes: true, attributeFilter: ["class"] });
+  }
+
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", init);
+  } else {
+    init();
+  }
+})();

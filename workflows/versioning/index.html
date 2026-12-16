@@ -69,11 +69,11 @@
   
   <script>
     window.SG_SITE_INFO = {
-      version: "1.35",
+      version: "1.37",
       date: "16 December 2026",
       mode: "live",
-      sha: "d0ee51b6a5123af9a0dcb195484778a61f686a4e",
-      built: "16 Dec 2026, 05:34",
+      sha: "2ce6f1655fb50274ec8065404194673bfb8a08ee",
+      built: "16 Dec 2026, 15:07",
       repo: "dtpenglish/baps-style-guide",
       branch: "main",
       uncommitted: 0,
@@ -3261,13 +3261,13 @@
   
 
 
-<h1 id="92-file-versioning-rules">9.2 File Versioning Rules<a class="headerlink" href="#92-file-versioning-rules" title="Anchor link to this section">¶</a></h1>
+<h1 id="92-file-versioning-rules"><span class="sg-hnum">9.2</span> File Versioning Rules<a class="headerlink" href="#92-file-versioning-rules" title="Anchor link to this section">¶</a></h1>
 <p><em>Last reviewed by the <abbr title="Swaminarayan Aksharpith">SAP</abbr> <abbr title="Desktop Publishing">DTP</abbr> team: 2026-12-13.</em></p>
 <div class="admonition danger">
 <p class="admonition-title">Non-negotiable</p>
 <p>Every file output – script, Word document, Excel file, <abbr title="Portable Document Format">PDF</abbr>, or any other deliverable – must carry an incremented version number in <strong>both</strong> the filename and an internal version string. <strong>Never overwrite a previous version.</strong> Each new file is the next version.</p>
 </div>
-<h2 id="921-the-rule">9.2.1 The Rule<a class="headerlink" href="#921-the-rule" title="Anchor link to this section">¶</a></h2>
+<h2 id="921-the-rule"><span class="sg-hnum">9.2.1</span> The Rule<a class="headerlink" href="#921-the-rule" title="Anchor link to this section">¶</a></h2>
 <p>When you produce a new revision of any file:</p>
 <ol>
 <li>Increment the version number in the filename (<code>v1.0</code> → <code>v1.1</code>).</li>
@@ -3276,7 +3276,7 @@
 <li>The previous version stays where it is.</li>
 <li><strong>Compare the new file with the previous version.</strong> After any round of changes, and after any hand edit, check what has changed and account for every difference you did not intend. An unexplained difference is an error until shown otherwise.</li>
 </ol>
-<h2 id="922-versioning-scheme">9.2.2 Versioning Scheme<a class="headerlink" href="#922-versioning-scheme" title="Anchor link to this section">¶</a></h2>
+<h2 id="922-versioning-scheme"><span class="sg-hnum">9.2.2</span> Versioning Scheme<a class="headerlink" href="#922-versioning-scheme" title="Anchor link to this section">¶</a></h2>
 <table>
 <thead>
 <tr>
@@ -3300,7 +3300,7 @@
 </tbody>
 </table>
 <p>For most day-to-day work, increment the patch number. Reserve minor and major bumps for genuinely substantial changes.</p>
-<h2 id="923-filename-pattern">9.2.3 Filename Pattern<a class="headerlink" href="#923-filename-pattern" title="Anchor link to this section">¶</a></h2>
+<h2 id="923-filename-pattern"><span class="sg-hnum">9.2.3</span> Filename Pattern<a class="headerlink" href="#923-filename-pattern" title="Anchor link to this section">¶</a></h2>
 <p>Place the version near the end of the filename, before the extension:</p>
 <div class="language-text highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a>glossary-all-2026-04-15_v1.2.xlsx
 </span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a>ArticleBuilder_v4.39.jsx
@@ -3308,7 +3308,7 @@
 </span><span id="__span-0-4"><a id="__codelineno-0-4" name="__codelineno-0-4" href="#__codelineno-0-4"></a>MSM_Vicharan_2016-23_v2.xlsx
 </span></code></pre></div>
 <p>For dated files, the date stays the date it was first created or the snapshot date; the version increments independently.</p>
-<h2 id="924-internal-version-strings">9.2.4 Internal Version Strings<a class="headerlink" href="#924-internal-version-strings" title="Anchor link to this section">¶</a></h2>
+<h2 id="924-internal-version-strings"><span class="sg-hnum">9.2.4</span> Internal Version Strings<a class="headerlink" href="#924-internal-version-strings" title="Anchor link to this section">¶</a></h2>
 <p>Where the file format allows, store the version inside the file too:</p>
 <table>
 <thead>
@@ -3341,7 +3341,7 @@
 </tbody>
 </table>
 <p>The internal version must match the filename version. Mismatches are confusing and worse than absent.</p>
-<h2 id="925-why-this-rule-exists">9.2.5 Why This Rule Exists<a class="headerlink" href="#925-why-this-rule-exists" title="Anchor link to this section">¶</a></h2>
+<h2 id="925-why-this-rule-exists"><span class="sg-hnum">9.2.5</span> Why This Rule Exists<a class="headerlink" href="#925-why-this-rule-exists" title="Anchor link to this section">¶</a></h2>
 <p>We have lost real work – and worse, lost the ability to <em>prove</em> what changed when – by overwriting files. The cost of an extra few KB on disk is trivial. The cost of not being able to roll back to last week’s version of a script that used to work is enormous.</p>
 <p>Beyond rollback, versioning gives us:</p>
 <ul>
@@ -3350,12 +3350,12 @@
 <li><strong>Collaboration:</strong> colleagues can refer to “the v4.38 behaviour” unambiguously.</li>
 <li><strong>Confidence:</strong> you can experiment knowing the previous version is intact.</li>
 </ul>
-<h2 id="926-what-to-do-with-old-versions">9.2.6 What to Do with Old Versions<a class="headerlink" href="#926-what-to-do-with-old-versions" title="Anchor link to this section">¶</a></h2>
+<h2 id="926-what-to-do-with-old-versions"><span class="sg-hnum">9.2.6</span> What to Do with Old Versions<a class="headerlink" href="#926-what-to-do-with-old-versions" title="Anchor link to this section">¶</a></h2>
 <p>Keep them. Disk is cheap, lost work is expensive. If a folder is getting cluttered, archive older versions into an <code>_archive/</code> subfolder rather than deleting them.</p>
-<h2 id="927-apply-this-rule-automatically">9.2.7 Apply This Rule Automatically<a class="headerlink" href="#927-apply-this-rule-automatically" title="Anchor link to this section">¶</a></h2>
+<h2 id="927-apply-this-rule-automatically"><span class="sg-hnum">9.2.7</span> Apply This Rule Automatically<a class="headerlink" href="#927-apply-this-rule-automatically" title="Anchor link to this section">¶</a></h2>
 <p>This rule should be applied to every file output <strong>without being asked</strong>. If you’re producing a file and you didn’t bump the version, stop and bump it. If a tool or script generates output, the tool’s version-bumping behaviour should be built in.</p>
 <p>For Claude-assisted work, the rule is encoded in the team’s working memory: every Claude session producing a file output is expected to apply versioning without being prompted.</p>
-<h2 id="928-see-also">9.2.8 See Also<a class="headerlink" href="#928-see-also" title="Anchor link to this section">¶</a></h2>
+<h2 id="928-see-also"><span class="sg-hnum">9.2.8</span> See Also<a class="headerlink" href="#928-see-also" title="Anchor link to this section">¶</a></h2>
 <ul>
 <li><a href="../file-naming/">9.3 File Naming</a> – the wider filename conventions.</li>
 </ul>

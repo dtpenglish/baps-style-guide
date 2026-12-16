@@ -69,11 +69,11 @@
   
   <script>
     window.SG_SITE_INFO = {
-      version: "1.35",
+      version: "1.37",
       date: "16 December 2026",
       mode: "live",
-      sha: "d0ee51b6a5123af9a0dcb195484778a61f686a4e",
-      built: "16 Dec 2026, 05:34",
+      sha: "2ce6f1655fb50274ec8065404194673bfb8a08ee",
+      built: "16 Dec 2026, 15:07",
       repo: "dtpenglish/baps-style-guide",
       branch: "main",
       uncommitted: 0,
@@ -3228,20 +3228,20 @@
   
 
 
-<h1 id="64-object-styles">6.4 Object Styles<a class="headerlink" href="#64-object-styles" title="Anchor link to this section">¶</a></h1>
+<h1 id="64-object-styles"><span class="sg-hnum">6.4</span> Object Styles<a class="headerlink" href="#64-object-styles" title="Anchor link to this section">¶</a></h1>
 <p><em>Last reviewed by the <abbr title="Swaminarayan Aksharpith">SAP</abbr> <abbr title="Desktop Publishing">DTP</abbr> team: 2026-05-13.</em></p>
 <div class="admonition info">
 <p class="admonition-title">Draft page</p>
 <p>Document the object-style conventions used across our standard publication templates. Add screenshots from the Object Styles panel where helpful.</p>
 </div>
-<h2 id="641-why-we-standardize">6.4.1 Why We Standardize<a class="headerlink" href="#641-why-we-standardize" title="Anchor link to this section">¶</a></h2>
+<h2 id="641-why-we-standardize"><span class="sg-hnum">6.4.1</span> Why We Standardize<a class="headerlink" href="#641-why-we-standardize" title="Anchor link to this section">¶</a></h2>
 <p>Object styles apply formatting to <strong>frames and other page items</strong> – text frames, image frames, sidebars, callout boxes, decorative ornaments, footnote frames. Standardized object styles:</p>
 <ul>
 <li>Make global changes to spacing, stroke, fill, corner options, text-wrap, and frame-fitting take seconds instead of hours.</li>
 <li>Drive correct <abbr title="Electronic Publication (the e-book file format)">EPUB</abbr> export – object styles control whether an item is <em>included</em>, <em>decorative</em>, or <em>anchored</em>, which directly affects the Articles panel and the screen-reader narration order.</li>
 <li>Keep recurring page elements (callout boxes, sidebars, image-with-caption blocks) visually consistent across publications.</li>
 </ul>
-<h2 id="642-suggested-naming-pattern">6.4.2 Suggested Naming Pattern<a class="headerlink" href="#642-suggested-naming-pattern" title="Anchor link to this section">¶</a></h2>
+<h2 id="642-suggested-naming-pattern"><span class="sg-hnum">6.4.2</span> Suggested Naming Pattern<a class="headerlink" href="#642-suggested-naming-pattern" title="Anchor link to this section">¶</a></h2>
 <p>A common convention is <code>Element.Variant</code>:</p>
 <table>
 <thead>
@@ -3286,7 +3286,7 @@
 </tbody>
 </table>
 <p>The dot-separated naming sorts cleanly in the Object Styles panel and groups related styles visually.</p>
-<h2 id="643-object-styles-and-epub-accessibility">6.4.3 Object Styles and <abbr title="Electronic Publication (the e-book file format)">EPUB</abbr> Accessibility<a class="headerlink" href="#643-object-styles-and-epub-accessibility" title="Anchor link to this section">¶</a></h2>
+<h2 id="643-object-styles-and-epub-accessibility"><span class="sg-hnum">6.4.3</span> Object Styles and <abbr title="Electronic Publication (the e-book file format)">EPUB</abbr> Accessibility<a class="headerlink" href="#643-object-styles-and-epub-accessibility" title="Anchor link to this section">¶</a></h2>
 <p>The most consequential object-style choice for EPUBs is the <strong>Object Export Options</strong> setting – <em>Default</em>, <em>Custom</em>, or <em>Tagged Element</em>. When this is set on an object style (rather than per-instance), every frame using the style inherits the correct <abbr title="Electronic Publication (the e-book file format)">EPUB</abbr> behaviour.</p>
 <p>For images:</p>
 <ul>
@@ -3294,14 +3294,14 @@
 <li>Decorative images use <code>Image.Decorative</code> with Object Export Options → Alt Text → <em>Empty alt attribute</em>. These are excluded from the screen-reader narration.</li>
 </ul>
 <p>See <a href="../../epub/alt-text/">7.2 Alt Text Guidelines</a> and <a href="../../epub/reading-order/">7.3 Reading Order</a> for the underlying rules that the object styles encode.</p>
-<h2 id="644-to-document-for-our-publications">6.4.4 To Document for Our Publications<a class="headerlink" href="#644-to-document-for-our-publications" title="Anchor link to this section">¶</a></h2>
+<h2 id="644-to-document-for-our-publications"><span class="sg-hnum">6.4.4</span> To Document for Our Publications<a class="headerlink" href="#644-to-document-for-our-publications" title="Anchor link to this section">¶</a></h2>
 <ul>
 <li>The full object-style hierarchy for each long-form publication template.</li>
 <li>Cross-publication reusable object styles (e.g. a shared callout-box style).</li>
 <li>Object-style → <abbr title="Electronic Publication (the e-book file format)">EPUB</abbr>-export-tag mapping.</li>
 </ul>
 <p>Contributions welcome – see <a href="../../feedback/">Feedback</a> to suggest naming changes before they’re applied.</p>
-<h2 id="645-see-also">6.4.5 See Also<a class="headerlink" href="#645-see-also" title="Anchor link to this section">¶</a></h2>
+<h2 id="645-see-also"><span class="sg-hnum">6.4.5</span> See Also<a class="headerlink" href="#645-see-also" title="Anchor link to this section">¶</a></h2>
 <ul>
 <li><a href="../paragraph-styles/">6.2 Paragraph Styles</a> – the paragraph-level style hierarchy.</li>
 <li><a href="../character-styles/">6.3 Character Styles</a> – inline character-level styles.</li>
