@@ -9,6 +9,8 @@ The format follows [Keep a Changelog](https://keepachangelog.com/). Versions are
 
 ### Changed
 - **Indic Word List ([3.6.6](editorial/italics.md#366-indic-word-list)), aligned with AksharKosh after the plurals review.** *pathshala*, not *patshala* (plural *pathshalas*); *dal*, *karma*, and *seva* take plurals – *dals*, *karmas*, *sevas*.
+- **Section numbers stand out in headings.** Headings are bolder, and the section number at the start of each (*3.3.2.1*) is set in the site's accent colour, so a rule can be found by its number at a glance.
+- **The sidebar follows the page.** As you scroll a chapter, the left sidebar scrolls to keep the highlighted section in view; it stays still while the pointer is over it, so the list can be browsed.
 
 ## [1.35] – 2026-12-16
 

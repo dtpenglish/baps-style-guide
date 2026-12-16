@@ -117,6 +117,7 @@ When the user makes changes via GitHub pencil:
 - `build-pdf.py`, `Build-PDF.bat` – PDF build script and its one-click Windows wrapper.
 - `requirements.txt` – Python dependencies for the site and the PDF build.
 - `overrides/main.html` – theme override; passes the version and Git state to the header badge.
+- `hooks/heading_numbers.py` – MkDocs hook: wraps the section number at the start of each heading in `<span class="sg-hnum">`, styled in `extra.css` (brand colour). Heading text, anchors and search are unchanged.
 - `hooks/site_info.py` – MkDocs hook run on every build: reads the version and date from the latest changelog entry and the Git state (commit, uncommitted files, unpushed commits). Feeds the header badge, the Home page placeholders, and the PDF cover.
 - `docs/assets/javascripts/page-feedback.js` – 'Suggest a change' links: a pencil beside each H2–H4 and a box at the foot of each page, opening a pre-filled Gmail compose window in a new tab (page, section, live-site link); the page box also has a mailto: fallback. The address is `extra.feedback_email` in `mkdocs.yml`. Hidden in the PDF.
 - `docs/assets/javascripts/site-status.js` – the version and sync badge in the header. It compares the build's commit with GitHub `main` through the GitHub API: green in sync, amber local changes not on GitHub (or a deploy in progress on the live site), red GitHub is newer – pull first.

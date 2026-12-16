@@ -469,3 +469,19 @@
   color: var(--md-default-fg-color--light);
   font-size: 0.62rem;
 }
+
+/* ---------------------------------------------------------------
+   Headings: stronger weight, and the section number set apart in
+   the brand colour. The number is wrapped in .sg-hnum by
+   hooks/heading_numbers.py.
+   --------------------------------------------------------------- */
+.md-typeset h1 { font-weight: 700; color: var(--md-default-fg-color); }
+.md-typeset h2 { font-weight: 600; color: var(--md-default-fg-color); }
+.md-typeset h3,
+.md-typeset h4 { font-weight: 600; }
+.md-typeset .sg-hnum {
+  margin-right: 0.15em;
+  color: var(--md-primary-fg-color);
+  font-variant-numeric: tabular-nums;
+}
+[data-md-color-scheme="slate"] .md-typeset .sg-hnum { color: var(--md-accent-fg-color); }
