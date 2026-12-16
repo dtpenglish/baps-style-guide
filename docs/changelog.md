@@ -5,6 +5,11 @@ The format follows [Keep a Changelog](https://keepachangelog.com/). Versions are
 
 ---
 
+## [1.37] – 2026-12-16
+
+### Changed
+- **Glossary cross-references ([5.4.4.2](diacritics/glossary-reference.md#5442-see-and-see-also)).** The definition ends with a full stop, and a colon follows *See* or *See also*: karma. Actions and their consequences. *See also*: prarabdha karma; gnan. *See*: jnan. This replaces the colon between the definition and *See also*. A phrase-only definition takes a full stop when *See also* follows ([5.4.4.3](diacritics/glossary-reference.md#5443-final-full-stops)).
+
 ## [1.36] – 2026-12-16
 
 ### Changed

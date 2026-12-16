@@ -104,12 +104,12 @@ These fields are not yet in AksharKosh. The theological-context field is written
 - ***See*** sends the reader from a variant to the principal entry, with no definition.
 - ***See also*** follows a definition and points to related entries.
 - *See* and *See also* are set in **italic**; the target headword is **roman**.
-- A **colon** separates the definition from *See also*.
+- The definition ends with a **full stop**, and a **colon** follows *See* or *See also*. The colon is roman.
 
 ??? example "Show me – cross-references"
 
-    - karma. Actions and their consequences: *See also* prarabdha karma
-    - gnan. *See* jnan
+    - karma. Actions and their consequences. *See also*: prarabdha karma
+    - gnan. *See*: jnan
 
 Whether an entry that is only a cross-reference ends with a full stop is the author's choice – see [5.4.4.3](#5443-final-full-stops).
 
@@ -118,7 +118,7 @@ A definition written as a full sentence ends with a full stop. Each kind of entr
 
 For the other kinds of entry, the author chooses; keep the choice consistent within a glossary and record it in the book's style sheet ([9.5](../workflows/style-sheets.md)):
 
-- **Phrase-only definitions** – a full stop or none.
+- **Phrase-only definitions** – a full stop or none; always a full stop before *See also* ([5.4.4.2](#5442-see-and-see-also)).
 - **Entries that are only a cross-reference** – a full stop or none.
 - **Entries with more than one sense** – the senses numbered, or separated by semicolons.
 

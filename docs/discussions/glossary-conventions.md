@@ -48,7 +48,7 @@ Open questions:
 - Typography: is *See* / *See also* italic, roman, or bold? Is the target headword italic?
     - **Resolved:** *See* / *See also* italic; the target headword roman.
 - Punctuation between the definition and *See also*.
-    - **Resolved:** a colon. See [5.4.4.2](../diacritics/glossary-reference.md#5442-see-and-see-also).
+    - **Resolved:** the definition ends with a full stop, and a colon follows *See* or *See also* – *karma.* Actions and their consequences. *See also*: prarabdha karma. See [5.4.4.2](../diacritics/glossary-reference.md#5442-see-and-see-also).
 
 ## 10.8.3 Final Full Stops
 *Proposal:* a definition written as a full sentence ends with a full stop.
