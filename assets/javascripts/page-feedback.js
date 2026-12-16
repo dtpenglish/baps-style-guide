@@ -28,7 +28,7 @@
 
   function text(el) {
     var copy = el.cloneNode(true);
-    copy.querySelectorAll(".headerlink, .sg-suggest").forEach(function (e) { e.remove(); });
+    copy.querySelectorAll(".headerlink, .sg-suggest, .sg-updated").forEach(function (e) { e.remove(); });
     return copy.textContent.replace(/\s+/g, " ").trim();
   }
 
