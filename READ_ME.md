@@ -4,7 +4,7 @@
 
 **Live site:** https://dtpenglish.github.io/baps-style-guide/
 
-This is a BAPS in-house style guide built with [MkDocs Material](https://squidfunk.github.io/mkdocs-material/). It covers conventions for our work across Sanskrit, Gujarati, Hindi, and English materials – including editorial style, diacritic handling, InDesign production, EPUB accessibility, and our scripts and workflows.
+This is a BAPS in-house style guide built with [MkDocs Material](https://squidfunk.github.io/mkdocs-material/). It covers conventions for our work across Gujarati, Sanskrit, Hindi, and English materials – including editorial style, diacritic handling, InDesign production, EPUB accessibility, and our scripts and workflows.
 
 ## Quick links
 
@@ -45,7 +45,7 @@ baps-style-guide/
 ├── docs/                       # All content (Markdown)
 │   ├── index.md                # Home page
 │   ├── editorial/              # Tone, capitalization, punctuation
-│   ├── diacritics/             # Sanskrit/Gujarati/Hindi conventions
+│   ├── diacritics/             # Gujarati/Sanskrit/Hindi conventions
 │   ├── indesign/               # Paragraph styles, master pages
 │   ├── epub/                   # Alt text, reading order
 │   ├── scripts/                # JSX scripts reference

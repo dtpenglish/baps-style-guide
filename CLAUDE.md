@@ -1,6 +1,6 @@
 # BAPS SAP Style Guide – Project Brief
 
-This is the in-house style guide for **Swaminarayan Aksharpith (SAP)**, the publishing house of BAPS Swaminarayan Sanstha. It's an **MkDocs Material** site that documents editorial, design, and production conventions for English publications (with reference to Sanskrit, Gujarati, and Hindi material).
+This is the in-house style guide for **Swaminarayan Aksharpith (SAP)**, the publishing house of BAPS Swaminarayan Sanstha. It's an **MkDocs Material** site that documents editorial, design, and production conventions for English publications (with reference to Gujarati, Sanskrit, and Hindi material).
 
 - **Repo:** [dtpenglish/baps-style-guide](https://github.com/dtpenglish/baps-style-guide)
 - **Live site:** https://dtpenglish.github.io/baps-style-guide/

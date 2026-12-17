@@ -158,7 +158,7 @@ Quotation marks adjacent to italicized words stay roman – they belong to the s
 Reserve emphasis-italics for genuine contrast or stress that the sentence rhythm cannot otherwise convey. Avoid them as a substitute for forceful diction.
 
 ## 3.6.4 Shlokas, Padas, and Other Quoted Verses
-When quoting a transliterated Sanskrit, Gujarati, or Hindi verse – a *shloka*, *pada*, *bhajan* line, or scripture quotation – alongside its English translation:
+When quoting a transliterated Gujarati, Sanskrit, or Hindi verse – a *shloka*, *pada*, *bhajan* line, or scripture quotation – alongside its English translation:
 
 !!! rule ""
 

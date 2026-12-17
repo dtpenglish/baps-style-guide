@@ -11,7 +11,7 @@
     It is **generally not** used in **prose text**. In body paragraphs, headings, photo captions, footnotes, and titles, terms are set in plain Roman with no diacritics. It is allowed in prose only in named cases – a passage that discusses a word's spelling or sound, for example – and where the editor judges it necessary ([5.1.2](index.md#512-macron-only-spelling-in-prose)). For the prose rule, see the [SAP Diacritics Policy](sap-policy.md). For the larger discussion, see [Diacritics & Transliteration](index.md).
 
 ## 5.3.1 The Rule
-Long *a* vowels in transliterated Sanskrit, Gujarati, and Hindi terms are marked with a macron: **ā**. No other diacritical marks are used.
+Long *a* vowels in transliterated Gujarati, Sanskrit, and Hindi terms are marked with a macron: **ā**. No other diacritical marks are used.
 
 ## 5.3.2 Why Macron-Only?
 Full IAST (International Alphabet of Sanskrit Transliteration) marks every vowel length and every retroflex, palatal, and sibilant distinction – *Akṣharabrahman*, *Vacanāmṛta*, *Svāminārāyaṇa*. This is precise but visually demanding for the general reader, and difficult to typeset consistently across our four-language workflow.

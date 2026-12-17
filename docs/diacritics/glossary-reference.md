@@ -2,7 +2,7 @@
 
 *Last reviewed by the SAP DTP team: 13 December 2026.*
 
-The BAPS glossary is **AksharKosh**, an online database of the Sanskrit, Gujarati, and Hindi terms used across BAPS publications. For each term it records:
+The BAPS glossary is **AksharKosh**, an online database of the Gujarati, Sanskrit, and Hindi terms used across BAPS publications. For each term it records:
 
 - the **plain-Roman** spelling (used in prose, headings, captions),
 - the **macron-only diacritic** spelling, where appropriate, for use in **bhajan and scripture-verse transliterations** only,

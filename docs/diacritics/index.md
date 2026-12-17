@@ -2,7 +2,7 @@
 
 *Last reviewed by the SAP DTP team: 13 December 2026.*
 
-How we render Sanskrit, Gujarati, and Hindi terms in Roman script across BAPS publications.
+How we render Gujarati, Sanskrit, and Hindi terms in Roman script across BAPS publications.
 
 !!! warning "Two policies – read this first"
     Two policies are documented on this site, and they apply in **different scopes**.

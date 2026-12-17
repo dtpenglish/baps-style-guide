@@ -102,7 +102,7 @@ If a candidate fails any of the above, raise it at the next editorial review mee
 - ❌ *May I know your good name, sir?* / *What is your good name?*
 - ✅ *May I have your name, please?* / *What is your name?*
 
-**Why:** Hindi/Gujarati formal address attaches *shubh* ("auspicious") as a politeness marker to nouns of address. English politeness is conveyed by phrasing (*may I…*, *please*), not by adjectival doubling.
+**Why:** Gujarati/Hindi formal address attaches *shubh* ("auspicious") as a politeness marker to nouns of address. English politeness is conveyed by phrasing (*may I…*, *please*), not by adjectival doubling.
 
 **Source:** Classic Indian-English calque documented in Kachru, *The Indianization of English* (Oxford, 1983); Mukherjee, *Indian English: Variation and Change* (Benjamins, 2010).
 
@@ -147,7 +147,7 @@ If a candidate fails any of the above, raise it at the next editorial review mee
 - ❌ *Myself Pratik Patel, from Mumbai.*
 - ✅ *I am Pratik Patel, from Mumbai.* / *My name is Pratik Patel.*
 
-**Why:** *Myself* is a reflexive / intensive pronoun, not a copula substitute. The Indian-English usage is calqued on Hindi/Gujarati structures in which the subject pronoun can be omitted and the reflexive carries the deictic weight.
+**Why:** *Myself* is a reflexive / intensive pronoun, not a copula substitute. The Indian-English usage is calqued on Gujarati/Hindi structures in which the subject pronoun can be omitted and the reflexive carries the deictic weight.
 
 **Source:** Kachru, *The Indianization of English* (1983); Mukherjee (2010) lists as a defining feature of Indian English. Garner's *Modern English Usage* flags as nonstandard.
 
@@ -210,14 +210,14 @@ If a candidate fails any of the above, raise it at the next editorial review mee
 - ❌ *She is believing in the guru's words.*
 - ✅ *She believes in the guru's words.*
 
-**Why:** Hindi and Gujarati don't make the stative/dynamic distinction English does – the same verbal form covers both. Indian English calques the source-language pattern, extending the English progressive to verbs that general English keeps in the simple present.
+**Why:** Gujarati and Hindi don't make the stative/dynamic distinction English does – the same verbal form covers both. Indian English calques the source-language pattern, extending the English progressive to verbs that general English keeps in the simple present.
 
 **Source:** B. B. Kachru, *The Indianization of English* (1983); a defining feature of Indian English noted in Sailaja, *Indian English* (Edinburgh, 2009) and Mukherjee (2010). Garner's *Modern English Usage* (5th ed.) flags the conflict.
 
 **Note:** *Having* in the sense of "experiencing" or "consuming" is fine in general English (*I am having lunch*, *She is having a difficult time*). The pitfall is specifically the **possessive** sense.
 
 ### 11.2.16 *Same to Same* / Reduplication for Emphasis
-**The error:** Indian English uses reduplication (*same to same*, *no-no*, *very very*, *quickly quickly*) as a discourse-level intensifier – a calque from Hindi/Gujarati emphatic reduplication. In general English this reads as informal or childlike.
+**The error:** Indian English uses reduplication (*same to same*, *no-no*, *very very*, *quickly quickly*) as a discourse-level intensifier – a calque from Gujarati/Hindi emphatic reduplication. In general English this reads as informal or childlike.
 
 - ❌ *The two manuscripts are same to same.* (= identical)
 - ✅ *The two manuscripts are identical.* / *The two manuscripts are exactly the same.*
@@ -226,7 +226,7 @@ If a candidate fails any of the above, raise it at the next editorial review mee
 - ❌ *She was very very moved by the discourse.*
 - ✅ *She was deeply moved by the discourse.* (and see [11.3.3](#1133-overuse-of-very-especially-particularly) on intensifier overuse)
 
-**Why:** Hindi and Gujarati use reduplication freely as an emphatic, distributive, or aspectual marker (*haste haste* "while laughing", *dheere dheere* "slowly, gradually"). English uses repetition rarely and only in fixed rhetorical patterns (*now now*, *come come*) – never as a free emphasizer.
+**Why:** Gujarati and Hindi use reduplication freely as an emphatic, distributive, or aspectual marker (*haste haste* "while laughing", *dheere dheere* "slowly, gradually"). English uses repetition rarely and only in fixed rhetorical patterns (*now now*, *come come*) – never as a free emphasizer.
 
 **Source:** Indian-English reduplication is documented as a defining feature in Mukherjee (2010); Kachru (1983); Sailaja (2009).
 
@@ -247,7 +247,7 @@ If a candidate fails any of the above, raise it at the next editorial review mee
 - ❌ *She entered the office to talk to the boss.* (when no specific office or boss has been introduced)
 - ✅ *She entered an office to talk to a manager.* / *She entered her office to talk to her manager.* (if a specific one)
 
-**Why:** Hindi and Gujarati have no articles; definiteness and indefiniteness are conveyed by word order, demonstratives, and context. Indian-English speakers calibrate article use to a different (and often internally inconsistent) pattern.
+**Why:** Gujarati and Hindi have no articles; definiteness and indefiniteness are conveyed by word order, demonstratives, and context. Indian-English speakers calibrate article use to a different (and often internally inconsistent) pattern.
 
 **Source:** Article use is the single most-studied feature of Indian English. See Kachru (1983); Sailaja, *Indian English* (Edinburgh, 2009); Mukherjee (2010). Garner's *Modern English Usage* (5th ed.) notes article use as the most common Indian-English departure from general English grammar.
 
