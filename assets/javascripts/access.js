@@ -140,18 +140,27 @@
   }
   function hide(el) { el.classList.add("sg-access-hidden"); }
 
+  // For reader-tools.js: is this link's page hidden at the reader's level?
+  window.sgAccessBlocked = function (href) {
+    if (!href || href.charAt(0) === "#") return false;
+    return pathHidden(rel(href), myHidden);
+  };
+
   // ---- Hiding ----------------------------------------------------
 
-  // Page elements: one style rule each.
-  (function () {
+  // Page elements: one style rule each. Added again after an instant
+  // page change, which drops head elements the new page lacks.
+  function elementStyle() {
+    if (document.getElementById("sg-access-style")) return;
     var rules = myHidden
       .filter(function (e) { return elements[e] && elements[e].hide; })
       .map(function (e) { return elements[e].hide + " { display: none !important; }"; });
     if (!rules.length) return;
     var style = document.createElement("style");
+    style.id = "sg-access-style";
     style.textContent = rules.join("\n");
     document.head.appendChild(style);
-  })();
+  }
 
   // Lists of links (navigation, search results): hide an entry
   // whose links all lead to hidden pages.
@@ -202,7 +211,9 @@
     article.appendChild(box);
   }
 
+  var watchingResults = false;
   function apply() {
+    elementStyle();
     if (myHidden.length) {
       if (pathHidden(rel(location.href), myHidden)) restrictedNotice();
       document.querySelectorAll(".md-tabs, .md-nav--primary, .md-path").forEach(sweepLists);
@@ -214,7 +225,8 @@
 
       // Search results are drawn as you type.
       var results = document.querySelector(".md-search-result__list");
-      if (results && window.MutationObserver) {
+      if (results && window.MutationObserver && !watchingResults) {
+        watchingResults = true;   // the search box outlives page changes
         new MutationObserver(function () { sweepLists(results); })
           .observe(results, { childList: true, subtree: true });
       }
@@ -489,9 +501,5 @@
     });
   }
 
-  if (document.readyState === "loading") {
-    document.addEventListener("DOMContentLoaded", apply);
-  } else {
-    apply();
-  }
+  window.sgOnPage(apply);   // again after each instant page change
 })();

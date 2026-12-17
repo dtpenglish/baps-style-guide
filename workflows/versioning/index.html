@@ -3,7 +3,7 @@
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
-        <meta name="description" content="Editorial, design, and production conventions for BAPS Swaminarayan Aksharpith (SAP), the publishing house of BAPS Swaminarayan Sanstha – covering Sanskrit, Gujarati, Hindi, and English materials.">
+        <meta name="description" content="Editorial, design, and production conventions for BAPS Swaminarayan Aksharpith (SAP), the publishing house of BAPS Swaminarayan Sanstha – covering Gujarati, Sanskrit, Hindi, and English materials.">
       
       
         <meta name="author" content="BAPS SAP Team">
@@ -69,11 +69,11 @@
   
   <script>
     window.SG_SITE_INFO = {
-      version: "1.39",
-      date: "16 December 2026",
+      version: "1.40",
+      date: "17 December 2026",
       mode: "live",
-      sha: "11f86359517328904d7c334d2b0788d732302eee",
-      built: "16 Dec 2026, 18:01",
+      sha: "87cfb2ee0deea912905de1524f657eb862c163fd",
+      built: "17 Dec 2026, 03:54",
       repo: "dtpenglish/baps-style-guide",
       branch: "main",
       uncommitted: 0,
@@ -85,6 +85,21 @@
     window.SG_ACCESS = {"editor_hidden": [], "elements": {"edit": {"hide": ".md-content__button, .md-header__source, .md-nav__source, .md-social__link[href*=\u0027github.com\u0027]", "label": "Edit and view-source buttons, GitHub links"}, "suggest": {"hide": ".sg-suggest, .sg-feedback", "label": "\u0027Suggest a change\u0027 pencils and page box"}, "sync": {"hide": ".sg-status", "label": "Version and sync badge in the header"}}, "passcodes": {"admin": "c4fc1c9558b07cdadc9688d9df00f53d830f8fb6a26925de44af7da458900fc7", "editor": "d1bffa1b792d0a19ac2de72540045d00ee1e9cf341dd6b7ed07437a45d76a1bc"}, "user_hidden": ["indesign/*", "epub/*", "scripts/*", "workflows/*", "downloads/", "changelog/", "edit", "sync"]};
     window.SG_ACCESS.root = "../..";
     window.SG_ACCESS.repoUrl = "https://github.com/dtpenglish/baps-style-guide";
+
+    // Reading settings (colour, text size, width, spacing), applied
+    // before the page is drawn so it does not flash. Set in the panel
+    // drawn by reader-tools.js; not on the print page (the PDF).
+    (function () {
+      if (/\/print_page\/?$/.test(location.pathname)) return;
+      try {
+        var r = JSON.parse(localStorage.getItem("sg-reading") || "{}") || {};
+        var de = document.documentElement;
+        if (r.colour && r.colour !== "indigo") de.setAttribute("data-sg-colour", r.colour);
+        if (r.size) de.setAttribute("data-sg-size", String(r.size));
+        if (r.width) de.setAttribute("data-sg-width", r.width);
+        if (r.compact) de.setAttribute("data-sg-compact", "1");
+      } catch (e) {}
+    })();
   </script>
 
   <link href="../../assets/stylesheets/glightbox.min.css" rel="stylesheet"><script src="../../assets/javascripts/glightbox.min.js"></script><style id="glightbox-style">
@@ -97,7 +112,8 @@
             body[data-md-color-scheme="slate"] .gdesc-inner { background: var(--md-default-bg-color); }
             body[data-md-color-scheme="slate"] .gslide-title { color: var(--md-default-fg-color); }
             body[data-md-color-scheme="slate"] .gslide-desc { color: var(--md-default-fg-color); }
-        </style></head>
+        </style><meta name="sg-area" content="production">
+</head>
   
   
     
@@ -107,7 +123,7 @@
     
     
     
-    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="amber">
+    <body data-sg-area="production" dir="ltr" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="amber">
   
     
     <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
@@ -165,9 +181,19 @@
     
     
     
-    <input class="md-option" data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="amber" aria-label="Switch to dark mode" type="radio" name="__palette" id="__palette_0">
+    <input class="md-option" data-md-color-media="(prefers-color-scheme)" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="amber" aria-label="Mode: auto – click for light" type="radio" name="__palette" id="__palette_0">
     
-      <label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden="">
+      <label class="md-header__button md-icon" title="Mode: auto – click for light" for="__palette_1" hidden="">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m14.3 16-.7-2h-3.2l-.7 2H7.8L11 7h2l3.2 9zM20 8.69V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12zm-9.15 3.96h2.3L12 9z"></path></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="amber" aria-label="Mode: light – click for dark" type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Mode: light – click for dark" for="__palette_2" hidden="">
         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a4 4 0 0 0-4 4 4 4 0 0 0 4 4 4 4 0 0 0 4-4 4 4 0 0 0-4-4m0 10a6 6 0 0 1-6-6 6 6 0 0 1 6-6 6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"></path></svg>
       </label>
     
@@ -175,9 +201,9 @@
     
     
     
-    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="indigo" data-md-color-accent="amber" aria-label="Switch to light mode" type="radio" name="__palette" id="__palette_1">
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="indigo" data-md-color-accent="amber" aria-label="Mode: dark – click for auto" type="radio" name="__palette" id="__palette_2">
     
-      <label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden="">
+      <label class="md-header__button md-icon" title="Mode: dark – click for auto" for="__palette_0" hidden="">
         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 18c-.89 0-1.74-.2-2.5-.55C11.56 16.5 13 14.42 13 12s-1.44-4.5-3.5-5.45C10.26 6.2 11.11 6 12 6a6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"></path></svg>
       </label>
     
@@ -264,13 +290,7 @@
   
   
     <li class="md-tabs__item">
-      <a href="../.." class="md-tabs__link">
-        
-  
-  
-    
-  
-  Home
+      <a href="../.." class="md-tabs__link"><span class="sg-tab-icon"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m12 5.69 5 4.5V18h-2v-6H9v6H7v-7.81zM12 3 2 12h3v8h6v-6h2v6h6v-8h3"/></svg></span>Home
 
       </a>
     </li>
@@ -285,11 +305,7 @@
     
     
       <li class="md-tabs__item">
-        <a href="../../concepts/" class="md-tabs__link">
-          
-  
-  
-  Concepts &amp; Translation
+        <a href="../../concepts/" class="md-tabs__link"><span class="sg-tab-icon"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m12.87 15.07-2.54-2.51.03-.03A17.5 17.5 0 0 0 14.07 6H17V4h-7V2H8v2H1v2h11.17C11.5 7.92 10.44 9.75 9 11.35 8.07 10.32 7.3 9.19 6.69 8h-2c.73 1.63 1.73 3.17 2.98 4.56l-5.09 5.02L4 19l5-5 3.11 3.11zM18.5 10h-2L12 22h2l1.12-3h4.75L21 22h2zm-2.62 7 1.62-4.33L19.12 17z"/></svg></span>Concepts &amp; Translation
 
         </a>
       </li>
@@ -305,11 +321,7 @@
     
     
       <li class="md-tabs__item">
-        <a href="../../editorial/" class="md-tabs__link">
-          
-  
-  
-  Editorial
+        <a href="../../editorial/" class="md-tabs__link"><span class="sg-tab-icon"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m14.06 9 .94.94L5.92 19H5v-.92zm3.6-6c-.25 0-.51.1-.7.29l-1.83 1.83 3.75 3.75 1.83-1.83c.39-.39.39-1.04 0-1.41l-2.34-2.34c-.2-.2-.45-.29-.71-.29m-3.6 3.19L3 17.25V21h3.75L17.81 9.94z"/></svg></span>Editorial
 
         </a>
       </li>
@@ -325,11 +337,7 @@
     
     
       <li class="md-tabs__item">
-        <a href="../../tithis/" class="md-tabs__link">
-          
-  
-  
-  Tithis &amp; Diacritics
+        <a href="../../tithis/" class="md-tabs__link"><span class="sg-tab-icon"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M11.14 4 6.43 16h1.93l.96-2.57h5.35l.97 2.57h1.93L12.86 4M12 6.29l2.03 5.42H9.96M20 14v4H4v-3H2v5h20v-6Z"/></svg></span>Tithis &amp; Diacritics
 
         </a>
       </li>
@@ -356,11 +364,7 @@
     
     
       <li class="md-tabs__item md-tabs__item--active">
-        <a href="../../indesign/" class="md-tabs__link">
-          
-  
-  
-  Production
+        <a href="../../indesign/" class="md-tabs__link"><span class="sg-tab-icon"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M6 2a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8l-6-6zm0 2h7v5h5v11H6zm2 8v2h8v-2zm0 4v2h5v-2z"/></svg></span>Production
 
         </a>
       </li>
@@ -386,11 +390,7 @@
     
     
       <li class="md-tabs__item">
-        <a href="../../discussions/" class="md-tabs__link">
-          
-  
-  
-  Discussions &amp; Pitfalls
+        <a href="../../discussions/" class="md-tabs__link"><span class="sg-tab-icon"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M11 15h2v2h-2zm0-8h2v6h-2zm1-5C6.47 2 2 6.5 2 12a10 10 0 0 0 10 10 10 10 0 0 0 10-10A10 10 0 0 0 12 2m0 18a8 8 0 0 1-8-8 8 8 0 0 1 8-8 8 8 0 0 1 8 8 8 8 0 0 1-8 8"/></svg></span>Discussions &amp; Pitfalls
 
         </a>
       </li>
@@ -409,11 +409,7 @@
     
     
       <li class="md-tabs__item">
-        <a href="../../quick-find/" class="md-tabs__link">
-          
-  
-  
-  Resources
+        <a href="../../quick-find/" class="md-tabs__link"><span class="sg-tab-icon"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19.79 15.41c.95-2.17.95-4.66 0-6.82l-2.74 1.24c.6 1.38.6 2.95.01 4.34zm-4.37-11.2a8.54 8.54 0 0 0-6.83 0l1.24 2.73c1.39-.59 2.96-.59 4.35.01zM4.21 8.58a8.56 8.56 0 0 0 0 6.84l2.74-1.25c-.6-1.38-.6-2.96 0-4.35zm4.38 11.21a8.5 8.5 0 0 0 6.83-.01l-1.24-2.73a5.5 5.5 0 0 1-4.34.01zM12 2a10 10 0 0 1 10 10 10 10 0 0 1-10 10A10 10 0 0 1 2 12 10 10 0 0 1 12 2m0 6a4 4 0 0 0-4 4 4 4 0 0 0 4 4 4 4 0 0 0 4-4 4 4 0 0 0-4-4"/></svg></span>Resources
 
         </a>
       </li>
@@ -3500,11 +3496,13 @@
       <div class="md-dialog__inner md-typeset"></div>
     </div>
     
+      <div class="md-progress" data-md-component="progress" role="progressbar"></div>
+    
     
     
       
       
-      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.tabs", "navigation.tabs.sticky", "navigation.sections", "navigation.expand", "navigation.top", "navigation.footer", "navigation.path", "toc.follow", "toc.integrate", "search.suggest", "search.highlight", "search.share", "content.action.view", "content.code.copy", "content.tabs.link", "content.tooltips"], "search": "../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.instant.progress", "navigation.tabs", "navigation.tabs.sticky", "navigation.sections", "navigation.expand", "navigation.top", "navigation.footer", "navigation.path", "toc.follow", "toc.integrate", "search.suggest", "search.highlight", "search.share", "content.action.view", "content.code.copy", "content.tabs.link", "content.tooltips"], "search": "../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
     
     
       <script src="../../assets/javascripts/bundle.a5f9d56c.min.js"></script>
@@ -3522,6 +3520,8 @@
         <script src="../../assets/javascripts/loanwords.js"></script>
       
         <script src="../../assets/javascripts/access.js"></script>
+      
+        <script src="../../assets/javascripts/reader-tools.js"></script>
       
     
   
