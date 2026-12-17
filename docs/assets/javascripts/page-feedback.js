@@ -23,12 +23,10 @@
   var EMAIL = info.feedbackEmail;
   if (!EMAIL) return;
 
-  // The Feedback page has its own button; skip it.
-  if (/\/feedback\/?$/.test(location.pathname)) return;
 
   function text(el) {
     var copy = el.cloneNode(true);
-    copy.querySelectorAll(".headerlink, .sg-suggest, .sg-updated").forEach(function (e) { e.remove(); });
+    copy.querySelectorAll(".headerlink, .sg-suggest, .sg-updated, .sg-copy, .sg-star").forEach(function (e) { e.remove(); });
     return copy.textContent.replace(/\s+/g, " ").trim();
   }
 
@@ -74,6 +72,8 @@
   }
 
   function init() {
+    // The Feedback page has its own button; skip it.
+    if (/\/feedback\/?$/.test(location.pathname)) return;
     var article = document.querySelector(".md-content__inner");
     if (!article || article.querySelector(".sg-feedback")) return;
 
@@ -130,9 +130,5 @@
     else article.appendChild(box);
   }
 
-  if (document.readyState === "loading") {
-    document.addEventListener("DOMContentLoaded", init);
-  } else {
-    init();
-  }
+  window.sgOnPage(init);   // again after each instant page change
 })();

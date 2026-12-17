@@ -28,6 +28,8 @@ theme:
   custom_dir: overrides          # main.html: passes version and sync data to the header badge
   language: en
   features:
+    - navigation.instant            # pages change without a full reload (scripts re-run through sgOnPage in extra.js)
+    - navigation.instant.progress   # thin progress bar on slow page changes
     - navigation.tabs
     - navigation.tabs.sticky
     - navigation.sections
@@ -49,6 +51,15 @@ theme:
     - content.tabs.link
     - content.tooltips
   palette:
+    # Three modes, in the order the header button steps through them.
+    # Also chosen in Reading settings (reader-tools.js), with the colour.
+    # Auto: follows the computer's light or dark setting
+    - media: "(prefers-color-scheme)"
+      primary: indigo
+      accent: amber
+      toggle:
+        icon: material/brightness-auto
+        name: "Mode: auto – click for light"
     # Light mode
     - media: "(prefers-color-scheme: light)"
       scheme: default
@@ -56,7 +67,7 @@ theme:
       accent: amber
       toggle:
         icon: material/brightness-7
-        name: Switch to dark mode
+        name: "Mode: light – click for dark"
     # Dark mode
     - media: "(prefers-color-scheme: dark)"
       scheme: slate
@@ -64,7 +75,7 @@ theme:
       accent: amber
       toggle:
         icon: material/brightness-4
-        name: Switch to light mode
+        name: "Mode: dark – click for auto"
   font:
     text: Noto Sans
     code: JetBrains Mono
@@ -307,6 +318,7 @@ extra_javascript:
   - assets/javascripts/page-feedback.js # 'Suggest a change' links on pages and sections
   - assets/javascripts/loanwords.js     # filter box on 5.6 Indic Loanwords
   - assets/javascripts/access.js        # Admin / Editor / User levels (extra.access)
+  - assets/javascripts/reader-tools.js  # previews, table filters, copy link, shortcuts, recent changes
 
 # ---------------------------------------------------------------
 # Hooks — hooks/site_info.py reads the version from the latest
@@ -317,3 +329,4 @@ hooks:
   - hooks/site_info.py
   - hooks/examples.py          # ✅ / ❌ in examples -> round ✓ / ✗ marks
   - hooks/heading_numbers.py   # wraps each heading's section number in <span class="sg-hnum">
+  - hooks/areas.py             # area colour per page (data-sg-area), icons in the header tabs

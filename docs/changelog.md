@@ -5,6 +5,26 @@ The format follows [Keep a Changelog](https://keepachangelog.com/). Versions are
 
 ---
 
+## [1.40] – 2026-12-17
+
+### Added
+- **Previews of cross-references.** Rest the pointer on a link to another section or chapter, and the start of that section – its rule box, or its first paragraphs – opens in a small pop-up. Click the link to go there.
+- **Filter boxes on long tables.** Every table of 15 rows or more, and the Quick Find index, has a box above it: type a word to show only the rows that contain it. Diacritics are ignored, so a word typed without them still finds its row. The header row of a long table stays in view while you scroll through it.
+- **Copy a link to a section.** A link button beside each heading (shown on hover, next to the ✎) copies the section's number, title, and live-site link, ready to paste into an email or a query.
+- **Keyboard shortcuts.** Press <kbd>?</kbd> for the list, or use the link in the footer: <kbd>j</kbd> / <kbd>k</kbd> next or previous section, <kbd>c</kbd> copy a link to the section you are reading, <kbd>m</kbd> star it, <kbd>r</kbd> rules only, <kbd>o</kbd> open all fold-outs, <kbd>t</kbd> back to the top, alongside search, Go to section, and next or previous chapter.
+- **Sections changed recently, on Home.** Under What's New, a list of the sections that carry an 'Updated in 1.xx' mark, newest first.
+- **Rules only.** On chapters with rule boxes, a *Rules only* button under the title hides the explanations and leaves the rule boxes, the ✓ / ✗ examples, and their headings – a quick check while editing. It stays on from chapter to chapter until switched off.
+- **Open all fold-outs.** A button under the title opens or closes every *Show me* example and flowchart on the page at once.
+- **Reading settings.** A button in the header sets the site's colour (indigo, maroon, saffron, or teal), light, dark, or automatic mode (following the computer's setting), the text size, the page width (standard, wide, or full), and the spacing (normal or compact). The choice is saved in your browser. The mode button beside it now steps through all three modes. The PDF keeps the standard colours.
+- **Starred sections.** Click the ☆ beside any heading to star it. Your starred sections are listed under ★ in the header and on Home, saved in your browser.
+- **A colour for each area.** Each tab's chapters have their own accent colour – Editorial indigo, Concepts & Translation teal, Tithis & Diacritics rust, Production purple, Discussions & Pitfalls rose, Resources slate – in the section numbers, the rule boxes, the sidebar, and the Home cards. The PDF keeps one colour.
+- **Current-section strip.** On a chapter, a thin bar under the header names the section you are reading and the sections it sits in; click a name to go to its heading.
+- **Icons in the tabs.** Each tab in the header carries its area's icon, the same as on its Home card.
+- **Faster page changes.** Moving between pages no longer reloads the whole site: only the page itself changes, with a thin progress bar when it takes a moment. The Go to section box uses the same quick change.
+- **Print this chapter.** A button under each chapter's title prints that chapter alone – or saves it as a PDF from the print window – with its *Show me* examples opened and a line at the top giving the guide's version, the date, and the page's link. With *Rules only* on, it prints just the rules: a short summary sheet. Flowcharts are left out; the Quick Decision table above each gives the same steps.
+
+---
+
 ## [1.39] – 2026-12-16
 
 ### Changed

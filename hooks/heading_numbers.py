@@ -12,10 +12,12 @@
 2. Writes assets/sections.json at the end of the build:
 
        {"sections": [{"n": "3.3.1", "t": "Core Rules", "u": "editorial/capitalization/#331-core-rules"}, ...],
-        "updated":  {"editorial/capitalization/": [{"id": "33214-...", "v": "1.36", "d": "2026-12-16", "c": "137-2026-12-16"}], ...}}
+        "updated":  {"editorial/capitalization/": [{"id": "33214-...", "v": "1.36", "d": "2026-12-16",
+                                                    "c": "137-2026-12-16", "t": "3.3.2.14 Ages ...", "p": "3.3 Capitalization"}], ...}}
 
    'sections' feeds the 'Go to section' box; 'updated' feeds the
-   'Updated in 1.xx' marks. Both are read by docs/assets/javascripts/extra.js.
+   'Updated in 1.xx' marks (extra.js) and the 'Sections changed
+   recently' list on Home (reader-tools.js).
    A section is marked when one of the latest UPDATED_VERSIONS entries in
    docs/changelog.md links to it (a link to the page itself marks the page
    title). The newest such entry wins. Home is never marked.
@@ -71,17 +73,23 @@ def on_pre_build(config):
 def on_page_content(html, page, config, files):
     url = page.url
     src = page.file.src_uri
+    titles = {}
     for level, hid, inner in _HEAD_RE.findall(html):
         inner = re.sub(r'<a class="headerlink".*?</a>', "", inner, flags=re.S)
         text = _html.unescape(re.sub(r"<[^>]+>", "", inner)).strip()
+        titles[hid] = text
+        if level == "1":
+            titles[""] = text
         m = re.match(r"(\d+(?:\.\d+)*)\s+(.*)", text)
         if m:
             _sections.append({"n": m.group(1), "t": m.group(2),
                               "u": url if level == "1" else f"{url}#{hid}"})
+    page_title = titles.get("", page.title or "")
     marks = []
     for (s, anchor), info in _updated_src.items():
         if s == src:
-            marks.append(dict(info, id=anchor))
+            # t: the heading's text (with its number); p: the page's title
+            marks.append(dict(info, id=anchor, t=titles.get(anchor, page_title), p=page_title))
     if marks and url:
         _updated[url] = marks
     return _NUM_RE.sub(r'\1<span class="sg-hnum">\2</span>', html)

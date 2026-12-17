@@ -1,4 +1,37 @@
 /* ---------------------------------------------------------------
+   sgOnPage(fn): run fn on this page and again after every instant
+   page change (theme feature navigation.instant, which swaps the
+   page body without reloading). The site's scripts set up their page
+   parts with it; listeners that must exist once are added outside it.
+   Also keeps <body data-sg-area> (hooks/areas.py) in step with the
+   page, from its <meta name="sg-area">, since <body> is not swapped.
+   --------------------------------------------------------------- */
+
+window.sgOnPage = function (fn) {
+  function run() { try { fn(); } catch (e) { if (window.console) console.error(e); } }
+  var d$ = window.document$;
+  if (d$ && typeof d$.subscribe === "function") { d$.subscribe(run); return; }
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", run);
+  else run();
+};
+
+// Go to a page of the guide the way a click on a link would, so the
+// theme's instant navigation is used when it is on.
+window.sgGo = function (url) {
+  var a = document.createElement("a");
+  a.href = url;
+  a.style.display = "none";
+  document.body.appendChild(a);
+  a.click();
+  a.remove();
+};
+
+window.sgOnPage(function () {
+  var m = document.querySelector('meta[name="sg-area"]');
+  if (m) document.body.setAttribute("data-sg-area", m.getAttribute("content"));
+});
+
+/* ---------------------------------------------------------------
    Horizontal scroll arrows on the top tab bar.
    Injects two arrow buttons over the tab list and toggles their
    visibility based on whether the list can scroll left / right.
@@ -52,11 +85,7 @@
     setTimeout(refresh, 500);
   }
 
-  if (document.readyState === "loading") {
-    document.addEventListener("DOMContentLoaded", init);
-  } else {
-    init();
-  }
+  window.sgOnPage(init);
 })();
 
 /* ---------------------------------------------------------------
@@ -89,11 +118,7 @@
     });
   }
 
-  if (document.readyState === "loading") {
-    document.addEventListener("DOMContentLoaded", init);
-  } else {
-    init();
-  }
+  window.sgOnPage(init);
 })();
 
 /* ---------------------------------------------------------------
@@ -140,11 +165,7 @@
     }).observe(toc, { subtree: true, attributes: true, attributeFilter: ["class"] });
   }
 
-  if (document.readyState === "loading") {
-    document.addEventListener("DOMContentLoaded", init);
-  } else {
-    init();
-  }
+  window.sgOnPage(init);
 })();
 
 /* ---------------------------------------------------------------
@@ -171,6 +192,7 @@
     }
     return dataPromise;
   }
+  window.sgSectionData = data;   // shared with reader-tools.js
 
   /* --- Go to section ------------------------------------------- */
   function goto() {
@@ -227,7 +249,7 @@
         var n = m[0];
         while (n && !byNum[n]) n = n.replace(/\.?\d+$/, "");   // fall back to the parent section
         if (!n) return fail("No section " + m[0]);
-        location.href = new URL(byNum[n].u, root).href;
+        window.sgGo(new URL(byNum[n].u, root).href);
       });
     });
 
@@ -237,6 +259,7 @@
       if (t && (t.isContentEditable || /^(INPUT|TEXTAREA|SELECT)$/.test(t.tagName))) return;
       if ((e.key === "g" && (e.ctrlKey || e.metaKey)) || (e.key === "." && !e.ctrlKey && !e.metaKey && !e.altKey)) {
         e.preventDefault();
+        e.stopPropagation();   // '.' is also the theme's 'next page' key
         input.focus();
       }
     });
@@ -265,9 +288,5 @@
   }
 
   function init() { goto(); marks(); }
-  if (document.readyState === "loading") {
-    document.addEventListener("DOMContentLoaded", init);
-  } else {
-    init();
-  }
+  window.sgOnPage(init);
 })();

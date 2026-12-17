@@ -25,5 +25,20 @@
     window.SG_ACCESS = {{ (config.extra.access or {}) | tojson }};
     window.SG_ACCESS.root = {{ base_url | tojson }};
     window.SG_ACCESS.repoUrl = {{ config.repo_url | tojson }};
+
+    // Reading settings (colour, text size, width, spacing), applied
+    // before the page is drawn so it does not flash. Set in the panel
+    // drawn by reader-tools.js; not on the print page (the PDF).
+    (function () {
+      if (/\/print_page\/?$/.test(location.pathname)) return;
+      try {
+        var r = JSON.parse(localStorage.getItem("sg-reading") || "{}") || {};
+        var de = document.documentElement;
+        if (r.colour && r.colour !== "indigo") de.setAttribute("data-sg-colour", r.colour);
+        if (r.size) de.setAttribute("data-sg-size", String(r.size));
+        if (r.width) de.setAttribute("data-sg-width", r.width);
+        if (r.compact) de.setAttribute("data-sg-compact", "1");
+      } catch (e) {}
+    })();
   </script>
 {% endblock %}
