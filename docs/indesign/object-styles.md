@@ -31,10 +31,12 @@ The dot-separated naming sorts cleanly in the Object Styles panel and groups rel
 ## 6.4.3 Object Styles and EPUB Accessibility
 The most consequential object-style choice for EPUBs is the **Object Export Options** setting – *Default*, *Custom*, or *Tagged Element*. When this is set on an object style (rather than per-instance), every frame using the style inherits the correct EPUB behaviour.
 
-For images:
+!!! rule ""
 
-- Content images use `Image.Default` (or similar) with Object Export Options → Alt Text → *Custom* or *From Structure*. The `AddAltText.jsx` script (see [Scripts & Tools](../scripts/index.md)) populates these.
-- Decorative images use `Image.Decorative` with Object Export Options → Alt Text → *Empty alt attribute*. These are excluded from the screen-reader narration.
+    For images:
+
+    - Content images use `Image.Default` (or similar) with Object Export Options → Alt Text → *Custom* or *From Structure*. The `AddAltText.jsx` script (see [Scripts & Tools](../scripts/index.md)) populates these.
+    - Decorative images use `Image.Decorative` with Object Export Options → Alt Text → *Empty alt attribute*. These are excluded from the screen-reader narration.
 
 See [7.2 Alt Text Guidelines](../epub/alt-text.md) and [7.3 Reading Order](../epub/reading-order.md) for the underlying rules that the object styles encode.
 

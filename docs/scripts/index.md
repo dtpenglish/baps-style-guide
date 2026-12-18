@@ -16,7 +16,9 @@ To open the User Scripts folder from InDesign: **Window → Utilities → Script
 Once a script is in the User Scripts folder, double-click it in the Scripts panel to run it.
 
 ## 8.1.4 Versioning
-Every script revision gets a version number in both the filename and the internal version string. Never overwrite an earlier version. See [versioning rules](../workflows/versioning.md).
+!!! rule ""
+
+    Every script revision gets a version number in both the filename and the internal version string. Never overwrite an earlier version. See [versioning rules](../workflows/versioning.md).
 
 Current versions of the major scripts (May 2026):
 

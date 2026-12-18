@@ -5,6 +5,13 @@ The format follows [Keep a Changelog](https://keepachangelog.com/). Versions are
 
 ---
 
+## [1.41] – 2026-12-18
+
+### Changed
+- **Rule boxes in Parts 2, 4, 5, and 6–9.** The rule statements in these Parts now sit in shaded boxes, as in Part 3 – 62 boxes in 15 chapters – so *Rules only* works there too. The wording is unchanged. Chapter lists, tables of renderings, 5.6, and the 9.4 checklists have none.
+
+---
+
 ## [1.40] – 2026-12-17
 
 ### Added

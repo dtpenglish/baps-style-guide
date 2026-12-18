@@ -17,20 +17,26 @@ A book style sheet is a short record of the decisions particular to **one book**
 - in youth and informal titles, whether contractions in narration ([3.2.4](../editorial/tone-and-voice.md#324-contractions)) and singular *they* ([3.17.7](../editorial/grammar-usage.md#3177-singular-they)) are used more freely;
 - any other ruling made for this book.
 
-Everyone working on the book – author, translator, editor, proofreader, and designer – uses the same sheet.
+!!! rule ""
+
+    Everyone working on the book – author, translator, editor, proofreader, and designer – uses the same sheet.
 
 ## 9.5.2 The Site Is the Master Copy
-- **This guide is the master copy** of house style. A book style sheet records only what is particular to the book.
-- A book sheet **never overrides the site** without a recorded decision. If a book needs to depart from a rule here, record the departure, the reason, and who approved it.
-- A choice that would hold for any publication is not a book decision. Propose it for the site via [Feedback](../feedback.md).
-- House tools – checking scripts, word lists, templates, and checking aids – are updated **from the site**, not the other way round.
-- Refer to site rules by section number and title (*3.8 Numbers*). The site does not use permanent rule IDs.
+!!! rule ""
+
+    - **This guide is the master copy** of house style. A book style sheet records only what is particular to the book.
+    - A book sheet **never overrides the site** without a recorded decision. If a book needs to depart from a rule here, record the departure, the reason, and who approved it.
+    - A choice that would hold for any publication is not a book decision. Propose it for the site via [Feedback](../feedback.md).
+    - House tools – checking scripts, word lists, templates, and checking aids – are updated **from the site**, not the other way round.
+    - Refer to site rules by section number and title (*3.8 Numbers*). The site does not use permanent rule IDs.
 
 ## 9.5.3 When to Start and Update It
-- **Start** the sheet when work on the book begins – at the first edit or translation pass, not at proofs.
-- **Update** it whenever a decision is made, at the time it is made. A decision kept in someone's memory is lost.
-- **Check** it at each stage – edit, typesetting, proofs – and before press.
-- **Version** it like any other file ([9.2 File Versioning Rules](versioning.md)), and keep it with the book's files ([9.3 File Naming](file-naming.md)).
+!!! rule ""
+
+    - **Start** the sheet when work on the book begins – at the first edit or translation pass, not at proofs.
+    - **Update** it whenever a decision is made, at the time it is made. A decision kept in someone's memory is lost.
+    - **Check** it at each stage – edit, typesetting, proofs – and before press.
+    - **Version** it like any other file ([9.2 File Versioning Rules](versioning.md)), and keep it with the book's files ([9.3 File Naming](file-naming.md)).
 
 ## 9.5.4 What Goes in It
 A simple table is enough. One row per decision:

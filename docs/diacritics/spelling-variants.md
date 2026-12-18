@@ -64,7 +64,9 @@ Letter and spelling rules behind these forms (the discussion is at [10.6](../dis
 - **Compounds:** usually hyphenated, to aid the reader (Satya-yug, *sankhya-yogi*); some Gujarati compounds remain a single word. Names are written as separate words (*Shriji Maharaj*, *Dada Khachar*).
 
 ## 5.5.3 Preferred Forms – Other Spellings Acceptable
-For the words below, the team has chosen a preferred form. **Other forms are also acceptable, as long as one form is used consistently in a publication** – record the choice in the book's style sheet ([9.5](../workflows/style-sheets.md)).
+!!! rule ""
+
+    For the words below, the team has chosen a preferred form. **Other forms are also acceptable, as long as one form is used consistently in a publication** – record the choice in the book's style sheet ([9.5](../workflows/style-sheets.md)).
 
 | Preferred form | Other forms | Note |
 |---|---|---|

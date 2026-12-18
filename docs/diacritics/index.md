@@ -51,4 +51,6 @@ The detail lives on the two policy pages.
 ## 5.1.2 Macron-Only Spelling in Prose
 The SAP rule for prose is ‘no diacritics’, with the single *Brahmā* exception. The macron-only convention is the in-house rule for transliterations of bhajans and Sanskrit verses.
 
-In prose for the general reader, macron-only spellings are **generally not used**. They are allowed in named cases – a passage that discusses a word's spelling or sound, for example – and in other contexts where the editor judges them necessary. See [5.2.1](sap-policy.md#521-the-rule).
+!!! rule ""
+
+    In prose for the general reader, macron-only spellings are **generally not used**. They are allowed in named cases – a passage that discusses a word's spelling or sound, for example – and in other contexts where the editor judges them necessary. See [5.2.1](sap-policy.md#521-the-rule).

@@ -5,10 +5,12 @@
 How we name files, folders, and revisions across the DTP workflow.
 
 ## 9.3.1 General Principles
-- **Use lowercase and hyphens** for new files where possible: `master-glossary-2026-04-15_v1.2.xlsx`. Underscores and mixed case are fine for files inheriting from existing conventions.
-- **No spaces** in filenames for anything that will pass through scripts or be referenced in a URL.
-- **Date-stamp** files where the snapshot date matters (glossaries, exports, batch outputs). Use ISO dates: `YYYY-MM-DD`.
-- **Version-stamp** every file output. See [versioning rules](versioning.md).
+!!! rule ""
+
+    - **Use lowercase and hyphens** for new files where possible: `master-glossary-2026-04-15_v1.2.xlsx`. Underscores and mixed case are fine for files inheriting from existing conventions.
+    - **No spaces** in filenames for anything that will pass through scripts or be referenced in a URL.
+    - **Date-stamp** files where the snapshot date matters (glossaries, exports, batch outputs). Use ISO dates: `YYYY-MM-DD`.
+    - **Version-stamp** every file output. See [versioning rules](versioning.md).
 
 ## 9.3.2 Patterns We Use
 | Type | Pattern | Example |
@@ -19,7 +21,9 @@ How we name files, folders, and revisions across the DTP workflow.
 | Project export | `Project_Description_vX.ext` | `MSM_Vicharan_2016-23_v2.xlsx` |
 
 ## 9.3.3 Folder Organization
-Organize active work by publication, with shared resources (scripts, glossaries, templates) in their own top-level folders. A typical layout:
+!!! rule ""
+
+    Organize active work by publication, with shared resources (scripts, glossaries, templates) in their own top-level folders. A typical layout:
 
 ```
 DTP-root/
@@ -34,9 +38,11 @@ DTP-root/
 Keep working files in their publication folder. Move reusable assets (scripts, shared glossaries, templates) to the appropriate shared location.
 
 ## 9.3.4 What Not to Do
-- Don't put dates in folder names if the folder's contents are continuously updated. Date the *files*, not the *folder*.
-- Don't use 'final', 'FINAL', 'really-final', 'USE-THIS-ONE', or similar markers. Use the version number – that's what it's for.
-- Don't bury versioning inside the filename: `v1.2-glossary.xlsx` sorts unhelpfully. Put the version near the end: `glossary_v1.2.xlsx`.
+!!! rule ""
+
+    - Don't put dates in folder names if the folder's contents are continuously updated. Date the *files*, not the *folder*.
+    - Don't use 'final', 'FINAL', 'really-final', 'USE-THIS-ONE', or similar markers. Use the version number – that's what it's for.
+    - Don't bury versioning inside the filename: `v1.2-glossary.xlsx` sorts unhelpfully. Put the version near the end: `glossary_v1.2.xlsx`.
 
 ## 9.3.5 See Also
 - [9.2 File Versioning Rules](versioning.md) – the version-number rule itself.

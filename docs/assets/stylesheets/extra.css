@@ -1115,3 +1115,12 @@
   cursor: pointer;
 }
 .md-typeset .sg-swatches button[aria-pressed="true"] { box-shadow: 0 0 0 0.12rem var(--md-default-fg-color); }
+/* A rule already written as a quotation (> …): inside a rule box it
+   reads as plain rule text, without the quote bar and grey. */
+.md-typeset .admonition.rule > blockquote {
+  margin-left: 0;
+  margin-right: 0;
+  padding: 0;
+  border: 0;
+  color: inherit;
+}

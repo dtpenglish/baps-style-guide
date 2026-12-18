@@ -5,7 +5,9 @@
 How to write the names of the days of the lunar fortnight in BAPS English publications.
 
 ## 4.1 The Rule
-> **Tithis are capitalized, set in roman, not italicized, and carry no diacritics – in every position they appear.**
+!!! rule ""
+
+    > **Tithis are capitalized, set in roman, not italicized, and carry no diacritics – in every position they appear.**
 
 This applies whether the tithi name appears alone, in a date, or as part of a compound festival name.
 
@@ -105,14 +107,18 @@ Tithis pattern with the **named days** (rows 1, 2, 3, 4) – not with the generi
 
 ## 4.6 Edge Cases
 ### 4.6.1 *Tithi* Itself, as a Meta-Term
-The word *tithi* – meaning "a lunar day" in the abstract – is a generic common noun, not the name of any specific day. It follows the standard rule for non-anglicized Indic terms: **italic, lowercase**.
+!!! rule ""
+
+    The word *tithi* – meaning "a lunar day" in the abstract – is a generic common noun, not the name of any specific day. It follows the standard rule for non-anglicized Indic terms: **italic, lowercase**.
 
 > Today's *tithi* is Maha *sud* **Pancham**.
 
 (*tithi* in italic lowercase; the month *Maha* and the tithi **Pancham** in roman caps; *sud* in italic lowercase – see below.)
 
 ### 4.6.2 Fortnight Designators – *sud* and *vad*
-The fortnight designators *sud* (waxing fortnight, *shukla paksha*) and *vad* (waning fortnight, *krishna paksha*) are **italic and lowercase, every time** – when paired with a tithi in a date and when discussed in the abstract:
+!!! rule ""
+
+    The fortnight designators *sud* (waxing fortnight, *shukla paksha*) and *vad* (waning fortnight, *krishna paksha*) are **italic and lowercase, every time** – when paired with a tithi in a date and when discussed in the abstract:
 
 - Magshar *sud* **Padvo**
 - Bhadarvo *vad* **Bij**
@@ -124,7 +130,9 @@ This treatment differs from the tithis themselves (which are roman, capitalized)
 The Sanskrit equivalents *shukla paksha* and *krishna paksha* follow the same form – italic, lowercase – when used in their generic sense.
 
 ### 4.6.3 Variant Spellings
-Tithi and month names, and the parts of a date line, have variant English spellings in current circulation. The forms in the tables on this page are the SAP-preferred spellings; use them in place of the variants below.
+!!! rule ""
+
+    Tithi and month names, and the parts of a date line, have variant English spellings in current circulation. The forms in the tables on this page are the SAP-preferred spellings; use them in place of the variants below.
 
 **Tithis**
 
@@ -162,21 +170,27 @@ Where a passage quotes a source text exactly, keep the source's spelling. Within
 For unsettled variants, see the live discussion in [Open Discussions: Transliteration](../discussions/transliteration.md).
 
 ### 4.6.4 Sanskrit Forms in English Text
-Sanskrit forms (*Pratipada*, *Dwitiya*, *Purnima*, etc.) follow the same rule – **roman, capitalized, no italics, no diacritics** – when referring to the named day:
+!!! rule ""
+
+    Sanskrit forms (*Pratipada*, *Dwitiya*, *Purnima*, etc.) follow the same rule – **roman, capitalized, no italics, no diacritics** – when referring to the named day:
 
 > The verse is recited on **Purnima**.
 
 The Sanskrit form is appropriate where the source text uses it, or where the readership is more familiar with Sanskrit calendar terms. Within a single publication, **be consistent** – don't mix *Punam* and *Purnima* arbitrarily.
 
 ### 4.6.5 When a Tithi Appears Inside an Italicized Phrase
-If an entire phrase is italicized (e.g. a Sanskrit or Gujarati line being quoted), the tithi name participates in that italicization and is set italic too – same as any other word would be:
+!!! rule ""
+
+    If an entire phrase is italicized (e.g. a Sanskrit or Gujarati line being quoted), the tithi name participates in that italicization and is set italic too – same as any other word would be:
 
 > The verse begins, *"māgha-māsi sitā-pakṣe pratipadī…"*
 
 This is no different from how the word *Tuesday* would be italicized inside an italicized English phrase.
 
 ### 4.6.6 The 12 Gujarati Months
-Month names follow the same form as tithis: **roman, capitalized, no italics, no diacritics** – in every position. Treat them like English month names (*March*, *April*).
+!!! rule ""
+
+    Month names follow the same form as tithis: **roman, capitalized, no italics, no diacritics** – in every position. Treat them like English month names (*March*, *April*).
 
 The 12 months in calendar order, beginning with **Kartak** (the month following Diwali):
 

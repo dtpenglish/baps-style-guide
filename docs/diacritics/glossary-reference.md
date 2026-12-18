@@ -83,7 +83,9 @@ Some terms are rendered differently according to context. The glossary gives eac
 | *ekantik dharma* | Keep the term | An explanation of its components belongs in the glossary, once approved. |
 
 ### 5.4.3.1 *Sukh* and *Anand*
-*Sukh* and *anand* are both rendered ‘bliss’; *shanti* is ‘peace’. Do not translate either as ‘happiness’. The rendering is listed at [2.3 Preferred Renderings](../translation/renderings.md#233-renderings).
+!!! rule ""
+
+    *Sukh* and *anand* are both rendered ‘bliss’; *shanti* is ‘peace’. Do not translate either as ‘happiness’. The rendering is listed at [2.3 Preferred Renderings](../translation/renderings.md#233-renderings).
 
 ## 5.4.4 Glossary Conventions
 How glossary entries are recorded and set – in AksharKosh and in a book's own back-matter glossary.
@@ -101,10 +103,12 @@ AksharKosh will add six fields to each record, alongside those listed at [5.4.1]
 These fields are not yet in AksharKosh. The theological-context field is written and approved by the Editorial Team.
 
 ### 5.4.4.2 *See* and *See Also*
-- ***See*** sends the reader from a variant to the principal entry, with no definition.
-- ***See also*** follows a definition and points to related entries.
-- *See* and *See also* are set in **italic**; the target headword is **roman**.
-- The definition ends with a **full stop**, and a **colon** follows *See* or *See also*. The colon is roman.
+!!! rule ""
+
+    - ***See*** sends the reader from a variant to the principal entry, with no definition.
+    - ***See also*** follows a definition and points to related entries.
+    - *See* and *See also* are set in **italic**; the target headword is **roman**.
+    - The definition ends with a **full stop**, and a **colon** follows *See* or *See also*. The colon is roman.
 
 ??? example "Show me – cross-references"
 
@@ -114,7 +118,9 @@ These fields are not yet in AksharKosh. The theological-context field is written
 Whether an entry that is only a cross-reference ends with a full stop is the author's choice – see [5.4.4.3](#5443-final-full-stops).
 
 ### 5.4.4.3 Final Full Stops
-A definition written as a full sentence ends with a full stop. Each kind of entry has its own rule – never add or remove full stops mechanically.
+!!! rule ""
+
+    A definition written as a full sentence ends with a full stop. Each kind of entry has its own rule – never add or remove full stops mechanically.
 
 For the other kinds of entry, the author chooses; keep the choice consistent within a glossary and record it in the book's style sheet ([9.5](../workflows/style-sheets.md)):
 
@@ -123,20 +129,24 @@ For the other kinds of entry, the author chooses; keep the choice consistent wit
 - **Entries with more than one sense** – the senses numbered, or separated by semicolons.
 
 ### 5.4.4.4 Headwords
-- Headwords are **roman** – not bold or italic – and **without diacritics**, in the plain-Roman form used in the text.
-- A headword's styling may differ from its styling in running text: a word italicized in the text is roman as a headword.
-- Definitions are concise and accessible to the general reader.
-- One definition per term – no duplicate definitions under variant spellings. A variant points to the principal entry with *See* ([5.4.4.2](#5442-see-and-see-also)).
+!!! rule ""
+
+    - Headwords are **roman** – not bold or italic – and **without diacritics**, in the plain-Roman form used in the text.
+    - A headword's styling may differ from its styling in running text: a word italicized in the text is roman as a headword.
+    - Definitions are concise and accessible to the general reader.
+    - One definition per term – no duplicate definitions under variant spellings. A variant points to the principal entry with *See* ([5.4.4.2](#5442-see-and-see-also)).
 
 ### 5.4.4.5 A Book's Own Glossary
 Italicized Indic words can be collected into a glossary at the end of a book ([3.6.1.1](../editorial/italics.md#3611-indic-words-and-phrases-not-anglicized)). Such a glossary is built as follows:
 
-- **Every italic Indic word** in the book has an entry.
-- Each definition matches the sense in which **this book** uses the word – not every sense in AksharKosh.
-- Headwords are singular.
-- Order is **letter by letter**: spaces and hyphens are ignored, so *Aksharbrahma* comes before *Akshar Purushottam*. A letter with a diacritic sorts after the plain letter.
-- Spellings and definitions are taken from AksharKosh, so the book does not invent its own.
-- Headwords, cross-references, and full stops follow [5.4.4.2](#5442-see-and-see-also)–[5.4.4.4](#5444-headwords).
+!!! rule ""
+
+    - **Every italic Indic word** in the book has an entry.
+    - Each definition matches the sense in which **this book** uses the word – not every sense in AksharKosh.
+    - Headwords are singular.
+    - Order is **letter by letter**: spaces and hyphens are ignored, so *Aksharbrahma* comes before *Akshar Purushottam*. A letter with a diacritic sorts after the plain letter.
+    - Spellings and definitions are taken from AksharKosh, so the book does not invent its own.
+    - Headwords, cross-references, and full stops follow [5.4.4.2](#5442-see-and-see-also)–[5.4.4.4](#5444-headwords).
 
 ## 5.4.5 See Also
 - [5.2 SAP Diacritics Policy](sap-policy.md) – the rule for prose: no diacritics in body text, headings, captions, or names.
