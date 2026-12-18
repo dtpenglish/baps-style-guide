@@ -22,7 +22,7 @@
       
       
       <link rel="icon" href="../../assets/images/favicon.png">
-      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.3">
     
     
       
@@ -60,7 +60,7 @@
     
       <link rel="stylesheet" href="../../assets/stylesheets/extra.css">
     
-    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce((e,_)=>(e<<5)-e+_.charCodeAt(0),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
     
       
 
@@ -69,11 +69,11 @@
   
   <script>
     window.SG_SITE_INFO = {
-      version: "1.40",
-      date: "17 December 2026",
+      version: "1.41",
+      date: "18 December 2026",
       mode: "live",
-      sha: "61d7226e4cd13a6aa5742eebfe28bbd0f52977f9",
-      built: "17 Dec 2026, 03:56",
+      sha: "b1a5edd9f6cef9330dc057d2e74a2f68b5928979",
+      built: "18 Dec 2026, 02:47",
       repo: "dtpenglish/baps-style-guide",
       branch: "main",
       uncommitted: 0,
@@ -3261,12 +3261,14 @@
 <p><em>Last reviewed by the <abbr title="Swaminarayan Aksharpith">SAP</abbr> <abbr title="Desktop Publishing">DTP</abbr> team: 13 May 2026.</em></p>
 <p>Alt text – the <em>alternative text</em> read aloud by screen readers in place of an image – is part of the editorial content of an accessible <abbr title="Electronic Publication (the e-book file format)">EPUB</abbr>. Write it with the same care you bring to a caption.</p>
 <h2 id="721-the-three-questions"><span class="sg-hnum">7.2.1</span> The Three Questions<a class="headerlink" href="#721-the-three-questions" title="Anchor link to this section">¶</a></h2>
+<div class="admonition rule">
 <p>For every image, ask:</p>
 <ol>
 <li><strong>What is this image of?</strong> – the subject, in plain words.</li>
 <li><strong>Why is it here?</strong> – what does it contribute to the page?</li>
 <li><strong>What would a reader miss without it?</strong> – the answer is what your alt text needs to convey.</li>
 </ol>
+</div>
 <p>If the answer to question 3 is ‘nothing – it’s purely decorative’, the image should be marked decorative (empty alt) rather than given a description. Examples: ornamental dividers, repeated logos, background textures.</p>
 <h2 id="722-what-good-alt-text-looks-like"><span class="sg-hnum">7.2.2</span> What Good Alt Text Looks Like<a class="headerlink" href="#722-what-good-alt-text-looks-like" title="Anchor link to this section">¶</a></h2>
 <table>
@@ -3296,12 +3298,15 @@
 </tbody>
 </table>
 <h2 id="723-length-and-detail"><span class="sg-hnum">7.2.3</span> Length and Detail<a class="headerlink" href="#723-length-and-detail" title="Anchor link to this section">¶</a></h2>
+<div class="admonition rule">
 <ul>
 <li><strong>One to two sentences</strong> is the right length for most editorial images.</li>
 <li><strong>More detail</strong> is appropriate when the image carries information not in the surrounding text – a diagram, a chart, or a photograph the article specifically discusses.</li>
 <li><strong>Less detail</strong> when the caption already conveys the key information; alt text shouldn’t repeat the caption verbatim.</li>
 </ul>
+</div>
 <h2 id="724-conventions-for-our-publications"><span class="sg-hnum">7.2.4</span> Conventions for Our Publications<a class="headerlink" href="#724-conventions-for-our-publications" title="Anchor link to this section">¶</a></h2>
+<div class="admonition rule">
 <ul>
 <li><strong>Identify people by name</strong> when they’re identifiable and named in the surrounding text. ‘A sadhu’ is weaker than ‘Aksharvatsaldas Swami’ if the article names him.</li>
 <li><strong>Identify locations</strong> when meaningful: ‘Sarangpur Mandir’ rather than ‘a temple’.</li>
@@ -3309,7 +3314,9 @@
 <li><strong>Don’t begin with ‘Image of’ or ‘Photo of’</strong>. Screen readers already announce that an image is present. Start with the subject.</li>
 <li><strong>Use the <a href="../../diacritics/macron-convention/">macron-only convention</a></strong> for transliterated terms in alt text, the same as in body text.</li>
 </ul>
+</div>
 <h2 id="725-decorative-vs-informative"><span class="sg-hnum">7.2.5</span> Decorative vs Informative<a class="headerlink" href="#725-decorative-vs-informative" title="Anchor link to this section">¶</a></h2>
+<div class="admonition rule">
 <p>Mark an image <strong>decorative</strong> (empty alt attribute, often shown as ‘Decorative’ in InDesign’s Object Export Options) when:</p>
 <ul>
 <li>It is repeated across pages with no varying meaning (logos, page ornaments).</li>
@@ -3322,16 +3329,19 @@
 <li>It is a diagram, chart, or map.</li>
 <li>It would be referred to in conversation about the page.</li>
 </ul>
+</div>
 <h2 id="726-in-indesign"><span class="sg-hnum">7.2.6</span> In InDesign<a class="headerlink" href="#726-in-indesign" title="Anchor link to this section">¶</a></h2>
 <p>Alt text is set per-image via <strong>Object Export Options → Alt Text</strong> (right-click the image → Object Export Options, or use <kbd>Cmd/Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>F</kbd>). For batch application during production, use the <code>AddAltText.jsx</code> script – see <a href="../../scripts/">Scripts &amp; Tools</a>.</p>
 <p>The script’s caption pre-population feature (added in v17) reads the InDesign caption associated with each image and pre-fills the alt-text field, leaving the editor to refine rather than draft from scratch. This is faster and more consistent than free-form drafting.</p>
 <h2 id="727-validation"><span class="sg-hnum">7.2.7</span> Validation<a class="headerlink" href="#727-validation" title="Anchor link to this section">¶</a></h2>
+<div class="admonition rule">
 <p>Before exporting an <abbr title="Electronic Publication (the e-book file format)">EPUB</abbr>:</p>
 <ol>
 <li>Run <strong>Window → Articles</strong> and verify every content image is in the Articles panel.</li>
 <li>Confirm decorative images are tagged as such (Object Export Options → Alt Text → Custom → leave blank, or select ‘From Structure’ with appropriate tagging).</li>
 <li>After <abbr title="Electronic Publication (the e-book file format)">EPUB</abbr> export, run <strong>DAISY Ace</strong> for an accessibility report. Address any ‘image without alternative text’ warnings before delivery.</li>
 </ol>
+</div>
 <h2 id="728-see-also"><span class="sg-hnum">7.2.8</span> See Also<a class="headerlink" href="#728-see-also" title="Anchor link to this section">¶</a></h2>
 <ul>
 <li><a href="../reading-order/">7.3 Reading Order</a> – how images fit into the reading sequence.</li>
@@ -3359,7 +3369,7 @@
     <span class="md-icon" title="Last update">
       <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M21 13.1c-.1 0-.3.1-.4.2l-1 1 2.1 2.1 1-1c.2-.2.2-.6 0-.8l-1.3-1.3c-.1-.1-.2-.2-.4-.2m-1.9 1.8-6.1 6V23h2.1l6.1-6.1zM12.5 7v5.2l4 2.4-1 1L11 13V7zM11 21.9c-5.1-.5-9-4.8-9-9.9C2 6.5 6.5 2 12 2c5.3 0 9.6 4.1 10 9.3-.3-.1-.6-.2-1-.2s-.7.1-1 .2C19.6 7.2 16.2 4 12 4c-4.4 0-8 3.6-8 8 0 4.1 3.1 7.5 7.1 7.9l-.1.2z"></path></svg>
     </span>
-    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-timeago" title="December 16, 2026 15:36:47 UTC"><span class="timeago" datetime="2026-12-16T15:36:47+00:00" locale="en"></span></span><span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-iso_date" title="December 16, 2026 15:36:47 UTC">2026-12-16</span>
+    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-timeago" title="December 18, 2026 02:46:41 UTC"><span class="timeago" datetime="2026-12-18T02:46:41+00:00" locale="en"></span></span><span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-iso_date" title="December 18, 2026 02:46:41 UTC">2026-12-18</span>
   </span>
 
     

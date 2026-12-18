@@ -22,7 +22,7 @@
       
       
       <link rel="icon" href="../../assets/images/favicon.png">
-      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.3">
     
     
       
@@ -60,7 +60,7 @@
     
       <link rel="stylesheet" href="../../assets/stylesheets/extra.css">
     
-    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce((e,_)=>(e<<5)-e+_.charCodeAt(0),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
     
       
 
@@ -69,11 +69,11 @@
   
   <script>
     window.SG_SITE_INFO = {
-      version: "1.40",
-      date: "17 December 2026",
+      version: "1.41",
+      date: "18 December 2026",
       mode: "live",
-      sha: "61d7226e4cd13a6aa5742eebfe28bbd0f52977f9",
-      built: "17 Dec 2026, 03:56",
+      sha: "b1a5edd9f6cef9330dc057d2e74a2f68b5928979",
+      built: "18 Dec 2026, 02:47",
       repo: "dtpenglish/baps-style-guide",
       branch: "main",
       uncommitted: 0,
@@ -3264,6 +3264,7 @@
 <p>Every file output – script, Word document, Excel file, <abbr title="Portable Document Format">PDF</abbr>, or any other deliverable – must carry an incremented version number in <strong>both</strong> the filename and an internal version string. <strong>Never overwrite a previous version.</strong> Each new file is the next version.</p>
 </div>
 <h2 id="921-the-rule"><span class="sg-hnum">9.2.1</span> The Rule<a class="headerlink" href="#921-the-rule" title="Anchor link to this section">¶</a></h2>
+<div class="admonition rule">
 <p>When you produce a new revision of any file:</p>
 <ol>
 <li>Increment the version number in the filename (<code>v1.0</code> → <code>v1.1</code>).</li>
@@ -3272,6 +3273,7 @@
 <li>The previous version stays where it is.</li>
 <li><strong>Compare the new file with the previous version.</strong> After any round of changes, and after any hand edit, check what has changed and account for every difference you did not intend. An unexplained difference is an error until shown otherwise.</li>
 </ol>
+</div>
 <h2 id="922-versioning-scheme"><span class="sg-hnum">9.2.2</span> Versioning Scheme<a class="headerlink" href="#922-versioning-scheme" title="Anchor link to this section">¶</a></h2>
 <table>
 <thead>
@@ -3295,9 +3297,13 @@
 </tr>
 </tbody>
 </table>
+<div class="admonition rule">
 <p>For most day-to-day work, increment the patch number. Reserve minor and major bumps for genuinely substantial changes.</p>
+</div>
 <h2 id="923-filename-pattern"><span class="sg-hnum">9.2.3</span> Filename Pattern<a class="headerlink" href="#923-filename-pattern" title="Anchor link to this section">¶</a></h2>
+<div class="admonition rule">
 <p>Place the version near the end of the filename, before the extension:</p>
+</div>
 <div class="language-text highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a>glossary-all-2026-04-15_v1.2.xlsx
 </span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a>ArticleBuilder_v4.39.jsx
 </span><span id="__span-0-3"><a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a>Brief_Vachanamrut_v3.docx
@@ -3305,7 +3311,9 @@
 </span></code></pre></div>
 <p>For dated files, the date stays the date it was first created or the snapshot date; the version increments independently.</p>
 <h2 id="924-internal-version-strings"><span class="sg-hnum">9.2.4</span> Internal Version Strings<a class="headerlink" href="#924-internal-version-strings" title="Anchor link to this section">¶</a></h2>
+<div class="admonition rule">
 <p>Where the file format allows, store the version inside the file too:</p>
+</div>
 <table>
 <thead>
 <tr>
@@ -3347,9 +3355,13 @@
 <li><strong>Confidence:</strong> you can experiment knowing the previous version is intact.</li>
 </ul>
 <h2 id="926-what-to-do-with-old-versions"><span class="sg-hnum">9.2.6</span> What to Do with Old Versions<a class="headerlink" href="#926-what-to-do-with-old-versions" title="Anchor link to this section">¶</a></h2>
+<div class="admonition rule">
 <p>Keep them. Disk is cheap, lost work is expensive. If a folder is getting cluttered, archive older versions into an <code>_archive/</code> subfolder rather than deleting them.</p>
+</div>
 <h2 id="927-apply-this-rule-automatically"><span class="sg-hnum">9.2.7</span> Apply This Rule Automatically<a class="headerlink" href="#927-apply-this-rule-automatically" title="Anchor link to this section">¶</a></h2>
+<div class="admonition rule">
 <p>This rule should be applied to every file output <strong>without being asked</strong>. If you’re producing a file and you didn’t bump the version, stop and bump it. If a tool or script generates output, the tool’s version-bumping behaviour should be built in.</p>
+</div>
 <p>For Claude-assisted work, the rule is encoded in the team’s working memory: every Claude session producing a file output is expected to apply versioning without being prompted.</p>
 <h2 id="928-see-also"><span class="sg-hnum">9.2.8</span> See Also<a class="headerlink" href="#928-see-also" title="Anchor link to this section">¶</a></h2>
 <ul>
@@ -3377,7 +3389,7 @@
     <span class="md-icon" title="Last update">
       <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M21 13.1c-.1 0-.3.1-.4.2l-1 1 2.1 2.1 1-1c.2-.2.2-.6 0-.8l-1.3-1.3c-.1-.1-.2-.2-.4-.2m-1.9 1.8-6.1 6V23h2.1l6.1-6.1zM12.5 7v5.2l4 2.4-1 1L11 13V7zM11 21.9c-5.1-.5-9-4.8-9-9.9C2 6.5 6.5 2 12 2c5.3 0 9.6 4.1 10 9.3-.3-.1-.6-.2-1-.2s-.7.1-1 .2C19.6 7.2 16.2 4 12 4c-4.4 0-8 3.6-8 8 0 4.1 3.1 7.5 7.1 7.9l-.1.2z"></path></svg>
     </span>
-    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-timeago" title="December 16, 2026 15:36:47 UTC"><span class="timeago" datetime="2026-12-16T15:36:47+00:00" locale="en"></span></span><span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-iso_date" title="December 16, 2026 15:36:47 UTC">2026-12-16</span>
+    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-timeago" title="December 18, 2026 02:46:41 UTC"><span class="timeago" datetime="2026-12-18T02:46:41+00:00" locale="en"></span></span><span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-iso_date" title="December 18, 2026 02:46:41 UTC">2026-12-18</span>
   </span>
 
     
