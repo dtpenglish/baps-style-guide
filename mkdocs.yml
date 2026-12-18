@@ -122,6 +122,7 @@ plugins:
       cover_page_template: "resources/cover.html.j2"
       exclude:
         - access.md   # the Site Access page works only on the website
+        - learn/*     # the beginner courses are worked through on screen
 
 # ---------------------------------------------------------------
 # Markdown extensions
@@ -184,6 +185,11 @@ nav:
   # Tabs group the numbered Parts by area. Parts stay in numeric order
   # (the PDF follows this order), and Part numbers are unchanged.
   - Home: index.md
+  - Learn:
+      - Start Here: learn/index.md
+      - Writing Essentials: learn/writing.md
+      - Translating Essentials: learn/translating.md
+      - Proofchecking Essentials: learn/proofchecking.md
   - Concepts & Translation:
       - Concepts: concepts/index.md
       - Translation:
@@ -319,6 +325,7 @@ extra_javascript:
   - assets/javascripts/loanwords.js     # filter box on 5.6 Indic Loanwords
   - assets/javascripts/access.js        # Admin / Editor / User levels (extra.access)
   - assets/javascripts/reader-tools.js  # previews, table filters, copy link, shortcuts, recent changes
+  - assets/javascripts/learn.js         # Learn courses: saved tick boxes and progress
 
 # ---------------------------------------------------------------
 # Hooks — hooks/site_info.py reads the version from the latest
@@ -330,3 +337,4 @@ hooks:
   - hooks/examples.py          # ✅ / ❌ in examples -> round ✓ / ✗ marks
   - hooks/heading_numbers.py   # wraps each heading's section number in <span class="sg-hnum">
   - hooks/areas.py             # area colour per page (data-sg-area), icons in the header tabs
+  - hooks/learn_check.py       # warns when a Learn course link breaks or a taught rule has changed

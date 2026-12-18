@@ -93,6 +93,7 @@ For full-text search, press <kbd>/</kbd> or use the search bar (top right).
 - **Conjunct consonants (*ksha* or *ksh*, *pta*, *kta* – author's choice)** → [5.5.2](diacritics/spelling-variants.md#552-accepted-spellings)
 - **Contemplate upon** → [3.2.3.3](editorial/tone-and-voice.md#3233-prepositions-and-verb-patterns)
 - **Contractions** → [3.2.4](editorial/tone-and-voice.md#324-contractions)
+- **Courses for beginners (writing, translating, proofchecking)** → [Learn](learn/index.md)
 - ***Cousin-sister* / *cousin-brother* (avoid)** → [11.2.4](pitfalls/index.md#1124-cousin-sister-cousin-brother)
 - **Currency (*Rupees*, *rupees*, ₹; *ral*, *dokdo*)** → [3.8.8](editorial/numbers.md#388-currency)
 - **Cycle of births and deaths (preferred phrasing)** → [3.3.2.4](editorial/capitalization.md#3324-word-choice-cycle-of-births-and-deaths)
@@ -215,6 +216,7 @@ For full-text search, press <kbd>/</kbd> or use the search bar (top right).
 - ***Kothari*, *mahant*, and other position titles** → [3.3.2.9](editorial/capitalization.md#3329-titles-of-office)
 
 ## L
+- **Learn – courses for beginners** → [Learn](learn/index.md)
 - **ળ – written *l*, not *d*; ઈ / ઇ – *i* or *y*** → [5.5.2](diacritics/spelling-variants.md#552-accepted-spellings)
 - **Lakh and crore** → [3.8.4.6](editorial/numbers.md#3846-digit-grouping-lakh-and-crore)
 - **Latin abbreviations (*V.S.*, *e.g.*, *i.e.*, *etc.*, *a.m.*, *p.m.*)** → [3.12.1](editorial/abbreviations.md#3121-periods-truncations-vs-contractions)

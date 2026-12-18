@@ -46,6 +46,7 @@ hide:
 
 <div class="sg-tasks" markdown>
 
+- **… learn the essentials as a beginner** → [Learn](learn/index.md)
 - **… italicize a term or not** → [3.6 Italics](editorial/italics.md)
 - **… capitalize a term or not** → [3.3 Capitalization](editorial/capitalization.md)
 - **… set a doctrinal title** (*Brahmaswarup Sadhu*) → [3.5](editorial/doctrinal-titles.md)
@@ -156,6 +157,15 @@ hide:
     - [9.3 File Naming](workflows/file-naming.md)
     - [9.4 Checklists](workflows/checklists.md)
     - [9.5 Book Style Sheets](workflows/style-sheets.md)
+
+-   :material-school-outline: __Learn__
+
+    <p class="sg-parts">Beginner courses · read, see, try</p>
+
+    - [Start Here](learn/index.md)
+    - [Writing Essentials](learn/writing.md)
+    - [Translating Essentials](learn/translating.md)
+    - [Proofchecking Essentials](learn/proofchecking.md)
 
 -   :material-lifebuoy: __Resources__
 

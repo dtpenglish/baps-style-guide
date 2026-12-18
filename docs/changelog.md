@@ -5,6 +5,14 @@ The format follows [Keep a Changelog](https://keepachangelog.com/). Versions are
 
 ---
 
+## [1.42] – 2026-12-18
+
+### Added
+- **Learn – three courses for beginners.** A new [Learn](learn/index.md) tab holds [Writing Essentials](learn/writing.md), [Translating Essentials](learn/translating.md), and [Proofchecking Essentials](learn/proofchecking.md). Each has six lessons of 10 to 15 minutes – read the linked sections, see right and wrong examples, try a few sentences, then check the answers, which name the section that decides each one – and a final test with a key. A tick box closes each lesson; the ticks are saved in the reader's browser, and the start page shows how far each course has got. The courses add no rules: the linked sections remain the rule. They are not in the PDF.
+- **A check that keeps the courses current.** Every build now warns if a course link points to a section that has moved or gone, and lists the lessons that teach any section changed since the course was last checked.
+
+---
+
 ## [1.41] – 2026-12-18
 
 ### Changed

@@ -29,6 +29,7 @@ import material
 # key: (folders, tab label, icon)
 AREAS = {
     "home":        ((), "Home", "home-outline"),
+    "learn":       (("learn",), "Learn", "school-outline"),
     "translation": (("concepts", "translation"), "Concepts & Translation", "translate"),
     "editorial":   (("editorial",), "Editorial", "pencil-outline"),
     "diacritics":  (("tithis", "diacritics"), "Tithis & Diacritics", "format-letter-matches"),
