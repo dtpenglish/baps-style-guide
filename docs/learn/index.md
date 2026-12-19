@@ -28,6 +28,8 @@ Three short courses for beginners – writers, translators, and proofcheckers wh
 
 </div>
 
+Have a text of your own? [Check a Passage](check.md) marks the points to look at, with the section that decides each one.
+
 ## How a Course Works
 
 Each course has six lessons and a final test. A lesson takes 10 to 15 minutes, so a course takes about an hour and a half.

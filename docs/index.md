@@ -47,6 +47,7 @@ hide:
 <div class="sg-tasks" markdown>
 
 - **… learn the essentials as a beginner** → [Learn](learn/index.md)
+- **… check a passage against the guide** → [Check a Passage](learn/check.md)
 - **… italicize a term or not** → [3.6 Italics](editorial/italics.md)
 - **… capitalize a term or not** → [3.3 Capitalization](editorial/capitalization.md)
 - **… set a doctrinal title** (*Brahmaswarup Sadhu*) → [3.5](editorial/doctrinal-titles.md)
@@ -166,6 +167,7 @@ hide:
     - [Writing Essentials](learn/writing.md)
     - [Translating Essentials](learn/translating.md)
     - [Proofchecking Essentials](learn/proofchecking.md)
+    - [Check a Passage](learn/check.md)
 
 -   :material-lifebuoy: __Resources__
 

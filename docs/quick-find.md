@@ -72,6 +72,7 @@ For full-text search, press <kbd>/</kbd> or use the search bar (top right).
 - **Centuries (spell out)** → [3.8.4.3](editorial/numbers.md#3843-centuries-and-decades)
 - **Chapter / essay in an edited book – citation** → [3.15.3.5](editorial/citations.md#31535-chapter-or-essay-in-an-edited-book)
 - **Character styles (InDesign)** → [6.3](indesign/character-styles.md)
+- **Check a passage against the guide (checker)** → [Check a Passage](learn/check.md)
 - **Checklists – editing and prepress** → [9.4](workflows/checklists.md)
 - **Citations & References (CMS Notes–Bibliography)** → [3.15](editorial/citations.md)
 - **Claims and superlatives (*first ever*, *largest*)** → [3.2.6](editorial/tone-and-voice.md#326-claims-and-superlatives)

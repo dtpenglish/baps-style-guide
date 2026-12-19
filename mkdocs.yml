@@ -190,6 +190,7 @@ nav:
       - Writing Essentials: learn/writing.md
       - Translating Essentials: learn/translating.md
       - Proofchecking Essentials: learn/proofchecking.md
+      - Check a Passage: learn/check.md
   - Concepts & Translation:
       - Concepts: concepts/index.md
       - Translation:
@@ -326,6 +327,7 @@ extra_javascript:
   - assets/javascripts/access.js        # Admin / Editor / User levels (extra.access)
   - assets/javascripts/reader-tools.js  # previews, table filters, copy link, shortcuts, recent changes
   - assets/javascripts/learn.js         # Learn courses: saved tick boxes and progress
+  - assets/javascripts/check.js         # Check a Passage: pattern checks in the browser (no AI)
 
 # ---------------------------------------------------------------
 # Hooks — hooks/site_info.py reads the version from the latest
@@ -338,3 +340,4 @@ hooks:
   - hooks/heading_numbers.py   # wraps each heading's section number in <span class="sg-hnum">
   - hooks/areas.py             # area colour per page (data-sg-area), icons in the header tabs
   - hooks/learn_check.py       # warns when a Learn course link breaks or a taught rule has changed
+  - hooks/checker.py           # writes assets/checker.json for the Check a Passage page

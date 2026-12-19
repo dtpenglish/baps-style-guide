@@ -5,6 +5,13 @@ The format follows [Keep a Changelog](https://keepachangelog.com/). Versions are
 
 ---
 
+## [1.43] – 2026-12-19
+
+### Added
+- **Check a Passage.** A new page on the Learn tab: [Check a Passage](learn/check.md). Paste a passage – from Word, with its italics – and the checker marks the points to look at: spelling, punctuation, numbers and dates, capitals, Indic words, and recurring wording pitfalls. Each point gives a suggested form and a link to the section that decides it. It is a fixed set of patterns, not AI; it runs in the reader's browser, and the text is not sent or saved anywhere. It reads patterns, not meaning, so each point is something to check, not a verdict. Its word lists are read from the guide's own tables (3.6.6, 5.5.2, 3.18.3, 4.6.3) at each build.
+
+---
+
 ## [1.42] – 2026-12-18
 
 ### Added

@@ -157,6 +157,8 @@ def on_post_build(config):
         if src == FOLDER + "index.md":
             continue                      # the start page teaches no rules
         m = _CHECKED.search(markdown)
+        if not m and "## Lesson " not in markdown:
+            continue                      # a tool page, not a course
         if not m:
             log.warning("Learn check: %s has no '<!-- learn-checked: N.NN -->' line", src)
             continue
